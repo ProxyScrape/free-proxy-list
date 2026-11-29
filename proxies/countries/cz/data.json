@@ -1,6 +1,21 @@
 [
   {
-    "protocol": "socks4",
+    "protocol": "http",
+    "ip": "185.82.238.42",
+    "port": 8888,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Kunovice",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 10.24,
+    "asn": "AS42908",
+    "isp": "O2 Czech Republic, a.s.",
+    "latency_ms": 4641.93,
+    "last_checked": 1795945170.297872
+  },
+  {
+    "protocol": "socks5",
     "ip": "37.221.248.119",
     "port": 10002,
     "country": "Czechia",
@@ -8,26 +23,11 @@
     "city": "Přelouč",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 26.88,
+    "uptime_percent": 39.62,
     "asn": "AS204666",
     "isp": "TLAPNET",
-    "latency_ms": 376.47,
-    "last_checked": 1795944577.3419948
-  },
-  {
-    "protocol": "socks5",
-    "ip": "78.80.149.106",
-    "port": 1080,
-    "country": "Czechia",
-    "country_code": "CZ",
-    "city": "Prague",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 31.76,
-    "asn": "AS13036",
-    "isp": "T-Mobile Czech Republic a.s.",
-    "latency_ms": 1366.39,
-    "last_checked": 1795944575.9778712
+    "latency_ms": 10044.36,
+    "last_checked": 1795945161.7932556
   },
   {
     "protocol": "http",
@@ -41,7 +41,7 @@
     "uptime_percent": 72.34,
     "asn": "AS24641",
     "isp": "FASTER CZ spol. s r.o.",
-    "latency_ms": 6537.06,
-    "last_checked": 1795944561.2764976
+    "latency_ms": 8530.38,
+    "last_checked": 1795945105.857535
   }
 ]
