@@ -1,18 +1,48 @@
 [
   {
-    "protocol": "http",
-    "ip": "51.222.97.88",
-    "port": 8080,
+    "protocol": "socks5",
+    "ip": "70.38.101.182",
+    "port": 40000,
     "country": "Canada",
     "country_code": "CA",
     "city": "Montreal",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 1.42,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 536.81,
-    "last_checked": 1795919397.8948276
+    "ssl": true,
+    "uptime_percent": 62.22,
+    "asn": "AS32613",
+    "isp": "Leaseweb Canada Inc.",
+    "latency_ms": 3697.89,
+    "last_checked": 1795919967.0068493
+  },
+  {
+    "protocol": "socks4",
+    "ip": "70.38.101.182",
+    "port": 40000,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Montreal",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 44.15,
+    "asn": "AS32613",
+    "isp": "Leaseweb Canada Inc.",
+    "latency_ms": 2509.7,
+    "last_checked": 1795919942.8642201
+  },
+  {
+    "protocol": "socks5",
+    "ip": "162.254.178.133",
+    "port": 1080,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Ignace",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 26.47,
+    "asn": "AS397128",
+    "isp": "Celerity Telecom",
+    "latency_ms": 8145.02,
+    "last_checked": 1795919940.531766
   },
   {
     "protocol": "socks4",
@@ -26,8 +56,8 @@
     "uptime_percent": 24.71,
     "asn": "AS5769",
     "isp": "Le Groupe Videotron Ltee",
-    "latency_ms": 771.92,
-    "last_checked": 1795919384.4698439
+    "latency_ms": 3879.21,
+    "last_checked": 1795919907.9886005
   },
   {
     "protocol": "http",
@@ -38,40 +68,10 @@
     "city": "Beauharnois",
     "anonymity": "elite",
     "ssl": false,
-    "uptime_percent": 57.81,
+    "uptime_percent": 57.82,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 3309.96,
-    "last_checked": 1795919369.1131022
-  },
-  {
-    "protocol": "socks5",
-    "ip": "68.233.127.229",
-    "port": 1080,
-    "country": "Canada",
-    "country_code": "CA",
-    "city": "Montreal",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 39.7,
-    "asn": "AS31898",
-    "isp": "Oracle Corporation",
-    "latency_ms": 16711.96,
-    "last_checked": 1795919368.8639977
-  },
-  {
-    "protocol": "socks5",
-    "ip": "162.254.178.133",
-    "port": 1080,
-    "country": "Canada",
-    "country_code": "CA",
-    "city": "Ignace",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 26.43,
-    "asn": "AS397128",
-    "isp": "Celerity Telecom",
-    "latency_ms": 1597.43,
-    "last_checked": 1795919327.2311745
+    "latency_ms": 1720.58,
+    "last_checked": 1795919872.347286
   }
 ]
