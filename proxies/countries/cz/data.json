@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "193.165.115.78",
-    "port": 1080,
-    "country": "Czechia",
-    "country_code": "CZ",
-    "city": "Prague",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 31.37,
-    "asn": "AS30764",
-    "isp": "PODA a.s.",
-    "latency_ms": 147.86,
-    "last_checked": 1795932847.5564015
-  },
-  {
-    "protocol": "socks5",
-    "ip": "176.62.229.17",
-    "port": 1080,
-    "country": "Czechia",
-    "country_code": "CZ",
-    "city": "Trutnov",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 39.0,
-    "asn": "AS49985",
-    "isp": "IP4ISP z.s.p.o",
-    "latency_ms": 255.21,
-    "last_checked": 1795932844.7809606
-  },
-  {
     "protocol": "http",
     "ip": "46.23.61.97",
     "port": 8080,
@@ -37,12 +7,12 @@
     "country_code": "CZ",
     "city": "Klatovy",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 31.15,
     "asn": "AS197296",
     "isp": "MAXTEL s.r.o. 1",
-    "latency_ms": 10017.23,
-    "last_checked": 1795932779.816511
+    "latency_ms": 9376.46,
+    "last_checked": 1795933482.192481
   },
   {
     "protocol": "http",
@@ -56,22 +26,37 @@
     "uptime_percent": 72.34,
     "asn": "AS24641",
     "isp": "FASTER CZ spol. s r.o.",
-    "latency_ms": 12289.34,
-    "last_checked": 1795932779.6678689
+    "latency_ms": 4518.34,
+    "last_checked": 1795933479.3438213
+  },
+  {
+    "protocol": "socks5",
+    "ip": "176.62.229.17",
+    "port": 1080,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Trutnov",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 39.0,
+    "asn": "AS49985",
+    "isp": "IP4ISP z.s.p.o",
+    "latency_ms": 3305.93,
+    "last_checked": 1795933477.103491
   },
   {
     "protocol": "http",
-    "ip": "91.139.78.174",
+    "ip": "80.79.29.222",
     "port": 3128,
     "country": "Czechia",
     "country_code": "CZ",
-    "city": "Domažlice",
+    "city": "Všenory",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 13.52,
-    "asn": "AS13036",
-    "isp": "T-Mobile Czech Republic a.s.",
-    "latency_ms": 11270.51,
-    "last_checked": 1795932766.6972132
+    "uptime_percent": 32.77,
+    "asn": "AS24971",
+    "isp": "MASTER",
+    "latency_ms": 14498.32,
+    "last_checked": 1795933362.0385845
   }
 ]
