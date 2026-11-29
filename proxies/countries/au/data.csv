@@ -1,6 +1,8 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,210.8.69.103,808,Australia,AU,Sydney,elite,true,97.66,AS7600,AAPT Limited,3765.82,1795995888.6079414
-http,114.111.151.41,80,Australia,AU,Adelaide,elite,false,75.54,AS45577,Intervolve Pty Ltd,8517.22,1795995853.202729
-http,61.29.96.146,80,Australia,AU,Melbourne,anonymous,true,11.38,AS2764,AAPT Limited,10898.91,1795995848.328792
-http,159.196.182.72,8080,Australia,AU,St Helena,transparent,false,25.24,AS4764,Aussie Broadband,7967.55,1795995835.6849413
-http,34.151.152.15,80,Australia,AU,Sydney,elite,false,84.02,AS396982,Google LLC,4010.66,1795995819.4914758
+socks4,168.138.9.147,1080,Australia,AU,Melbourne,elite,true,30.65,AS31898,Oracle Corporation,4076.9,1795996195.8288739
+http,34.151.152.15,80,Australia,AU,Sydney,elite,true,83.5,AS396982,Google LLC,4154.13,1795996185.1013849
+http,114.111.151.41,80,Australia,AU,Adelaide,elite,false,75.54,AS45577,Intervolve Pty Ltd,15701.39,1795996176.2968814
+socks5,168.138.9.147,1080,Australia,AU,Melbourne,elite,true,28.72,AS31898,Oracle Corporation,13151.63,1795996173.337026
+http,61.29.96.146,8000,Australia,AU,Melbourne,anonymous,false,11.59,AS2764,AAPT Limited,9727.4,1795996161.7287652
+socks5,103.248.47.230,1080,Australia,AU,Sydney,elite,true,31.79,AS133417,Dicker Data Ltd,2728.43,1795996156.9616008
+http,210.8.69.103,808,Australia,AU,Sydney,elite,true,97.66,AS7600,AAPT Limited,665.12,1795996131.8177354
