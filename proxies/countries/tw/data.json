@@ -1,32 +1,47 @@
 [
   {
-    "protocol": "http",
-    "ip": "34.81.160.132",
-    "port": 80,
-    "country": "Taiwan",
-    "country_code": "TW",
-    "city": "Taipei",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 45.43,
-    "asn": "AS396982",
-    "isp": "Google LLC",
-    "latency_ms": 686.1,
-    "last_checked": 1795927717.9301283
-  },
-  {
-    "protocol": "http",
+    "protocol": "socks4",
     "ip": "211.22.151.163",
-    "port": 60808,
+    "port": 60909,
     "country": "Taiwan",
     "country_code": "TW",
     "city": "Taichung",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 3.75,
+    "ssl": true,
+    "uptime_percent": 59.0,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 12163.92,
-    "last_checked": 1795927671.3253717
+    "latency_ms": 1049.15,
+    "last_checked": 1795928380.5557213
+  },
+  {
+    "protocol": "socks5",
+    "ip": "37.128.252.5",
+    "port": 1080,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taipei",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 21.05,
+    "asn": "AS61112",
+    "isp": "Akile LTD",
+    "latency_ms": 628.45,
+    "last_checked": 1795928352.8850276
+  },
+  {
+    "protocol": "http",
+    "ip": "59.124.62.9",
+    "port": 3128,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Bade District",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 19.78,
+    "asn": "AS3462",
+    "isp": "Chunghwa Telecom Co., Ltd.",
+    "latency_ms": 15062.66,
+    "last_checked": 1795928205.7595353
   }
 ]
