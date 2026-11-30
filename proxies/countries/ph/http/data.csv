@@ -1,76 +1,103 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,180.190.24.204,8082,Philippines,PH,Marikina City,transparent,true,25.09,AS4775,Globe Telecom,610.17,1796078358.5532508
-http,139.135.181.43,8082,Philippines,PH,Tuguegarao City,transparent,true,25.75,AS17639,ComClark Network & Technology Corp,634.11,1796078357.8836813
-http,139.135.78.150,9999,Philippines,PH,Malajog,transparent,true,16.1,AS139831,Dito Telecommunity Corp.,602.52,1796078357.8000605
-http,49.151.179.255,8082,Philippines,PH,Clark Freeport Zone,transparent,true,30.09,AS9299,Philippine Long Distance Telephone Co.,555.92,1796078353.979059
-http,49.146.230.252,9999,Philippines,PH,Cebu City,transparent,true,39.22,AS9299,Philippine Long Distance Telephone Co.,717.66,1796078352.6585114
-http,180.191.16.9,8085,Philippines,PH,Cabanatuan City,transparent,true,15.0,AS132199,Globe Telecom,678.0,1796078351.572996
-http,119.93.158.162,9090,Philippines,PH,Caloocan,transparent,true,30.47,AS9299,Philippine Long Distance Telephone Co.,2568.02,1796078351.4521916
-http,180.190.185.211,9999,Philippines,PH,Lahug,transparent,false,24.12,AS132199,Globe Telecom,1802.52,1796078349.6026535
-http,124.105.196.148,8081,Philippines,PH,Paco,transparent,true,30.31,AS9299,Philippine Long Distance Telephone Co.,1017.42,1796078348.8698378
-http,124.83.116.153,8081,Philippines,PH,Meycauayan,transparent,true,31.26,AS9299,Philippine Long Distance Telephone Co.,859.97,1796078348.1132963
-http,119.92.188.29,8080,Philippines,PH,City of Muntinlupa,transparent,true,8.59,AS9299,Philippine Long Distance Telephone Co.,3655.74,1796078347.964972
-http,180.191.125.45,8081,Philippines,PH,San Jose del Monte,transparent,false,26.1,AS4775,Globe Telecom,602.22,1796078347.3886778
-http,124.6.156.226,8082,Philippines,PH,San Martin,transparent,true,38.72,AS4775,Globe Telecom,3766.88,1796078347.3487685
-http,124.83.103.89,8082,Philippines,PH,Marilao,transparent,true,48.47,AS9299,Philippine Long Distance Telephone Co.,632.38,1796078346.8018823
-http,126.209.3.199,5050,Philippines,PH,Marawi City,transparent,false,23.2,AS135607,Infinivan Incorporated,1702.72,1796078345.5176866
+http,123.253.137.224,8082,Philippines,PH,Aroroy,transparent,true,37.99,AS17639,ComClark Network & Technology Corp,679.25,1796078650.9967132
+http,222.127.54.16,8080,Philippines,PH,Lahug,transparent,true,26.01,AS132199,INNOVE,3700.41,1796078650.3116956
+http,163.52.18.238,8087,Philippines,PH,Makati City,transparent,true,13.24,AS154845,United Eight Internet Exchange Systems Corporation,845.26,1796078649.80881
+http,49.151.189.78,8082,Philippines,PH,Clark Freeport Zone,transparent,true,25.94,AS9299,Philippine Long Distance Telephone Co.,2207.48,1796078649.5044096
+http,161.49.91.13,1337,Philippines,PH,Pasig,transparent,true,8.42,AS17639,Converge ICT Solution Inc,3261.61,1796078648.5945852
+http,112.208.1.3,3128,Philippines,PH,Los Baños,transparent,true,41.82,AS9299,Philippine Long Distance Telephone Co.,2870.89,1796078648.5438476
+http,180.191.124.188,5555,Philippines,PH,Cagayan de Oro,transparent,true,23.07,AS4775,Globe Telecom,1626.74,1796078647.9280097
+http,180.232.127.250,3128,Philippines,PH,Manila,transparent,true,40.6,AS9658,"Eastern Telecommunications Philippines, Inc.",612.4,1796078646.5627077
+http,180.191.127.7,8082,Philippines,PH,Cagayan de Oro,transparent,true,24.72,AS4775,Globe Telecom,5140.76,1796078644.6878464
+http,180.191.232.182,3128,Philippines,PH,Marilao,transparent,true,34.34,AS4775,Globe Telecom,8116.79,1796078643.548794
+http,120.28.194.248,8282,Philippines,PH,Quezon,transparent,true,19.36,AS132199,Globe Telecom,1062.97,1796078643.462119
+http,161.49.229.3,3128,Philippines,PH,Tarlac City,transparent,false,44.88,AS17639,Converge Information and Communications Technology Solutions,524.47,1796078642.7767625
+http,49.146.230.252,9999,Philippines,PH,Cebu City,transparent,true,39.3,AS9299,Philippine Long Distance Telephone Co.,5587.43,1796078640.277036
+http,124.217.0.75,8082,Philippines,PH,Cebu City,transparent,false,24.0,AS9299,Philippine Long Distance Telephone Co.,1707.87,1796078639.9569817
+http,112.203.60.86,3128,Philippines,PH,Quezon City,transparent,false,47.09,AS9299,Philippine Long Distance Telephone Co.,2393.23,1796078639.676726
+http,122.54.119.79,8080,Philippines,PH,Mariano Marcos,transparent,false,15.04,AS9299,Philippine Long Distance Telephone Co.,3361.78,1796078639.226554
+http,180.191.234.166,8080,Philippines,PH,Marilao,transparent,false,18.0,AS4775,Globe Telecom,1555.79,1796078638.1281204
+http,49.145.48.165,8080,Philippines,PH,Cebu City,transparent,true,25.56,AS9299,Philippine Long Distance Telephone Co.,9112.78,1796078637.2804275
+http,126.209.107.170,8082,Philippines,PH,Cavite,transparent,true,23.81,AS135607,Infinivan Incorporated,2078.63,1796078634.4247496
+http,161.49.219.181,8082,Philippines,PH,Camiling,transparent,true,23.45,AS17639,Converge Information and Communications Technology Solutions,2275.24,1796078633.37792
+http,180.191.59.56,8081,Philippines,PH,Tarlac City,transparent,false,15.59,AS132199,Globe Telecom,5000.51,1796078632.400857
+http,112.201.183.99,8080,Philippines,PH,Taguig,transparent,false,54.21,AS9299,Philippine Long Distance Telephone Co.,4918.9,1796078631.7031033
+http,112.211.80.2,9999,Philippines,PH,Pasig,transparent,false,16.88,AS9299,Philippine Long Distance Telephone Co.,3665.77,1796078631.2957473
+http,124.217.98.2,8082,Philippines,PH,Davao City,transparent,false,39.71,AS9299,Philippine Long Distance Telephone Co.,1533.58,1796078631.2748437
+http,126.209.13.13,8087,Philippines,PH,Manila,transparent,false,31.76,AS135607,Infinivan Incorporated,5689.62,1796078630.5607975
+http,49.151.188.197,3128,Philippines,PH,Clark Freeport Zone,transparent,false,35.62,AS9299,Philippine Long Distance Telephone Co.,7951.4,1796078629.3407478
+http,124.105.108.131,8080,Philippines,PH,Makati City,transparent,false,33.52,AS9299,Philippine Long Distance Telephone Co.,10147.15,1796078628.9118588
+http,180.191.121.151,8080,Philippines,PH,Quezon City,transparent,false,30.35,AS4775,Globe Telecom,2333.98,1796078628.798941
+http,180.191.52.90,5050,Philippines,PH,Tarlac City,transparent,true,21.66,AS132199,Globe Telecom,4912.52,1796078628.7774413
+http,27.49.76.149,8082,Philippines,PH,Pasig,transparent,false,36.58,AS17639,Converge ICT,1586.84,1796078628.2586656
+http,180.190.81.126,5050,Philippines,PH,Cagayan de Oro,transparent,false,18.19,AS4775,Globe Telecom,8789.21,1796078627.8732197
+http,112.203.201.181,8082,Philippines,PH,Quezon City,transparent,false,13.0,AS9299,Philippine Long Distance Telephone Co.,5567.32,1796078627.04819
+http,180.190.187.41,5050,Philippines,PH,Lahug,transparent,false,18.83,AS132199,Globe Telecom,1837.71,1796078627.014297
+http,49.146.232.71,8080,Philippines,PH,Cebu City,transparent,true,43.54,AS9299,Philippine Long Distance Telephone Co.,7051.12,1796078626.4208107
+http,180.190.80.200,3128,Philippines,PH,Cagayan de Oro,transparent,true,36.44,AS4775,Globe Telecom,7994.49,1796078625.586321
+http,112.211.134.23,3128,Philippines,PH,Taguig,transparent,true,46.74,AS9299,Philippine Long Distance Telephone Co.,3280.41,1796078624.4954023
+http,180.191.98.117,8080,Philippines,PH,Makati City,transparent,false,27.75,AS4775,Globe Telecom,7861.26,1796078624.4459746
+http,112.203.116.237,8082,Philippines,PH,Quezon City,transparent,false,38.35,AS9299,Philippine Long Distance Telephone Co.,8162.49,1796078623.7851677
+http,112.198.134.143,8081,Philippines,PH,Nasugbu,transparent,false,24.9,AS132199,Globe Telecom,9554.36,1796078623.5845575
+http,119.92.252.190,8082,Philippines,PH,Quezon City,transparent,false,21.34,AS9299,Philippine Long Distance Telephone Co.,4924.56,1796078621.3299265
+http,161.49.90.70,1337,Philippines,PH,Pasig,transparent,true,21.06,AS17639,Converge ICT Solution Inc,6521.99,1796078621.2447622
+http,112.211.184.62,8282,Philippines,PH,Porac,transparent,true,16.76,AS9299,Philippine Long Distance Telephone Co.,2066.16,1796078621.1654704
+http,61.245.30.166,5050,Philippines,PH,Manila,transparent,false,24.31,AS135607,Infinivan Incorporated,10568.3,1796078620.998481
+http,49.151.12.242,8080,Philippines,PH,Baguio City,transparent,true,50.35,AS9299,Philippine Long Distance Telephone Co.,4406.02,1796078620.8781867
+http,180.190.76.170,8082,Philippines,PH,Cagayan de Oro,transparent,false,25.0,AS4775,Globe Telecom,6135.65,1796078620.8501716
+http,58.69.124.137,8080,Philippines,PH,Antipolo City,transparent,false,39.66,AS9299,Philippine Long Distance Telephone Co.,7762.01,1796078616.816905
+http,112.202.39.39,3128,Philippines,PH,Santa Barbara,transparent,true,49.47,AS9299,Philippine Long Distance Telephone Co.,1620.25,1796078612.5482876
+http,115.147.32.198,8082,Philippines,PH,Makati City,transparent,true,7.4,AS9299,Philippine Long Distance Telephone Co.,2613.65,1796078608.3967512
+http,195.86.215.2,3128,Philippines,PH,Manila,anonymous,true,16.82,AS984,Octopus Web Solution Inc,5358.02,1796078608.181165
+http,112.198.128.171,8083,Philippines,PH,Nasugbu,transparent,true,18.66,AS132199,Globe Telecom,2048.28,1796078607.341816
+http,58.69.175.135,8080,Philippines,PH,Makati City,transparent,false,19.76,AS9299,Philippine Long Distance Telephone Co.,2786.77,1796078606.3603516
+http,112.203.203.41,8082,Philippines,PH,Quezon City,transparent,false,16.77,AS9299,Philippine Long Distance Telephone Co.,5927.93,1796078605.8011644
+http,180.191.100.63,5050,Philippines,PH,Makati City,transparent,true,28.31,AS4775,Globe Telecom,707.34,1796078604.880552
+http,180.190.24.204,8082,Philippines,PH,Marikina City,transparent,false,25.1,AS4775,Globe Telecom,1484.11,1796078603.9487991
+http,124.106.83.244,8083,Philippines,PH,Quezon City,transparent,true,13.61,AS9299,Philippine Long Distance Telephone Co.,1792.29,1796078603.4327288
+http,119.92.188.29,8080,Philippines,PH,City of Muntinlupa,transparent,true,8.59,AS9299,Philippine Long Distance Telephone Co.,1283.42,1796078602.652086
+http,180.194.78.50,8082,Philippines,PH,Bacolod City,transparent,false,25.06,AS9299,Philippine Long Distance Telephone Co.,8447.74,1796078602.554874
+http,124.83.116.153,8081,Philippines,PH,Meycauayan,transparent,false,31.28,AS9299,Philippine Long Distance Telephone Co.,8403.7,1796078602.5424578
+http,180.191.142.132,3128,Philippines,PH,Makati City,transparent,true,41.61,AS4775,Globe Telecom,606.03,1796078602.209374
+http,180.191.142.241,8081,Philippines,PH,Makati City,transparent,true,34.96,AS4775,Globe Telecom,3724.46,1796078595.9967818
+http,180.191.228.36,8082,Philippines,PH,Talisay City,transparent,true,22.9,AS4775,Globe Telecom,7879.7,1796078591.6432521
+http,112.205.218.84,3128,Philippines,PH,Marikina City,transparent,true,34.15,AS9299,Philippine Long Distance Telephone Co.,526.04,1796078591.3524609
+http,139.135.181.43,8082,Philippines,PH,Tuguegarao City,transparent,true,25.77,AS17639,ComClark Network & Technology Corp,929.76,1796078590.1327167
+http,180.191.142.188,8080,Philippines,PH,Makati City,transparent,true,26.7,AS4775,Globe Telecom,9482.22,1796078589.6906617
+http,222.127.206.145,8085,Philippines,PH,Makati City,transparent,true,13.03,AS132199,GLBB,1816.93,1796078589.6451678
+http,119.93.238.244,5050,Philippines,PH,Makati City,transparent,false,25.61,AS9299,Philippine Long Distance Telephone Co.,8485.91,1796078588.4820247
+http,112.205.51.224,3128,Philippines,PH,Mandaluyong,transparent,true,33.41,AS9299,Philippine Long Distance Telephone Co.,773.0,1796078588.359159
+http,112.198.22.122,80,Philippines,PH,Paco,elite,false,67.82,AS4775,Globe Telecom,3772.62,1796078586.0554955
+http,112.202.32.225,8080,Philippines,PH,Santa Barbara,elite,false,29.13,AS9299,Philippine Long Distance Telephone Co.,827.94,1796078585.0210829
+http,112.202.251.188,8082,Philippines,PH,Quezon City,transparent,false,35.88,AS9299,Philippine Long Distance Telephone Co.,2786.77,1796078584.8084555
+http,49.145.52.235,5050,Philippines,PH,Cebu City,transparent,true,38.95,AS9299,Philippine Long Distance Telephone Co.,1448.88,1796078584.727998
+http,112.203.223.38,8082,Philippines,PH,Quezon City,transparent,true,30.31,AS9299,Philippine Long Distance Telephone Co.,5151.65,1796078584.625541
+http,122.53.48.41,8080,Philippines,PH,Makati City,transparent,false,28.02,AS9299,Philippine Long Distance Telephone Co.,1895.4,1796078583.0929554
+http,139.135.78.150,8082,Philippines,PH,Malajog,transparent,true,14.16,AS139831,Dito Telecommunity Corp.,2761.27,1796078578.0705886
+http,112.203.35.174,8082,Philippines,PH,Quezon City,transparent,false,33.82,AS9299,Philippine Long Distance Telephone Co.,919.71,1796078578.0614529
+http,49.151.193.233,8080,Philippines,PH,Baguio City,transparent,false,33.24,AS9299,Philippine Long Distance Telephone Co.,4961.62,1796078576.8761647
+http,49.145.60.7,8080,Philippines,PH,Cebu City,transparent,true,47.41,AS9299,Philippine Long Distance Telephone Co.,3718.92,1796078576.5886838
+http,124.106.122.97,8086,Philippines,PH,Makati City,transparent,true,31.71,AS9299,Philippine Long Distance Telephone Co.,3480.1,1796078576.4200315
+http,222.127.169.27,8086,Philippines,PH,Iloilo City,transparent,false,18.73,AS132199,Globe Telecom Inc.,686.4,1796078574.673177
+http,124.107.110.76,8085,Philippines,PH,Manila,transparent,true,16.76,AS9299,Philippine Long Distance Telephone Co.,1635.35,1796078574.4712403
+http,222.127.155.12,8345,Philippines,PH,Makati City,anonymous,false,30.79,AS132199,Globe Telecom,12223.02,1796078574.3762197
+http,112.207.166.195,8082,Philippines,PH,San Jose del Monte,transparent,true,29.51,AS9299,Philippine Long Distance Telephone Co.,3670.1,1796078574.359064
+http,163.223.105.86,5052,Philippines,PH,Ormoc City,transparent,false,31.12,AS153719,Queens link technology Inc.,1476.48,1796078571.9124193
+http,139.135.77.166,8085,Philippines,PH,Tibigan,transparent,false,24.02,AS139831,Dito Telecommunity Corp.,10410.21,1796078571.5208268
 http,180.191.143.156,8081,Philippines,PH,Makati City,transparent,true,33.77,AS4775,Globe Telecom,3943.49,1796078344.0897033
-http,112.198.134.143,8081,Philippines,PH,Nasugbu,transparent,true,24.9,AS132199,Globe Telecom,7817.35,1796078343.5341904
-http,49.145.60.7,8080,Philippines,PH,Cebu City,transparent,true,46.34,AS9299,Philippine Long Distance Telephone Co.,2987.54,1796078343.2347167
-http,180.190.84.78,8082,Philippines,PH,Cagayan de Oro,transparent,true,43.49,AS4775,Globe Telecom,7703.96,1796078342.8717146
 http,112.211.72.133,9999,Philippines,PH,Antequera,transparent,true,16.96,AS9299,Philippine Long Distance Telephone Co.,8062.42,1796078342.5496495
-http,119.93.128.161,8082,Philippines,PH,Lusacan,transparent,false,24.79,AS9299,Philippine Long Distance Telephone Co.,4208.15,1796078342.1345134
 http,180.191.23.21,8081,Philippines,PH,Cabanatuan City,transparent,true,19.3,AS132199,Globe Telecom,2049.4,1796078341.2709706
 http,116.50.169.3,8088,Philippines,PH,Manila,transparent,false,6.98,AS9658,"Eastern Telecommunications Philippines, Inc.",7717.18,1796078340.5510128
-http,112.201.183.99,8080,Philippines,PH,Taguig,transparent,false,53.36,AS9299,Philippine Long Distance Telephone Co.,830.2,1796078339.5912626
-http,58.69.124.137,8080,Philippines,PH,Antipolo City,transparent,false,39.66,AS9299,Philippine Long Distance Telephone Co.,653.99,1796078339.3437219
-http,180.190.80.43,5050,Philippines,PH,Cagayan de Oro,transparent,false,34.19,AS4775,Globe Telecom,1882.64,1796078338.6747124
-http,180.191.228.36,8082,Philippines,PH,Talisay City,transparent,false,22.9,AS4775,Globe Telecom,728.97,1796078338.6073194
 http,112.203.223.207,8082,Philippines,PH,Quezon City,transparent,false,15.78,AS9299,Philippine Long Distance Telephone Co.,1139.28,1796078335.9657416
 http,180.190.25.55,8082,Philippines,PH,Marikina City,transparent,false,22.48,AS4775,Globe Telecom,8094.78,1796078334.7764444
-http,112.211.134.23,3128,Philippines,PH,Taguig,transparent,true,46.66,AS9299,Philippine Long Distance Telephone Co.,6960.29,1796078332.715699
-http,103.174.12.240,8082,Philippines,PH,Cogon,transparent,true,34.83,AS147178,TierOne Communications International Inc,2236.02,1796078331.7042654
 http,122.54.223.187,5050,Philippines,PH,Quezon City,transparent,true,26.08,AS9299,Philippine Long Distance Telephone Co.,5931.48,1796078328.660331
-http,49.151.189.78,8082,Philippines,PH,Clark Freeport Zone,transparent,true,25.93,AS9299,Philippine Long Distance Telephone Co.,9176.99,1796078327.3847785
-http,58.69.175.135,8080,Philippines,PH,Makati City,transparent,false,19.76,AS9299,Philippine Long Distance Telephone Co.,4774.11,1796078326.96895
 http,126.209.106.104,8080,Philippines,PH,Manila,transparent,true,20.96,AS135607,Infinivan Incorporated,1200.51,1796078326.8371649
-http,139.135.77.166,8085,Philippines,PH,Tibigan,transparent,false,24.02,AS139831,Dito Telecommunity Corp.,8186.88,1796078326.775696
-http,180.190.76.170,8082,Philippines,PH,Cagayan de Oro,transparent,false,24.99,AS4775,Globe Telecom,7001.09,1796078326.5912592
-http,124.217.40.116,8082,Philippines,PH,Lucena City,transparent,false,21.57,AS9299,Philippine Long Distance Telephone Co.,3060.72,1796078326.5549083
-http,124.217.33.148,8082,Philippines,PH,Lucena City,transparent,false,34.18,AS9299,Philippine Long Distance Telephone Co.,5489.26,1796078326.337351
 http,163.52.18.156,8087,Philippines,PH,Makati City,transparent,false,11.99,AS154845,United Eight Internet Exchange Systems Corporation,2771.04,1796078325.5265641
-http,112.203.201.181,8082,Philippines,PH,Quezon City,transparent,false,12.98,AS9299,Philippine Long Distance Telephone Co.,1915.23,1796078325.129206
-http,112.207.166.195,8082,Philippines,PH,San Jose del Monte,transparent,false,29.51,AS9299,Philippine Long Distance Telephone Co.,2021.81,1796078322.8447404
-http,122.54.119.79,8080,Philippines,PH,Mariano Marcos,transparent,true,15.04,AS9299,Philippine Long Distance Telephone Co.,1512.71,1796078321.2632124
-http,112.203.60.86,3128,Philippines,PH,Quezon City,transparent,true,47.04,AS9299,Philippine Long Distance Telephone Co.,2933.35,1796078320.6948657
-http,124.106.83.244,8083,Philippines,PH,Quezon City,transparent,false,13.61,AS9299,Philippine Long Distance Telephone Co.,4930.36,1796078318.5528674
-http,49.145.52.235,5050,Philippines,PH,Cebu City,transparent,false,38.52,AS9299,Philippine Long Distance Telephone Co.,4259.46,1796078318.4646752
-http,161.49.90.70,1337,Philippines,PH,Pasig,transparent,false,21.06,AS17639,Converge ICT Solution Inc,2005.03,1796078317.279584
 http,222.127.167.169,8085,Philippines,PH,Iloilo City,transparent,false,29.23,AS132199,Globe Telecom,8719.59,1796078316.9487853
-http,112.205.218.84,3128,Philippines,PH,Marikina City,transparent,false,33.97,AS9299,Philippine Long Distance Telephone Co.,2165.09,1796078316.52071
 http,126.209.107.122,5050,Philippines,PH,Manila,transparent,false,28.5,AS135607,Infinivan Incorporated,2292.9,1796078316.313217
-http,112.203.116.237,8082,Philippines,PH,Quezon City,transparent,false,38.32,AS9299,Philippine Long Distance Telephone Co.,4491.42,1796078316.1519883
-http,112.198.22.122,80,Philippines,PH,Paco,elite,false,67.82,AS4775,Globe Telecom,6206.06,1796078315.7562742
-http,126.209.13.13,8087,Philippines,PH,Manila,transparent,false,31.76,AS135607,Infinivan Incorporated,2288.79,1796078315.488288
-http,112.202.47.34,3128,Philippines,PH,Santa Barbara,transparent,true,61.63,AS9299,Philippine Long Distance Telephone Co.,2345.78,1796078313.9528816
 http,222.127.76.123,8082,Philippines,PH,Lahug,transparent,false,13.82,AS132199,INNOVE,7971.49,1796078313.0325487
-http,124.83.118.108,8082,Philippines,PH,Meycauayan,transparent,false,39.05,AS9299,Philippine Long Distance Telephone Co.,3136.33,1796078311.589264
 http,222.127.232.128,9999,Philippines,PH,Lahug,transparent,false,23.05,AS132199,GLBB,12081.81,1796078310.896864
-http,115.147.32.198,8082,Philippines,PH,Makati City,transparent,true,7.4,AS9299,Philippine Long Distance Telephone Co.,1738.44,1796078310.57491
-http,180.191.32.67,5050,Philippines,PH,Cabanatuan City,transparent,false,22.2,AS132199,Globe Telecom,11332.85,1796078308.6309752
-http,49.146.233.166,8081,Philippines,PH,Cebu City,transparent,true,31.41,AS9299,Philippine Long Distance Telephone Co.,2252.06,1796078308.0745213
-http,180.232.171.210,8080,Philippines,PH,Manila,transparent,false,16.77,AS9658,"Eastern Telecommunications Philippines, Inc.",665.33,1796078307.692867
-http,119.93.120.93,8081,Philippines,PH,Makati City,transparent,false,34.32,AS9299,Philippine Long Distance Telephone Co.,3934.78,1796078303.1387234
 http,124.6.164.229,8085,Philippines,PH,Lahug,transparent,true,11.73,AS132199,INNOVE,4234.4,1796078301.3767824
-http,180.191.142.188,8080,Philippines,PH,Makati City,transparent,true,26.7,AS4775,Globe Telecom,615.11,1796078300.835599
-http,116.50.169.5,8088,Philippines,PH,Manila,transparent,false,5.63,AS9658,"Eastern Telecommunications Philippines, Inc.",4667.65,1796078298.480886
-http,124.217.0.75,8082,Philippines,PH,Cebu City,transparent,false,24.0,AS9299,Philippine Long Distance Telephone Co.,2820.24,1796078296.452944
 http,82.22.54.135,5050,Philippines,PH,Ormoc City,transparent,true,27.83,AS205489,Code Asset LTD,1376.3,1796078294.6208384
 http,124.106.223.156,9999,Philippines,PH,Paranaque City,transparent,false,13.89,AS9299,Philippine Long Distance Telephone Co.,2145.55,1796078294.113061
 http,180.190.184.233,8082,Philippines,PH,Lahug,transparent,false,9.39,AS132199,Globe Telecom,8725.8,1796078293.7289674
-http,222.127.169.27,8086,Philippines,PH,Iloilo City,transparent,true,18.73,AS132199,Globe Telecom Inc.,8456.54,1796078282.4207115
 http,115.147.254.250,6040,Philippines,PH,Quezon City,transparent,true,23.03,AS9299,Philippine Long Distance Telephone Co.,4599.27,1796078272.9287004
-http,120.28.194.248,8282,Philippines,PH,Quezon,transparent,false,19.36,AS132199,Globe Telecom,4070.77,1796078269.870761
-http,161.49.91.13,1337,Philippines,PH,Pasig,transparent,false,8.42,AS17639,Converge ICT Solution Inc,1311.1,1796078267.4144187
-http,195.86.215.2,3128,Philippines,PH,Manila,anonymous,true,16.82,AS984,Octopus Web Solution Inc,16077.9,1796078247.7210329
-http,112.203.223.38,8082,Philippines,PH,Quezon City,transparent,false,30.31,AS9299,Philippine Long Distance Telephone Co.,5279.96,1796078194.4282742
