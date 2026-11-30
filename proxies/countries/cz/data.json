@@ -1,33 +1,18 @@
 [
   {
-    "protocol": "http",
-    "ip": "185.82.238.42",
-    "port": 8888,
+    "protocol": "socks5",
+    "ip": "176.62.229.17",
+    "port": 1080,
     "country": "Czechia",
     "country_code": "CZ",
-    "city": "Kunovice",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 10.28,
-    "asn": "AS42908",
-    "isp": "O2 Czech Republic, a.s.",
-    "latency_ms": 806.32,
-    "last_checked": 1796072077.9894552
-  },
-  {
-    "protocol": "http",
-    "ip": "46.23.61.97",
-    "port": 8080,
-    "country": "Czechia",
-    "country_code": "CZ",
-    "city": "Klatovy",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 30.63,
-    "asn": "AS197296",
-    "isp": "MAXTEL s.r.o. 1",
-    "latency_ms": 8571.04,
-    "last_checked": 1796072058.6970487
+    "city": "Trutnov",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 39.42,
+    "asn": "AS49985",
+    "isp": "IP4ISP z.s.p.o",
+    "latency_ms": 138.58,
+    "last_checked": 1796072365.8576527
   },
   {
     "protocol": "socks5",
@@ -38,11 +23,26 @@
     "city": "Prague",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 31.52,
+    "uptime_percent": 31.51,
     "asn": "AS30764",
     "isp": "PODA a.s.",
-    "latency_ms": 3737.98,
-    "last_checked": 1796072041.6571646
+    "latency_ms": 1118.47,
+    "last_checked": 1796072364.0489516
+  },
+  {
+    "protocol": "http",
+    "ip": "46.23.61.97",
+    "port": 8080,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Klatovy",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 30.64,
+    "asn": "AS197296",
+    "isp": "MAXTEL s.r.o. 1",
+    "latency_ms": 8846.75,
+    "last_checked": 1796072344.3208313
   },
   {
     "protocol": "http",
@@ -56,7 +56,37 @@
     "uptime_percent": 29.93,
     "asn": "AS42189",
     "isp": "Druzstvo EUROSIGNAL",
-    "latency_ms": 9591.37,
-    "last_checked": 1796072022.35842
+    "latency_ms": 2671.74,
+    "last_checked": 1796072319.1703637
+  },
+  {
+    "protocol": "http",
+    "ip": "185.82.238.42",
+    "port": 8888,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Kunovice",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 10.28,
+    "asn": "AS42908",
+    "isp": "O2 Czech Republic, a.s.",
+    "latency_ms": 2737.02,
+    "last_checked": 1796072238.155329
+  },
+  {
+    "protocol": "http",
+    "ip": "188.127.247.152",
+    "port": 3128,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Veselí nad Lužnicí",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 13.42,
+    "asn": "AS62212",
+    "isp": "SmartApe OU",
+    "latency_ms": 7230.64,
+    "last_checked": 1796072138.654744
   }
 ]
