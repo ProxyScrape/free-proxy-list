@@ -1,21 +1,6 @@
 [
   {
     "protocol": "socks5",
-    "ip": "57.128.249.250",
-    "port": 9052,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Warsaw",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 51.42,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 316.41,
-    "last_checked": 1796031588.8903472
-  },
-  {
-    "protocol": "socks5",
     "ip": "109.95.175.64",
     "port": 1080,
     "country": "Poland",
@@ -23,11 +8,11 @@
     "city": "Kurzętnik",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 36.47,
+    "uptime_percent": 36.48,
     "asn": "AS43420",
     "isp": "TVK ELtronik Brodnica",
-    "latency_ms": 3598.59,
-    "last_checked": 1796031572.5428045
+    "latency_ms": 337.1,
+    "last_checked": 1796032185.9906409
   },
   {
     "protocol": "socks4",
@@ -41,8 +26,23 @@
     "uptime_percent": 44.06,
     "asn": "AS197418",
     "isp": "KONTAKT",
-    "latency_ms": 17261.36,
-    "last_checked": 1796031571.8003783
+    "latency_ms": 3452.02,
+    "last_checked": 1796032181.8003404
+  },
+  {
+    "protocol": "http",
+    "ip": "80.51.61.1",
+    "port": 8080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Bukowina Tatrzańska",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 15.72,
+    "asn": "AS5617",
+    "isp": "Orange Polska Spolka Akcyjna",
+    "latency_ms": 2363.7,
+    "last_checked": 1796032171.1676772
   },
   {
     "protocol": "http",
@@ -52,26 +52,41 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 67.89,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 13812.48,
-    "last_checked": 1796031564.061066
+    "latency_ms": 14214.35,
+    "last_checked": 1796032152.1847003
   },
   {
     "protocol": "http",
-    "ip": "185.32.4.210",
-    "port": 8090,
+    "ip": "151.115.60.148",
+    "port": 3128,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Chociwel",
-    "anonymity": "transparent",
+    "city": "Warsaw",
+    "anonymity": "elite",
     "ssl": false,
-    "uptime_percent": 15.01,
-    "asn": "AS60645",
-    "isp": "AS Consulting Sp. z o. o.",
-    "latency_ms": 8125.51,
-    "last_checked": 1796031528.8028274
+    "uptime_percent": 9.97,
+    "asn": "AS12876",
+    "isp": "Scaleway SAS",
+    "latency_ms": 13555.24,
+    "last_checked": 1796032126.4116564
+  },
+  {
+    "protocol": "http",
+    "ip": "78.9.234.55",
+    "port": 8080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Wroclaw",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 15.8,
+    "asn": "AS12741",
+    "isp": "Netia SA",
+    "latency_ms": 5361.11,
+    "last_checked": 1796032056.035756
   }
 ]
