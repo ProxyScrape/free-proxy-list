@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "168.138.9.147",
+    "protocol": "http",
+    "ip": "159.196.182.72",
+    "port": 8080,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "St Helena",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 25.21,
+    "asn": "AS4764",
+    "isp": "Aussie Broadband",
+    "latency_ms": 2090.07,
+    "last_checked": 1796073225.0639393
+  },
+  {
+    "protocol": "socks5",
+    "ip": "103.248.47.230",
     "port": 1080,
     "country": "Australia",
     "country_code": "AU",
-    "city": "Melbourne",
+    "city": "Sydney",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 30.62,
-    "asn": "AS31898",
-    "isp": "Oracle Corporation",
-    "latency_ms": 8845.36,
-    "last_checked": 1796072946.5065708
+    "uptime_percent": 31.78,
+    "asn": "AS133417",
+    "isp": "Dicker Data Ltd",
+    "latency_ms": 8808.78,
+    "last_checked": 1796073215.647499
   },
   {
     "protocol": "http",
@@ -26,22 +41,22 @@
     "uptime_percent": 75.54,
     "asn": "AS45577",
     "isp": "Intervolve Pty Ltd",
-    "latency_ms": 4762.96,
-    "last_checked": 1796072910.93843
+    "latency_ms": 5680.05,
+    "last_checked": 1796073214.0200906
   },
   {
-    "protocol": "http",
-    "ip": "202.174.103.98",
-    "port": 3128,
+    "protocol": "socks4",
+    "ip": "168.138.9.147",
+    "port": 1080,
     "country": "Australia",
     "country_code": "AU",
-    "city": "Brisbane",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 37.74,
-    "asn": "AS4851",
-    "isp": "Host Networks",
-    "latency_ms": 670.91,
-    "last_checked": 1796072857.977739
+    "city": "Melbourne",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 30.62,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 9205.51,
+    "last_checked": 1796073208.6864471
   }
 ]
