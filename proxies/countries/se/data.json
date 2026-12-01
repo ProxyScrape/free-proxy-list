@@ -1,6 +1,6 @@
 [
   {
-    "protocol": "socks5",
+    "protocol": "socks4",
     "ip": "31.77.18.217",
     "port": 10000,
     "country": "Sweden",
@@ -8,11 +8,11 @@
     "city": "Stockholm",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 81.18,
+    "uptime_percent": 55.81,
     "asn": "AS219337",
     "isp": "Play2go - Fzco",
-    "latency_ms": 3228.67,
-    "last_checked": 1796114391.1428216
+    "latency_ms": 1785.41,
+    "last_checked": 1796114979.5186086
   },
   {
     "protocol": "socks5",
@@ -26,11 +26,11 @@
     "uptime_percent": 94.23,
     "asn": "AS35100",
     "isp": "Patrik Lagerman",
-    "latency_ms": 783.44,
-    "last_checked": 1796114368.5867267
+    "latency_ms": 5264.21,
+    "last_checked": 1796114962.8581069
   },
   {
-    "protocol": "socks4",
+    "protocol": "http",
     "ip": "31.77.18.217",
     "port": 10000,
     "country": "Sweden",
@@ -38,11 +38,26 @@
     "city": "Stockholm",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 55.79,
+    "uptime_percent": 78.77,
     "asn": "AS219337",
     "isp": "Play2go - Fzco",
-    "latency_ms": 8362.76,
-    "last_checked": 1796114364.877041
+    "latency_ms": 571.15,
+    "last_checked": 1796114947.5403945
+  },
+  {
+    "protocol": "socks5",
+    "ip": "31.77.18.217",
+    "port": 10000,
+    "country": "Sweden",
+    "country_code": "SE",
+    "city": "Stockholm",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 81.21,
+    "asn": "AS219337",
+    "isp": "Play2go - Fzco",
+    "latency_ms": 4672.66,
+    "last_checked": 1796114942.2032685
   },
   {
     "protocol": "http",
@@ -52,41 +67,11 @@
     "country_code": "SE",
     "city": "Stockholm",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 85.2,
+    "ssl": true,
+    "uptime_percent": 85.18,
     "asn": "AS219337",
     "isp": "Play2go - Fzco",
-    "latency_ms": 3559.09,
-    "last_checked": 1796114359.158748
-  },
-  {
-    "protocol": "http",
-    "ip": "194.14.207.87",
-    "port": 8001,
-    "country": "Sweden",
-    "country_code": "SE",
-    "city": "Stockholm",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 66.23,
-    "asn": "AS206170",
-    "isp": "Yelles AB",
-    "latency_ms": 14490.1,
-    "last_checked": 1796114343.0614686
-  },
-  {
-    "protocol": "http",
-    "ip": "46.59.120.87",
-    "port": 81,
-    "country": "Sweden",
-    "country_code": "SE",
-    "city": "Halmstad",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 28.7,
-    "asn": "AS8473",
-    "isp": "Bahnhof Internet",
-    "latency_ms": 2440.19,
-    "last_checked": 1796114288.1170566
+    "latency_ms": 1242.24,
+    "last_checked": 1796114923.5589607
   }
 ]
