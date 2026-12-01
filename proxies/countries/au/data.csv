@@ -1,4 +1,5 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,114.111.151.41,80,Australia,AU,Adelaide,elite,false,75.56,AS45577,Intervolve Pty Ltd,3731.07,1796143141.0427308
-http,61.29.96.146,80,Australia,AU,Melbourne,anonymous,false,11.41,AS2764,AAPT Limited,2796.84,1796143068.5293221
-http,61.29.96.146,8000,Australia,AU,Melbourne,anonymous,false,11.62,AS2764,AAPT Limited,6772.39,1796143037.5483384
+socks5,168.138.9.147,1080,Australia,AU,Melbourne,elite,true,28.74,AS31898,Oracle Corporation,3011.31,1796143721.1404378
+socks4,168.138.9.147,1080,Australia,AU,Melbourne,elite,true,30.6,AS31898,Oracle Corporation,9052.23,1796143720.9411802
+http,114.111.151.41,80,Australia,AU,Adelaide,elite,false,75.56,AS45577,Intervolve Pty Ltd,6624.71,1796143702.9078405
+http,61.29.96.146,80,Australia,AU,Melbourne,anonymous,true,11.41,AS2764,AAPT Limited,8554.69,1796143656.384364
