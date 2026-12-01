@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "180.149.95.214",
-    "port": 4153,
-    "country": "Mongolia",
-    "country_code": "MN",
-    "city": "Altai",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 20.94,
-    "asn": "AS45204",
-    "isp": "Gemnet",
-    "latency_ms": 1607.48,
-    "last_checked": 1796088558.9951444
-  },
-  {
     "protocol": "http",
     "ip": "202.21.101.37",
     "port": 8088,
@@ -22,11 +7,26 @@
     "country_code": "MN",
     "city": "Ulan Bator",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 31.29,
     "asn": "AS9484",
     "isp": "Mobinet LLC",
-    "latency_ms": 5499.03,
-    "last_checked": 1796088499.971053
+    "latency_ms": 766.24,
+    "last_checked": 1796089142.7218497
+  },
+  {
+    "protocol": "http",
+    "ip": "43.242.241.47",
+    "port": 8080,
+    "country": "Mongolia",
+    "country_code": "MN",
+    "city": "Ulan Bator",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 15.09,
+    "asn": "AS17882",
+    "isp": "MCS Com Co Ltd",
+    "latency_ms": 4779.07,
+    "last_checked": 1796089118.0927248
   }
 ]
