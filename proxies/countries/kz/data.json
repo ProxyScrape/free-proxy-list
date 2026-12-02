@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "91.185.20.162",
-    "port": 8080,
+    "protocol": "socks5",
+    "ip": "46.235.83.76",
+    "port": 1080,
     "country": "Kazakhstan",
     "country_code": "KZ",
     "city": "Astana",
-    "anonymity": "transparent",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 28.06,
+    "asn": "AS35104",
+    "isp": "Jusan Mobile JSC",
+    "latency_ms": 1007.02,
+    "last_checked": 1796219511.674303
+  },
+  {
+    "protocol": "http",
+    "ip": "188.241.217.138",
+    "port": 3128,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Astana",
+    "anonymity": "elite",
     "ssl": false,
-    "uptime_percent": 25.12,
-    "asn": "AS41798",
-    "isp": "TTC Network",
-    "latency_ms": 5715.72,
-    "last_checked": 1796219018.6950505
+    "uptime_percent": 24.94,
+    "asn": "AS207333",
+    "isp": "LLP \"Kompaniya Hoster.KZ\"",
+    "latency_ms": 13955.77,
+    "last_checked": 1796219497.811805
   },
   {
     "protocol": "http",
@@ -22,26 +37,11 @@
     "country_code": "KZ",
     "city": "Astana",
     "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 68.4,
+    "ssl": false,
+    "uptime_percent": 68.48,
     "asn": "AS207333",
     "isp": "LLP \"Kompaniya Hoster.KZ\"",
-    "latency_ms": 2375.67,
-    "last_checked": 1796219009.1214967
-  },
-  {
-    "protocol": "socks5",
-    "ip": "46.235.83.76",
-    "port": 1080,
-    "country": "Kazakhstan",
-    "country_code": "KZ",
-    "city": "Astana",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 28.05,
-    "asn": "AS35104",
-    "isp": "Jusan Mobile JSC",
-    "latency_ms": 8228.61,
-    "last_checked": 1796218990.9112887
+    "latency_ms": 5382.23,
+    "last_checked": 1796219468.580723
   }
 ]
