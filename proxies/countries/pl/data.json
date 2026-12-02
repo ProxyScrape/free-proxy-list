@@ -1,18 +1,63 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "46.151.118.108",
-    "port": 5678,
+    "protocol": "http",
+    "ip": "78.9.234.55",
+    "port": 8080,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Lipsko",
+    "city": "Wroclaw",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 15.81,
+    "asn": "AS12741",
+    "isp": "Netia SA",
+    "latency_ms": 2372.09,
+    "last_checked": 1796230786.048098
+  },
+  {
+    "protocol": "socks5",
+    "ip": "195.14.112.144",
+    "port": 1080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Osiek",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 43.8,
-    "asn": "AS197418",
-    "isp": "KONTAKT",
-    "latency_ms": 1589.53,
-    "last_checked": 1796230173.3608048
+    "uptime_percent": 46.16,
+    "asn": "AS198537",
+    "isp": "Kamil Turon trading as KAMNET",
+    "latency_ms": 1219.44,
+    "last_checked": 1796230783.6260312
+  },
+  {
+    "protocol": "http",
+    "ip": "78.9.232.205",
+    "port": 8080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Świnoujście",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 12.96,
+    "asn": "AS12741",
+    "isp": "Netia SA",
+    "latency_ms": 3276.26,
+    "last_checked": 1796230771.6249034
+  },
+  {
+    "protocol": "socks5",
+    "ip": "57.128.249.250",
+    "port": 9052,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Warsaw",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 51.48,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 818.68,
+    "last_checked": 1796230753.6166618
   },
   {
     "protocol": "http",
@@ -22,11 +67,11 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 67.46,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 15564.86,
-    "last_checked": 1796230144.2500067
+    "latency_ms": 15825.74,
+    "last_checked": 1796230686.8424678
   }
 ]
