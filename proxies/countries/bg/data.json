@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "31.211.142.115",
-    "port": 8192,
+    "protocol": "socks4",
+    "ip": "46.10.198.10",
+    "port": 4153,
     "country": "Bulgaria",
     "country_code": "BG",
-    "city": "Pleven",
+    "city": "Sofia",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 43.26,
-    "asn": "AS197897",
-    "isp": "5KOM",
-    "latency_ms": 3980.78,
-    "last_checked": 1796209764.4743445
+    "uptime_percent": 43.35,
+    "asn": "AS8866",
+    "isp": "Vivacom Bulgaria EAD",
+    "latency_ms": 148.63,
+    "last_checked": 1796210387.1834126
+  },
+  {
+    "protocol": "socks5",
+    "ip": "194.182.178.90",
+    "port": 1080,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 31.41,
+    "asn": "AS61098",
+    "isp": "Akenes SA",
+    "latency_ms": 547.73,
+    "last_checked": 1796210380.5373769
   },
   {
     "protocol": "http",
@@ -22,11 +37,41 @@
     "country_code": "BG",
     "city": "Sofia",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 18.29,
     "asn": "AS8717",
     "isp": "A1 Bulgaria EAD",
-    "latency_ms": 7297.85,
-    "last_checked": 1796209749.04078
+    "latency_ms": 9857.61,
+    "last_checked": 1796210358.317075
+  },
+  {
+    "protocol": "http",
+    "ip": "78.154.10.164",
+    "port": 3128,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 28.43,
+    "asn": "AS8866",
+    "isp": "BTC-BROADBAND",
+    "latency_ms": 6772.0,
+    "last_checked": 1796210313.5656095
+  },
+  {
+    "protocol": "http",
+    "ip": "213.169.33.3",
+    "port": 8001,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 18.24,
+    "asn": "AS8717",
+    "isp": "A1 Bulgaria EAD",
+    "latency_ms": 10904.94,
+    "last_checked": 1796210285.250774
   }
 ]
