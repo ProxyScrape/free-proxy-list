@@ -1,4 +1,6 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,61.29.96.146,80,Australia,AU,Melbourne,anonymous,false,11.45,AS2764,AAPT Limited,2679.47,1796298200.3232083
-http,114.111.151.41,80,Australia,AU,Adelaide,elite,false,75.64,AS45577,Intervolve Pty Ltd,6100.63,1796298177.863797
-http,159.196.182.72,8080,Australia,AU,St Helena,transparent,false,25.27,AS4764,Aussie Fibre Pty Ltd,3312.08,1796298175.268894
+socks5,168.138.9.147,1080,Australia,AU,Melbourne,elite,true,28.53,AS31898,Oracle Corporation,6050.53,1796298562.2457771
+http,61.29.96.146,80,Australia,AU,Melbourne,anonymous,false,11.46,AS2764,AAPT Limited,6673.75,1796298539.7074492
+socks5,159.196.163.64,80,Australia,AU,Sydney,elite,true,27.49,AS4764,Aussie Broadband,1528.2,1796298527.8196304
+http,114.111.151.41,80,Australia,AU,Adelaide,elite,false,75.64,AS45577,Intervolve Pty Ltd,5073.37,1796298509.7583766
+http,159.196.182.72,8080,Australia,AU,St Helena,transparent,true,25.27,AS4764,Aussie Fibre Pty Ltd,5889.71,1796298409.3544211
