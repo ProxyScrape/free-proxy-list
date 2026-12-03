@@ -1,21 +1,40 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-socks5,160.251.176.185,1080,Japan,JP,Chiyoda City,elite,true,99.17,AS58791,"GMO Internet, Inc",4403.87,1796318289.6008117
-socks5,45.77.27.98,10805,Japan,JP,Minamishinagawa,elite,true,93.96,AS20473,The Constant Company,5605.2,1796318285.9560583
-socks5,45.77.27.98,10801,Japan,JP,Minamishinagawa,elite,true,94.51,AS20473,The Constant Company,4027.93,1796318283.225256
-http,180.34.95.17,8080,Japan,JP,Yokohama,transparent,true,94.44,AS4713,NTT Communications Corporation,999.04,1796318282.7003062
-socks5,152.69.202.88,1080,Japan,JP,Osaka,elite,true,61.05,AS31898,Oracle Corporation,11699.53,1796318281.0822995
-socks5,158.101.152.7,7890,Japan,JP,Tokyo,elite,true,85.68,AS31898,Oracle Corporation,1239.61,1796318281.0566816
-http,47.79.33.142,3128,Japan,JP,Tokyo,transparent,false,55.99,AS45102,Alibaba.com LLC,2196.07,1796318277.136826
-socks5,132.226.7.23,30277,Japan,JP,Tokyo,elite,true,38.1,AS31898,Oracle Corporation,14204.13,1796318276.2619822
-http,4.189.247.239,3128,Japan,JP,Tokyo,anonymous,true,36.87,AS8075,Microsoft Corporation,8323.14,1796318269.0113568
-http,47.245.30.253,8080,Japan,JP,Tokyo,elite,true,7.64,AS45102,Alibaba Cloud LLC,11903.24,1796318266.8436327
-socks4,158.101.152.7,7890,Japan,JP,Tokyo,elite,true,71.65,AS31898,Oracle Corporation,1091.95,1796318265.9755554
-http,172.235.193.199,3128,Japan,JP,Osaka,transparent,true,17.09,AS63949,"Akamai Technologies, Inc.",14900.59,1796318259.131042
-http,61.118.38.234,60808,Japan,JP,Ishigaki,elite,false,9.47,AS4713,Open Computer Network,4975.05,1796318253.211075
-http,158.101.152.7,7890,Japan,JP,Tokyo,elite,true,84.88,AS31898,Oracle Corporation,687.88,1796318245.8154726
-http,160.248.7.177,80,Japan,JP,Honchō,elite,false,29.97,AS2514,"NTT PC Communications, Inc.",8072.4,1796318244.8440542
-socks5,8.216.40.169,7890,Japan,JP,Tokyo,elite,true,24.66,AS45102,"Alibaba (US) Technology Co., Ltd.",1283.87,1796318243.9147625
-http,8.209.255.13,3128,Japan,JP,Tokyo,elite,true,81.2,AS45102,"Alibaba (US) Technology Co., Ltd.",718.34,1796318225.1895247
-http,140.238.32.108,3128,Japan,JP,Tokyo,elite,true,84.63,AS31898,Oracle Corporation,2699.24,1796318185.479413
-http,64.176.55.231,8886,Japan,JP,Osaka,elite,false,18.21,AS20473,"The Constant Company, LLC",14491.66,1796318185.0281122
-http,116.58.162.45,3128,Japan,JP,Toshima City,transparent,true,30.89,AS2514,INTERLINK,14886.38,1796318178.388376
+socks5,139.162.78.109,1080,Japan,JP,Tokyo,elite,true,55.89,AS63949,"Akamai Technologies, Inc.",1268.18,1796318698.258492
+http,8.221.139.222,9080,Japan,JP,Tokyo,elite,false,1.13,AS45102,"Alibaba (US) Technology Co., Ltd.",2495.21,1796318696.722689
+http,8.221.139.222,8028,Japan,JP,Tokyo,elite,false,1.14,AS45102,"Alibaba (US) Technology Co., Ltd.",2487.0,1796318696.5225124
+socks5,101.36.104.46,10808,Japan,JP,Tokyo,elite,true,92.62,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,2425.33,1796318694.672292
+socks5,158.101.152.7,7890,Japan,JP,Tokyo,elite,true,85.69,AS31898,Oracle Corporation,2361.14,1796318689.1661189
+socks5,160.251.176.185,1080,Japan,JP,Chiyoda City,elite,true,99.17,AS58791,"GMO Internet, Inc",2706.59,1796318688.8460364
+socks5,101.36.104.239,10808,Japan,JP,Tokyo,elite,true,93.42,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,1538.62,1796318687.6552474
+http,158.101.152.7,7890,Japan,JP,Tokyo,elite,true,84.89,AS31898,Oracle Corporation,812.36,1796318682.759885
+socks5,8.221.138.111,1080,Japan,JP,Tokyo,elite,true,1.38,AS45102,"Alibaba (US) Technology Co., Ltd.",6503.25,1796318682.114808
+socks5,8.221.138.111,9080,Japan,JP,Tokyo,elite,true,1.48,AS45102,"Alibaba (US) Technology Co., Ltd.",6491.06,1796318681.312101
+socks5,8.221.138.111,40,Japan,JP,Tokyo,elite,true,1.28,AS45102,"Alibaba (US) Technology Co., Ltd.",6497.4,1796318679.8837793
+socks5,8.221.138.111,8045,Japan,JP,Tokyo,elite,true,1.47,AS45102,"Alibaba (US) Technology Co., Ltd.",6502.44,1796318679.1598902
+socks5,8.221.138.111,8080,Japan,JP,Tokyo,elite,true,1.52,AS45102,"Alibaba (US) Technology Co., Ltd.",6508.87,1796318678.5772796
+socks4,158.101.152.7,7890,Japan,JP,Tokyo,elite,true,71.65,AS31898,Oracle Corporation,933.93,1796318677.056065
+socks5,8.221.138.111,100,Japan,JP,Tokyo,elite,true,1.44,AS45102,"Alibaba (US) Technology Co., Ltd.",7996.43,1796318676.7188349
+socks5,8.221.138.111,3129,Japan,JP,Tokyo,elite,true,1.49,AS45102,"Alibaba (US) Technology Co., Ltd.",8179.46,1796318676.4894326
+socks5,8.221.138.111,5060,Japan,JP,Tokyo,elite,true,1.39,AS45102,"Alibaba (US) Technology Co., Ltd.",8711.71,1796318675.8465135
+socks5,8.221.138.111,8443,Japan,JP,Tokyo,elite,true,1.46,AS45102,"Alibaba (US) Technology Co., Ltd.",9951.2,1796318674.5510798
+http,137.220.146.244,20000,Japan,JP,Tokyo,elite,true,51.05,AS152194,CTG Server Ltd.,2497.37,1796318673.7294488
+http,8.209.255.13,3128,Japan,JP,Tokyo,elite,true,81.2,AS45102,"Alibaba (US) Technology Co., Ltd.",964.45,1796318673.2268023
+socks5,45.77.27.98,10802,Japan,JP,Minamishinagawa,elite,true,92.09,AS20473,The Constant Company,3804.22,1796318673.0470338
+socks5,8.221.138.111,46691,Japan,JP,Tokyo,elite,true,1.41,AS45102,"Alibaba (US) Technology Co., Ltd.",13614.17,1796318671.9520667
+socks5,8.221.138.111,35,Japan,JP,Tokyo,elite,true,1.54,AS45102,"Alibaba (US) Technology Co., Ltd.",14594.71,1796318670.245287
+socks5,43.165.133.188,9050,Japan,JP,Tokyo,elite,true,30.43,AS132203,Shenzhen Tencent Computer Systems Company Limited,11721.63,1796318664.7443116
+socks4,8.221.141.88,4334,Japan,JP,Tokyo,elite,true,1.4,AS45102,"Alibaba (US) Technology Co., Ltd.",4135.45,1796318654.778527
+socks5,172.105.192.212,9080,Japan,JP,Tokyo,elite,true,29.94,AS63949,Akamai Technologies,1658.49,1796318650.0221682
+http,180.34.95.17,8080,Japan,JP,Yokohama,transparent,true,94.43,AS4713,NTT Communications Corporation,1001.8,1796318645.099717
+socks4,8.221.141.88,5006,Japan,JP,Tokyo,elite,true,1.36,AS45102,"Alibaba (US) Technology Co., Ltd.",13735.7,1796318644.7971816
+socks4,8.221.141.88,5400,Japan,JP,Tokyo,elite,true,1.33,AS45102,"Alibaba (US) Technology Co., Ltd.",13929.98,1796318644.6009927
+http,140.238.32.108,3128,Japan,JP,Tokyo,elite,true,84.63,AS31898,Oracle Corporation,671.82,1796318644.2239962
+socks5,45.77.27.98,10801,Japan,JP,Minamishinagawa,elite,true,94.51,AS20473,The Constant Company,4264.67,1796318638.7994242
+http,130.33.157.174,3128,Japan,JP,Tokyo,anonymous,true,30.55,AS8075,Microsoft Corporation,6726.46,1796318638.6696248
+http,47.245.30.253,8080,Japan,JP,Tokyo,elite,true,7.64,AS45102,Alibaba Cloud LLC,9569.19,1796318622.1171525
+http,172.235.215.227,3128,Japan,JP,Osaka,transparent,true,28.92,AS63949,"Akamai Technologies, Inc.",6789.12,1796318614.8416164
+http,4.189.247.239,3128,Japan,JP,Tokyo,anonymous,false,36.88,AS8075,Microsoft Corporation,4783.61,1796318600.773722
+http,8.216.40.169,7890,Japan,JP,Tokyo,elite,false,30.87,AS45102,"Alibaba (US) Technology Co., Ltd.",1269.98,1796318598.265783
+http,47.74.46.81,8047,Japan,JP,Tokyo,elite,false,1.13,AS45102,Alibaba Cloud LLC,5538.49,1796318592.3007982
+http,116.58.162.45,3128,Japan,JP,Toshima City,transparent,false,30.89,AS2514,INTERLINK,13031.08,1796318586.1545339
+http,45.43.60.220,8080,Japan,JP,Tokyo,elite,false,78.04,AS135377,Zenlayer Inc,14746.41,1796318529.9535315
