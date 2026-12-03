@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "78.9.232.205",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "46.151.118.108",
+    "port": 5678,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Świnoujście",
-    "anonymity": "transparent",
+    "city": "Lipsko",
+    "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 12.98,
-    "asn": "AS12741",
-    "isp": "Netia SA",
-    "latency_ms": 5573.18,
-    "last_checked": 1796315896.3506515
+    "uptime_percent": 43.69,
+    "asn": "AS197418",
+    "isp": "KONTAKT",
+    "latency_ms": 2387.22,
+    "last_checked": 1796316282.6038485
+  },
+  {
+    "protocol": "socks5",
+    "ip": "57.128.249.250",
+    "port": 9052,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Warsaw",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 51.44,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 849.71,
+    "last_checked": 1796316273.1295583
   },
   {
     "protocol": "http",
@@ -26,7 +41,22 @@
     "uptime_percent": 67.31,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 13925.81,
-    "last_checked": 1796315879.2658947
+    "latency_ms": 15373.04,
+    "last_checked": 1796316263.7626698
+  },
+  {
+    "protocol": "http",
+    "ip": "185.32.4.210",
+    "port": 8070,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Szczecin",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 29.6,
+    "asn": "AS60645",
+    "isp": "AS Consulting Sp. z o. o.",
+    "latency_ms": 1478.76,
+    "last_checked": 1796316160.6084585
   }
 ]
