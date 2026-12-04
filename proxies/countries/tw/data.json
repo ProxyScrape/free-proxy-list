@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "211.22.151.163",
-    "port": 60909,
-    "country": "Taiwan",
-    "country_code": "TW",
-    "city": "Taichung",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 51.74,
-    "asn": "AS3462",
-    "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 8191.24,
-    "last_checked": 1796396940.6698768
-  },
-  {
     "protocol": "http",
     "ip": "34.81.160.132",
     "port": 80,
@@ -26,8 +11,23 @@
     "uptime_percent": 45.86,
     "asn": "AS396982",
     "isp": "Google LLC",
-    "latency_ms": 4947.9,
-    "last_checked": 1796396938.8286152
+    "latency_ms": 3823.3,
+    "last_checked": 1796397573.132677
+  },
+  {
+    "protocol": "socks4",
+    "ip": "103.136.250.154",
+    "port": 1080,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taipei",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 34.8,
+    "asn": "AS138915",
+    "isp": "Kaopu Cloud HK Limited",
+    "latency_ms": 995.65,
+    "last_checked": 1796397566.033788
   },
   {
     "protocol": "http",
@@ -37,11 +37,41 @@
     "country_code": "TW",
     "city": "Xindian District",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 9.12,
     "asn": "AS18429",
     "isp": "Extra-Lan Technologies Co., LTD",
-    "latency_ms": 8722.47,
-    "last_checked": 1796396828.5160167
+    "latency_ms": 2347.03,
+    "last_checked": 1796397564.0408003
+  },
+  {
+    "protocol": "socks4",
+    "ip": "211.22.151.163",
+    "port": 60909,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taichung",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 51.73,
+    "asn": "AS3462",
+    "isp": "Chunghwa Telecom Co., Ltd.",
+    "latency_ms": 8284.2,
+    "last_checked": 1796397548.2674472
+  },
+  {
+    "protocol": "http",
+    "ip": "210.61.216.63",
+    "port": 60808,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taipei",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 6.46,
+    "asn": "AS3462",
+    "isp": "Chunghwa Telecom Co., Ltd.",
+    "latency_ms": 8231.66,
+    "last_checked": 1796397489.0200534
   }
 ]
