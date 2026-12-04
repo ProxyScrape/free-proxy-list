@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "46.151.118.108",
-    "port": 5678,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Lipsko",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 43.68,
-    "asn": "AS197418",
-    "isp": "KONTAKT",
-    "latency_ms": 2132.43,
-    "last_checked": 1796360092.2777672
-  },
-  {
     "protocol": "socks5",
     "ip": "178.183.91.132",
     "port": 1080,
@@ -23,11 +8,26 @@
     "city": "Leszno",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 53.1,
+    "uptime_percent": 53.34,
     "asn": "AS12912",
     "isp": "T-Mobile Polska S.A.",
-    "latency_ms": 4498.2,
-    "last_checked": 1796360081.7801096
+    "latency_ms": 2115.14,
+    "last_checked": 1796360376.4569762
+  },
+  {
+    "protocol": "http",
+    "ip": "80.51.61.1",
+    "port": 8080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Bukowina Tatrzańska",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 15.74,
+    "asn": "AS5617",
+    "isp": "Orange Polska Spolka Akcyjna",
+    "latency_ms": 1989.3,
+    "last_checked": 1796360375.7087996
   },
   {
     "protocol": "http",
@@ -38,25 +38,40 @@
     "city": "Warsaw",
     "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 71.74,
+    "uptime_percent": 71.67,
     "asn": "AS197226",
     "isp": "\"SPRINT\" S.A.",
-    "latency_ms": 2934.33,
-    "last_checked": 1796360060.2772303
+    "latency_ms": 3677.63,
+    "last_checked": 1796360366.6968892
   },
   {
-    "protocol": "socks5",
-    "ip": "109.95.175.64",
-    "port": 1080,
+    "protocol": "http",
+    "ip": "185.32.4.210",
+    "port": 8090,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Kurzętnik",
-    "anonymity": "elite",
+    "city": "Chociwel",
+    "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 37.0,
-    "asn": "AS43420",
-    "isp": "TVK ELtronik Brodnica",
-    "latency_ms": 7427.22,
-    "last_checked": 1796360057.149794
+    "uptime_percent": 14.8,
+    "asn": "AS60645",
+    "isp": "AS Consulting Sp. z o. o.",
+    "latency_ms": 10822.78,
+    "last_checked": 1796360342.5168107
+  },
+  {
+    "protocol": "http",
+    "ip": "51.38.129.42",
+    "port": 3169,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Wroclaw",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 67.23,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 15095.93,
+    "last_checked": 1796360196.6910486
   }
 ]
