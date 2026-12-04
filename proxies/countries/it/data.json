@@ -1,21 +1,6 @@
 [
   {
     "protocol": "http",
-    "ip": "45.142.134.5",
-    "port": 8080,
-    "country": "Italy",
-    "country_code": "IT",
-    "city": "Avezzano",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 27.01,
-    "asn": "AS203540",
-    "isp": "AZ EBGP RETAIL DYNAMIC",
-    "latency_ms": 4398.78,
-    "last_checked": 1796414059.6450477
-  },
-  {
-    "protocol": "http",
     "ip": "77.242.177.57",
     "port": 3128,
     "country": "Italy",
@@ -26,8 +11,8 @@
     "uptime_percent": 55.92,
     "asn": "AS42669",
     "isp": "MegaWeb",
-    "latency_ms": 1635.32,
-    "last_checked": 1796414050.390605
+    "latency_ms": 2352.07,
+    "last_checked": 1796414341.469789
   },
   {
     "protocol": "http",
@@ -41,8 +26,38 @@
     "uptime_percent": 95.85,
     "asn": "AS31898",
     "isp": "Oracle Corporation",
-    "latency_ms": 214.04,
-    "last_checked": 1796414038.101002
+    "latency_ms": 5820.22,
+    "last_checked": 1796414334.9554715
+  },
+  {
+    "protocol": "socks5",
+    "ip": "77.81.230.90",
+    "port": 9050,
+    "country": "Italy",
+    "country_code": "IT",
+    "city": "Arezzo",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 25.83,
+    "asn": "AS31034",
+    "isp": "Aruba S.p.A.",
+    "latency_ms": 15771.46,
+    "last_checked": 1796414330.932048
+  },
+  {
+    "protocol": "http",
+    "ip": "149.86.203.217",
+    "port": 8080,
+    "country": "Italy",
+    "country_code": "IT",
+    "city": "Vinci",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 7.04,
+    "asn": "AS60501",
+    "isp": "Sirius Technology SRL",
+    "latency_ms": 9526.17,
+    "last_checked": 1796414329.371719
   },
   {
     "protocol": "http",
@@ -52,12 +67,12 @@
     "country_code": "IT",
     "city": "Rivoli",
     "anonymity": "elite",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 34.31,
     "asn": "AS31898",
     "isp": "Oracle Corporation",
-    "latency_ms": 5013.93,
-    "last_checked": 1796414005.1410666
+    "latency_ms": 6624.3,
+    "last_checked": 1796414318.1496692
   },
   {
     "protocol": "http",
@@ -71,7 +86,22 @@
     "uptime_percent": 24.66,
     "asn": "AS44092",
     "isp": "Mywic Costumers",
-    "latency_ms": 4535.6,
-    "last_checked": 1796413976.2333987
+    "latency_ms": 1176.04,
+    "last_checked": 1796414267.524765
+  },
+  {
+    "protocol": "http",
+    "ip": "45.142.134.5",
+    "port": 8080,
+    "country": "Italy",
+    "country_code": "IT",
+    "city": "Avezzano",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 27.01,
+    "asn": "AS203540",
+    "isp": "AZ EBGP RETAIL DYNAMIC",
+    "latency_ms": 1364.42,
+    "last_checked": 1796414261.888747
   }
 ]
