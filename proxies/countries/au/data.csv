@@ -1,4 +1,6 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,114.111.151.41,80,Australia,AU,Adelaide,elite,false,75.71,AS45577,Intervolve Pty Ltd,3776.48,1796371139.3930256
-http,202.174.103.98,3128,Australia,AU,Brisbane,transparent,true,37.85,AS4851,Host Networks,4185.76,1796371120.1168766
-http,61.29.96.146,8000,Australia,AU,Melbourne,anonymous,false,11.67,AS2764,AAPT Limited,14456.31,1796371058.2768753
+socks4,168.138.9.147,1080,Australia,AU,Melbourne,elite,true,30.45,AS31898,Oracle Corporation,7205.04,1796371747.0950053
+http,114.111.151.41,80,Australia,AU,Adelaide,elite,false,75.71,AS45577,Intervolve Pty Ltd,3493.55,1796371745.4633574
+socks5,103.248.47.230,1080,Australia,AU,Sydney,elite,true,31.56,AS133417,Dicker Data Ltd,4799.49,1796371742.3613613
+socks5,168.138.9.147,1080,Australia,AU,Melbourne,elite,true,28.47,AS31898,Oracle Corporation,8553.96,1796371727.3283873
+http,202.174.103.98,3128,Australia,AU,Brisbane,transparent,false,37.86,AS4851,Host Networks,2651.66,1796371681.7727158
