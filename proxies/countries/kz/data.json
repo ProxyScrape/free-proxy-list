@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "37.151.124.215",
-    "port": 3128,
+    "protocol": "socks5",
+    "ip": "31.169.30.214",
+    "port": 1080,
     "country": "Kazakhstan",
     "country_code": "KZ",
     "city": "Kyzylorda",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 35.68,
+    "ssl": true,
+    "uptime_percent": 42.9,
     "asn": "AS9198",
     "isp": "JSC Kazakhtelecom",
-    "latency_ms": 2574.17,
-    "last_checked": 1796501360.718866
+    "latency_ms": 1692.07,
+    "last_checked": 1796501962.6955256
+  },
+  {
+    "protocol": "http",
+    "ip": "92.240.243.117",
+    "port": 81,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Almaty",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 28.09,
+    "asn": "AS58289",
+    "isp": "Kazakhstan Network Communication LLP",
+    "latency_ms": 2603.76,
+    "last_checked": 1796501904.5652258
   }
 ]
