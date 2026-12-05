@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "http",
-    "ip": "185.128.240.2",
-    "port": 3128,
+    "protocol": "socks5",
+    "ip": "185.100.85.64",
+    "port": 1080,
     "country": "Romania",
     "country_code": "RO",
-    "city": "Drobeta-Turnu Severin",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 24.22,
-    "asn": "AS49052",
-    "isp": "Data ZYX SRL",
-    "latency_ms": 7473.75,
-    "last_checked": 1796450946.7848
+    "city": "Bucharest",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 35.79,
+    "asn": "AS200651",
+    "isp": "FlokiNET ehf",
+    "latency_ms": 1016.43,
+    "last_checked": 1796451271.801004
   },
   {
     "protocol": "http",
@@ -26,7 +26,22 @@
     "uptime_percent": 16.34,
     "asn": "AS9050",
     "isp": "Romtelecom",
-    "latency_ms": 2968.04,
-    "last_checked": 1796450922.1888585
+    "latency_ms": 3465.17,
+    "last_checked": 1796451254.748878
+  },
+  {
+    "protocol": "socks4",
+    "ip": "93.115.174.1",
+    "port": 1080,
+    "country": "Romania",
+    "country_code": "RO",
+    "city": "Covasna",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 29.57,
+    "asn": "AS39531",
+    "isp": "Alter-NET SRL",
+    "latency_ms": 7406.76,
+    "last_checked": 1796451222.2967844
   }
 ]
