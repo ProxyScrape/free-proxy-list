@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
+    "protocol": "socks5",
     "ip": "103.233.207.34",
-    "port": 8080,
+    "port": 1080,
     "country": "Myanmar",
     "country_code": "MM",
     "city": "Yangon",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 46.16,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 65.7,
     "asn": "AS133524",
     "isp": "Global technology",
-    "latency_ms": 8344.52,
-    "last_checked": 1796564101.9179146
+    "latency_ms": 1958.0,
+    "last_checked": 1796564592.8701384
+  },
+  {
+    "protocol": "http",
+    "ip": "103.153.202.201",
+    "port": 8181,
+    "country": "Myanmar",
+    "country_code": "MM",
+    "city": "Tachilek",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 28.99,
+    "asn": "AS140091",
+    "isp": "Shwe Mahar MAE Khong Industrial Company Limited",
+    "latency_ms": 8278.51,
+    "last_checked": 1796564536.1932673
   }
 ]
