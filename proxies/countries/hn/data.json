@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "http",
-    "ip": "45.190.13.17",
-    "port": 999,
+    "protocol": "socks4",
+    "ip": "45.190.13.12",
+    "port": 1080,
     "country": "Honduras",
     "country_code": "HN",
     "city": "Puerto Cortés",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 27.05,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 38.63,
     "asn": "AS269934",
     "isp": "AIR NETWORK S. DE R. L. DE C.V.",
-    "latency_ms": 9422.43,
-    "last_checked": 1796561356.5057552
+    "latency_ms": 1759.75,
+    "last_checked": 1796561881.299409
   },
   {
     "protocol": "http",
@@ -22,11 +22,26 @@
     "country_code": "HN",
     "city": "San Pedro Sula",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 32.03,
     "asn": "AS27932",
     "isp": "Redes y Telecomunicaciones",
-    "latency_ms": 2468.25,
-    "last_checked": 1796561345.6312296
+    "latency_ms": 1392.1,
+    "last_checked": 1796561830.8064427
+  },
+  {
+    "protocol": "http",
+    "ip": "181.119.190.196",
+    "port": 999,
+    "country": "Honduras",
+    "country_code": "HN",
+    "city": "Las Trojes",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 26.67,
+    "asn": "AS52468",
+    "isp": "Ufinet Panama S.A.",
+    "latency_ms": 10187.06,
+    "last_checked": 1796561772.8887227
   }
 ]
