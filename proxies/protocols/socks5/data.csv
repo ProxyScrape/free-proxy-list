@@ -1,31 +1,353 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-socks5,109.111.179.214,10808,Russia,RU,Rechnik,elite,true,30.45,AS34757,Sibirskie Seti Ltd.,948.61,1796516092.0549092
-socks5,92.205.186.129,1080,France,FR,Strasbourg,elite,true,66.85,AS21499,Host Europe GmbH,10786.87,1796516081.5527465
-socks5,47.250.51.110,1234,Malaysia,MY,Kuala Lumpur,elite,true,1.45,AS45102,Alibaba Cloud LLC,9764.53,1796516081.1119905
-socks5,8.221.138.111,13,Japan,JP,Tokyo,elite,true,1.44,AS45102,"Alibaba (US) Technology Co., Ltd.",6473.05,1796516080.8665297
-socks5,8.221.138.111,111,Japan,JP,Tokyo,elite,true,1.46,AS45102,"Alibaba (US) Technology Co., Ltd.",6512.65,1796516078.4921649
-socks5,47.250.51.110,808,Malaysia,MY,Kuala Lumpur,elite,true,1.53,AS45102,Alibaba Cloud LLC,13538.34,1796516078.347635
-socks5,47.250.51.110,13,Malaysia,MY,Kuala Lumpur,elite,true,1.5,AS45102,Alibaba Cloud LLC,13714.45,1796516077.1513627
-socks5,128.199.202.122,1080,Singapore,SG,Singapore,elite,true,54.76,AS14061,"DigitalOcean, LLC",682.88,1796516077.1409278
-socks5,49.13.22.249,10814,Germany,DE,Falkenstein,elite,true,62.45,AS24940,Hetzner Online GmbH,8255.63,1796516077.1062171
-socks5,47.250.51.110,138,Malaysia,MY,Kuala Lumpur,elite,true,1.39,AS45102,Alibaba Cloud LLC,14250.14,1796516076.6407526
-socks5,8.221.138.111,9000,Japan,JP,Tokyo,elite,true,1.45,AS45102,"Alibaba (US) Technology Co., Ltd.",8063.07,1796516076.1194985
-socks5,8.221.138.111,40,Japan,JP,Tokyo,elite,true,1.29,AS45102,"Alibaba (US) Technology Co., Ltd.",8509.21,1796516075.6684327
-socks5,8.221.138.111,9080,Japan,JP,Tokyo,elite,true,1.48,AS45102,"Alibaba (US) Technology Co., Ltd.",8560.54,1796516075.6161962
-socks5,8.221.138.111,46691,Japan,JP,Tokyo,elite,true,1.43,AS45102,"Alibaba (US) Technology Co., Ltd.",10159.23,1796516074.0119545
-socks5,8.221.138.111,5060,Japan,JP,Tokyo,elite,true,1.4,AS45102,"Alibaba (US) Technology Co., Ltd.",11028.72,1796516073.152295
-socks5,8.221.138.111,100,Japan,JP,Tokyo,elite,true,1.45,AS45102,"Alibaba (US) Technology Co., Ltd.",13645.26,1796516071.2244773
-socks5,8.221.138.111,19,Japan,JP,Tokyo,elite,true,1.5,AS45102,"Alibaba (US) Technology Co., Ltd.",13794.89,1796516071.0644665
-socks5,8.221.138.111,9200,Japan,JP,Tokyo,elite,true,1.45,AS45102,"Alibaba (US) Technology Co., Ltd.",15212.35,1796516068.9731114
-socks5,47.254.36.213,8000,United States,US,Minkler,elite,true,1.38,AS45102,Alibaba Cloud LLC,9650.58,1796516065.570181
-socks5,47.254.36.213,8888,United States,US,Minkler,elite,true,1.33,AS45102,Alibaba Cloud LLC,13544.04,1796516062.163942
-socks5,47.254.36.213,808,United States,US,Minkler,elite,true,1.29,AS45102,Alibaba Cloud LLC,15496.58,1796516059.8163683
-socks5,149.129.226.9,5441,Indonesia,ID,Jakarta,elite,true,1.26,AS45102,Alibaba.com Singapore E-Commerce Private Limited,7387.48,1796516055.6750607
-socks5,149.129.226.9,9160,Indonesia,ID,Jakarta,elite,true,1.08,AS45102,Alibaba.com Singapore E-Commerce Private Limited,9382.83,1796516053.794263
-socks5,47.91.115.179,1234,United Arab Emirates,AE,Dubai,elite,true,1.5,AS45102,Alibaba Cloud LLC,7102.13,1796516052.2071652
-socks5,8.210.17.35,9090,Hong Kong,HK,Hong Kong,elite,true,1.4,AS45102,Alibaba.com LLC,6364.83,1796516051.5219603
-socks5,8.210.17.35,8444,Hong Kong,HK,Hong Kong,elite,true,1.33,AS45102,Alibaba.com LLC,6362.41,1796516050.7800891
-socks5,47.91.115.179,4002,United Arab Emirates,AE,Dubai,elite,true,1.45,AS45102,Alibaba Cloud LLC,9279.33,1796516050.5019321
-socks5,47.91.115.179,98,United Arab Emirates,AE,Dubai,elite,true,1.4,AS45102,Alibaba Cloud LLC,13337.83,1796516046.4772859
-socks5,8.210.17.35,9080,Hong Kong,HK,Hong Kong,elite,true,1.36,AS45102,Alibaba.com LLC,10359.78,1796516045.0040984
-socks5,8.210.17.35,312,Hong Kong,HK,Hong Kong,elite,true,1.33,AS45102,Alibaba.com LLC,11795.18,1796516043.6332376
+socks5,45.61.188.134,44499,United States,US,Miami,elite,true,93.82,AS53667,FranTech Solutions,588.43,1796516567.0148387
+socks5,188.113.182.218,1080,Russia,RU,Yuzhno-Sakhalinsk,elite,true,38.9,AS51004,Sakhalin Cable Telesystems Ltd,908.92,1796516566.8066545
+socks5,188.75.3.66,1080,Russia,RU,Moscow,elite,true,23.56,AS48209,OOO LANCRONIX,1282.7,1796516566.3560724
+socks5,192.252.210.233,4145,United Kingdom,GB,London,elite,true,58.14,AS46562,Performive LLC,891.75,1796516566.3101637
+socks5,199.116.114.11,4145,United States,US,Los Angeles,elite,true,54.03,AS46562,Performive LLC,993.02,1796516566.151387
+socks5,104.222.245.104,20167,United States,US,Los Angeles,elite,true,87.21,AS22552,eSited Solutions,929.5,1796516566.057606
+socks5,199.66.182.232,4145,United States,US,Hampton,elite,true,99.21,AS20081,NET2ATLANTA.COM LLC,910.89,1796516565.7793193
+socks5,210.79.191.99,1080,Indonesia,ID,Cicurug,elite,true,89.19,AS136052,PT KEBUN NARA SANTOSA,1517.6,1796516565.5664954
+socks5,107.174.30.94,1080,United States,US,Buffalo,elite,true,95.24,AS27176,DataWagon LLC,910.87,1796516565.383149
+socks5,182.53.197.41,1080,Thailand,TH,Chiang Mai,elite,true,22.02,AS23969,TOT Public Company Limited,2045.63,1796516565.2840383
+socks5,95.31.52.151,1080,Russia,RU,Bryansk,elite,true,28.68,AS8402,"PJSC ""Vimpelcom""",1385.75,1796516565.2519977
+socks5,104.222.245.104,20000,United States,US,Los Angeles,elite,true,97.34,AS22552,eSited Solutions,926.65,1796516565.1014838
+socks5,163.61.54.211,1080,Indonesia,ID,Passi,elite,true,28.59,AS153577,PT NETWORK SOLUTION PERSADA,1376.69,1796516565.0920324
+socks5,104.222.242.132,20000,United States,US,Los Angeles,elite,true,97.09,AS22552,eSited Solutions,925.02,1796516565.0654068
+socks5,103.88.234.239,40004,Mexico,MX,Mexico City,elite,true,77.37,AS396356,Latitude.sh,1321.21,1796516565.0014224
+socks5,137.74.12.203,1080,France,FR,Roubaix,elite,true,99.26,AS16276,OVH SAS,609.61,1796516564.9712584
+socks5,5.75.133.113,10802,Germany,DE,Nuremberg,elite,true,78.2,AS24940,Hetzner Online GmbH,2689.5,1796516564.901846
+socks5,72.37.216.68,4145,United States,US,Beverly Hills,elite,true,53.77,AS46562,Performive LLC,993.47,1796516564.854834
+socks5,69.87.200.101,20202,United States,US,Los Angeles,elite,true,89.81,AS22552,eSited Solutions,910.37,1796516564.8527856
+socks5,77.238.237.253,41414,The Netherlands,NL,Amsterdam,elite,true,23.37,AS216071,Servers Tech Fzco,1614.74,1796516564.5652587
+socks5,5.255.117.250,1080,The Netherlands,NL,Dronten,elite,true,82.71,AS60404,The Infrastructure Group B.V.,66.11,1796516564.558937
+socks5,199.66.183.251,4145,United States,US,Hampton,elite,true,99.6,AS20081,NET2ATLANTA.COM LLC,931.81,1796516564.5576077
+socks5,45.194.33.12,30002,Hong Kong,HK,Hong Kong,elite,true,99.17,AS138995,Antbox Network Limited,1195.66,1796516564.5563707
+socks5,107.174.30.92,1080,United States,US,Buffalo,elite,true,99.0,AS27176,DataWagon LLC,910.69,1796516564.554862
+socks5,109.111.179.214,10808,Russia,RU,Rechnik,elite,true,30.58,AS34757,Sibirskie Seti Ltd.,2959.65,1796516564.554198
+socks5,219.79.192.18,5001,Hong Kong,HK,Causeway Bay,elite,true,99.03,AS4760,Hong Kong Telecommunications (HKT) Limited Mass Internet,1137.76,1796516564.5499275
+socks5,183.106.215.208,1080,South Korea,KR,Gyeongju,elite,true,92.79,AS4766,Korea Telecom,1742.15,1796516564.0254948
+socks5,223.254.131.51,10802,Hong Kong,HK,Tsuen Wan,elite,true,81.48,AS40004,"CONRADIT, LLC",2710.94,1796516564.0234253
+socks5,184.170.248.5,4145,United States,US,Atlanta,elite,true,58.15,AS46562,Performive LLC,885.99,1796516563.8862112
+socks5,72.195.34.35,27360,United States,US,Irvine,elite,true,65.62,AS22773,Cox Communications Inc.,1978.53,1796516563.849819
+socks5,72.49.49.11,31034,United States,US,Fort Thomas,elite,true,99.63,AS6181,Fuse Internet Access,1115.54,1796516563.695738
+socks5,43.246.208.159,3128,Hong Kong,HK,Mong Kok,elite,true,55.85,AS132883,Hong Kong San Ai Net Int'l Limited,2660.7,1796516563.6773267
+socks5,194.44.255.112,8090,Ukraine,UA,Lviv,elite,true,43.12,AS3255,LLC EKSINTECH,230.47,1796516563.5220664
+socks5,8.218.41.24,8099,Hong Kong,HK,Hong Kong,elite,true,89.91,AS45102,"Alibaba (US) Technology Co., Ltd.",1119.64,1796516563.4492807
+socks5,110.76.144.112,1080,Indonesia,ID,Juranalas,elite,true,26.26,AS140481,PT Pika Media Komunika,1556.55,1796516563.372274
+socks5,184.181.217.194,4145,United States,US,Pensacola,elite,true,76.25,AS22773,Cox Communications Inc.,1140.05,1796516563.3268707
+socks5,69.87.200.101,20000,United States,US,Los Angeles,elite,true,91.74,AS22552,eSited Solutions,901.48,1796516563.0737185
+socks5,46.235.83.76,1080,Kazakhstan,KZ,Astana,elite,true,28.44,AS35104,Jusan Mobile JSC,1923.9,1796516562.9103818
+socks5,98.191.0.47,4145,United States,US,Roanoke,elite,true,71.01,AS22773,Cox Communications Inc.,1092.02,1796516562.5424738
+socks5,167.99.3.26,6053,United States,US,North Bergen,elite,true,2.17,AS14061,"DigitalOcean, LLC",532.16,1796516562.4986289
+socks5,45.198.11.115,1082,Indonesia,ID,Colomadu,elite,true,25.36,AS142386,PT Jaringan Lintas Artha,2367.42,1796516562.460315
+socks5,91.107.179.68,10809,Germany,DE,Frankfurt Am Main,elite,true,80.61,AS24940,Hetzner Online AG,2667.51,1796516562.2477849
+socks5,142.190.95.154,1080,United States,US,Gulfport,elite,true,29.8,AS13760,Uniti Fiber Holdings Inc.,2260.13,1796516562.215295
+socks5,160.251.176.185,1080,Japan,JP,Chiyoda City,elite,true,99.2,AS58791,"GMO Internet, Inc",1916.17,1796516562.078011
+socks5,5.75.133.113,10814,Germany,DE,Nuremberg,elite,true,71.75,AS24940,Hetzner Online GmbH,5525.2,1796516561.8800218
+socks5,149.88.72.174,5555,Hong Kong,HK,Kwai Chung,elite,true,93.68,AS401696,cognetcloud INC,3791.03,1796516561.7334914
+socks5,200.4.107.137,1080,Brazil,BR,Feira de Santana,elite,true,30.63,AS269719,Alciole Telecom,2762.25,1796516561.7331095
+socks5,64.176.7.157,10808,Chile,CL,Santiago,elite,true,75.45,AS20473,The Constant Company,1283.37,1796516561.7253883
+socks5,65.21.252.66,10808,Finland,FI,Helsinki,elite,true,77.62,AS24940,Hetzner Online GmbH,1871.24,1796516561.6400802
+socks5,183.60.148.6,20000,China,CN,Guangzhou,elite,true,98.38,AS134763,CHINANET Guangdong province network,1210.21,1796516561.3932054
+socks5,134.175.238.113,1080,China,CN,Guangzhou,elite,true,45.79,AS45090,Shenzhen Tencent Computer Systems Company Limited,3073.21,1796516561.3892362
+socks5,38.172.125.42,1080,United States,US,Lubbock,elite,true,28.78,AS13693,Vexus Fiber,879.16,1796516561.2456608
+socks5,97.68.153.2,1080,United States,US,Kissimmee,elite,true,42.67,AS33363,Charter Communications,1761.8,1796516561.0488107
+socks5,43.108.84.178,1080,South Korea,KR,Seoul,elite,true,97.71,AS45102,"Alibaba (US) Technology Co., Ltd.",1631.02,1796516560.8804758
+socks5,184.178.172.11,4145,United States,US,Roanoke,elite,true,76.33,AS22773,Cox Communications Inc.,1128.79,1796516560.8144975
+socks5,31.77.105.154,1080,Finland,FI,Helsinki,elite,true,95.08,AS213520,Senko Digital LLC,441.67,1796516560.7864
+socks5,95.64.176.90,1080,Russia,RU,Moscow,elite,true,30.1,AS8359,MTS PJSC,3693.2,1796516560.7734215
+socks5,91.238.123.147,1080,Germany,DE,Frankfurt am Main,elite,true,58.51,AS58212,dataforest GmbH,1452.59,1796516560.5847623
+socks5,185.247.141.86,1080,Finland,FI,Helsinki,elite,true,66.2,AS51765,Oy Crea Nova Hosting Solution Ltd,223.72,1796516560.3477626
+socks5,64.176.224.126,1080,South Korea,KR,Seoul,elite,true,77.72,AS20473,"The Constant Company, LLC",1360.05,1796516560.3444912
+socks5,91.199.137.21,10000,Czechia,CZ,Veselí nad Lužnicí,elite,true,71.38,AS62212,SmartApe OU,6098.77,1796516560.3381972
+socks5,103.239.52.100,1080,Cambodia,KH,Phnom Penh,elite,true,40.23,AS23673,"COGETEL Co., Ltd",2366.16,1796516560.1271348
+socks5,45.92.177.187,9050,Russia,RU,St Petersburg,elite,true,8.17,AS49505,JSC Selectel,4719.02,1796516560.0312154
+socks5,192.252.209.158,4145,United States,US,Atlanta,elite,true,58.21,AS46562,Performive LLC,902.86,1796516560.0199373
+socks5,192.111.134.10,4145,United States,US,Los Angeles,elite,true,53.91,AS46562,Performive LLC,1019.26,1796516559.9058828
+socks5,208.102.51.6,58208,United States,US,Cincinnati,elite,true,99.51,AS6181,Fuse Internet Access,1168.71,1796516559.7942877
+socks5,66.231.128.103,1080,United States,US,Gainesville,elite,true,29.82,AS10674,Gainesville Regional Utilities,737.66,1796516559.440512
+socks5,45.194.33.12,30001,Hong Kong,HK,Hong Kong,elite,true,99.35,AS138995,Antbox Network Limited,1092.43,1796516559.3455837
+socks5,49.12.99.250,9050,Germany,DE,Falkenstein,elite,true,18.8,AS24940,Hetzner Online GmbH,7966.84,1796516559.1757648
+socks5,24.249.199.4,4145,United States,US,San Diego,elite,true,65.92,AS22773,Cox Communications Inc.,1060.43,1796516559.1264222
+socks5,79.98.32.125,1080,Turkey,TR,Adana,elite,true,24.33,AS216472,High Speed For Internet Services L.L.C,3411.29,1796516559.0524116
+socks5,185.173.179.184,34567,Russia,RU,Yekaterinburg,elite,true,22.86,AS206873,GalaxyStar LLC,8784.15,1796516559.0520422
+socks5,86.110.194.159,1080,Russia,RU,Moscow,elite,true,43.73,AS29182,JSC IOT,4737.85,1796516558.9199936
+socks5,49.13.22.249,10811,Germany,DE,Falkenstein,elite,true,77.13,AS24940,Hetzner Online GmbH,1912.69,1796516558.8446429
+socks5,199.66.183.226,4145,United States,US,Hampton,elite,true,99.65,AS20081,NET2ATLANTA.COM LLC,903.84,1796516558.677296
+socks5,5.255.123.162,1080,The Netherlands,NL,Dronten,elite,true,89.79,AS60404,The Infrastructure Group B.V.,5168.79,1796516558.5657978
+socks5,185.194.190.28,1080,Germany,DE,Frankfurt am Main,elite,true,74.5,AS200315,NetConnect Innovations LLC,6428.43,1796516558.365987
+socks5,8.211.194.78,6666,United Kingdom,GB,London,elite,true,1.4,AS45102,"Alibaba (US) Technology Co., Ltd.",6105.07,1796516558.3523757
+socks5,176.9.107.170,1083,Germany,DE,Falkenstein,elite,true,68.93,AS24940,Hetzner Online GmbH,154.82,1796516558.3396416
+socks5,91.238.123.208,1080,Germany,DE,Frankfurt am Main,elite,true,58.66,AS58212,dataforest GmbH,1627.4,1796516558.3198302
+socks5,43.160.245.155,8080,Singapore,SG,Singapore,elite,true,76.06,AS132203,Shenzhen Tencent Computer Systems Company Limited,4772.46,1796516558.2722266
+socks5,216.68.128.121,4145,United States,US,Cincinnati,elite,true,99.59,AS6181,Cincinnati Bell Telephone Company LLC,1159.97,1796516558.1582944
+socks5,45.155.69.220,1080,The Netherlands,NL,Amsterdam,elite,true,87.14,AS214927,PSB HOSTING LTD,2071.73,1796516558.0278227
+socks5,184.181.178.33,4145,United States,US,Pensacola,elite,true,71.03,AS22773,Cox Communications Inc.,8268.83,1796516558.0257812
+socks5,8.218.48.35,8099,Hong Kong,HK,Hong Kong,elite,true,94.1,AS45102,"Alibaba (US) Technology Co., Ltd.",1743.14,1796516558.020454
+socks5,66.42.224.229,41679,United States,US,Cincinnati,elite,true,99.59,AS6181,Cincinnati Bell Telephone Company LLC,1145.96,1796516558.0030065
+socks5,139.100.18.39,1080,Ukraine,UA,Vinnytsia,elite,true,73.52,AS211190,Quicknet LLC,235.83,1796516557.9747872
+socks5,47.245.165.201,1080,Germany,DE,Frankfurt am Main,elite,true,91.91,AS45102,"Alibaba (US) Technology Co., Ltd.",1255.52,1796516557.2799313
+socks5,104.222.242.132,20118,United States,US,Los Angeles,elite,true,86.95,AS22552,eSited Solutions,1009.92,1796516557.2784195
+socks5,95.3.92.2,1080,Türkiye,TR,Arnavutköy,elite,true,42.65,AS9121,Turk Telekomunikasyon Anonim Sirketi,7638.56,1796516557.1874137
+socks5,79.19.165.134,1080,Italy,IT,Palermo,elite,true,60.91,AS3269,INTERBUSINESS,256.45,1796516557.1685698
+socks5,103.233.207.34,1080,Myanmar,MM,Yangon,elite,true,65.53,AS133524,Global technology,3317.89,1796516557.0925367
+socks5,68.71.245.206,4145,United States,US,Santa Ana,elite,true,54.04,AS46562,Total Server Solutions L.L.C.,965.09,1796516556.7605853
+socks5,98.175.31.195,4145,United States,US,Norfolk,elite,true,65.93,AS22773,Cox Communications Inc.,1006.55,1796516556.696058
+socks5,72.206.74.126,4145,United States,US,Reston,elite,true,70.31,AS22773,Cox Communications Inc.,4101.24,1796516556.6800802
+socks5,91.208.42.2,7890,Russia,RU,Moscow,elite,true,23.36,AS47577,Pravilnyy khosting Ltd,4194.47,1796516556.6610353
+socks5,81.168.83.246,1080,United Kingdom,GB,Exeter,elite,true,54.65,AS20860,Eclipse Networking Ltd.,307.59,1796516556.6255102
+socks5,65.21.252.66,10807,Finland,FI,Helsinki,elite,true,70.85,AS24940,Hetzner Online GmbH,470.17,1796516556.3882356
+socks5,198.8.94.174,39078,United States,US,Seattle,elite,true,58.0,AS46562,Performive LLC,964.25,1796516556.3860984
+socks5,104.222.245.104,20118,United States,US,Los Angeles,elite,true,91.08,AS22552,eSited Solutions,904.33,1796516556.3304758
+socks5,91.144.9.131,1080,Syria,SY,Damascus,elite,true,19.26,AS29256,STE Public Data Network Backbone and LIR,9420.07,1796516556.2818005
+socks5,58.32.16.138,7000,China,CN,Shanghai,elite,true,22.33,AS4812,CHINANET-SH,1269.42,1796516556.2578356
+socks5,74.119.144.60,4145,United States,US,Atlanta,elite,true,58.16,AS46562,Total Server Solutions L.L.C.,933.94,1796516555.987465
+socks5,98.188.47.132,4145,United States,US,Pensacola,elite,true,70.95,AS22773,Cox Communications Inc.,2050.6,1796516555.6194322
+socks5,91.122.216.160,10888,Russia,RU,Arkhangelsk,elite,true,48.09,AS12389,"JSC ""North-West Telecom""",371.05,1796516555.619071
+socks5,202.4.101.249,9090,Bangladesh,BD,Dhaka,elite,true,41.61,AS23956,dhakaCom Limited,8317.3,1796516555.61767
+socks5,199.66.182.243,4145,United States,US,Hampton,elite,true,99.58,AS20081,NET2ATLANTA.COM LLC,935.91,1796516555.5930872
+socks5,82.180.146.251,10800,India,IN,Mumbai,elite,true,98.65,AS141995,Contabo Asia Private Limited,4470.45,1796516555.5059752
+socks5,123.0.24.154,9090,Bangladesh,BD,Dhaka,elite,true,37.32,AS56054,Icon Infotech Limited,1168.01,1796516555.421348
+socks5,68.71.251.134,4145,United States,US,Los Angeles,elite,true,53.85,AS46562,Performive LLC,1042.13,1796516555.4007888
+socks5,46.39.16.132,1080,Russia,RU,Kogalym,elite,true,23.3,AS52015,Dancer LLC,1462.76,1796516555.1800177
+socks5,65.21.252.66,10802,Finland,FI,Helsinki,elite,true,74.25,AS24940,Hetzner Online GmbH,2242.76,1796516555.0080814
+socks5,65.21.252.66,10811,Finland,FI,Helsinki,elite,true,83.64,AS24940,Hetzner Online GmbH,3898.12,1796516554.9379056
+socks5,203.76.123.6,1080,Bangladesh,BD,Kafrul,elite,true,58.44,AS23688,Link3 Technologies Limited,8384.68,1796516554.9101496
+socks5,45.77.27.98,10805,Japan,JP,Minamishinagawa,elite,true,92.58,AS20473,The Constant Company,6477.95,1796516554.8805885
+socks5,37.193.125.198,1080,Russia,RU,Novosibirsk,elite,true,27.3,AS31200,Novotelecom Ltd,7648.11,1796516554.8386595
+socks5,103.239.201.50,58765,Philippines,PH,San Juan,elite,true,41.51,AS17970,Sky Cable Corporation,2213.79,1796516554.807096
+socks5,167.99.3.26,6397,United States,US,North Bergen,elite,true,2.1,AS14061,"DigitalOcean, LLC",607.59,1796516554.804949
+socks5,103.82.246.255,1080,Indonesia,ID,Ciputat,elite,true,45.07,AS142370,PT Master Star Network,1103.0,1796516554.740067
+socks5,72.195.101.99,4145,United States,US,Irvine,elite,true,65.98,AS22773,Cox Communications Inc.,8180.65,1796516554.703756
+socks5,184.178.172.17,4145,United States,US,Roanoke,elite,true,76.25,AS22773,Cox Communications Inc.,4057.58,1796516554.6227624
+socks5,31.211.142.115,8192,Bulgaria,BG,Pleven,elite,true,43.06,AS197897,5KOM,288.4,1796516554.4538727
+socks5,216.105.130.131,4145,United States,US,Pelzer,elite,true,98.87,AS20081,NET2ATLANTA.COM LLC,973.8,1796516554.415246
+socks5,194.87.232.240,1080,Russia,RU,Korolyov,elite,true,24.43,AS48347,JSC Mediasoft ekspert,1304.76,1796516554.1522377
+socks5,103.88.234.239,40011,Mexico,MX,Mexico City,elite,true,83.54,AS396356,Latitude.sh,1012.1,1796516554.0471125
+socks5,69.87.200.101,20167,United States,US,Los Angeles,elite,true,95.57,AS22552,eSited Solutions,927.34,1796516553.9564662
+socks5,209.160.241.5,1080,United States,US,Los Angeles,elite,true,33.11,AS46887,Crown Castle Fiber LLC,3908.2,1796516553.902861
+socks5,5.75.133.113,10806,Germany,DE,Nuremberg,elite,true,63.17,AS24940,Hetzner Online GmbH,2550.04,1796516553.75263
+socks5,180.93.102.159,40008,Vietnam,VN,Quận Bốn,elite,true,39.15,AS7602,SPT,7255.79,1796516553.6606295
+socks5,103.119.237.60,1080,Indonesia,ID,South Jakarta,elite,true,38.13,AS141968,PT Industri Kreatif Digital,1931.16,1796516553.6474218
+socks5,45.77.27.98,10801,Japan,JP,Minamishinagawa,elite,true,93.27,AS20473,The Constant Company,11542.61,1796516553.3216362
+socks5,184.178.172.25,15291,United States,US,Roanoke,elite,true,76.19,AS22773,Cox Communications Inc.,2066.73,1796516553.240107
+socks5,49.13.22.249,10813,Germany,DE,Falkenstein,elite,true,72.95,AS24940,Hetzner Online GmbH,903.36,1796516553.159273
+socks5,115.127.53.114,1080,Bangladesh,BD,Dhaka,elite,true,45.05,AS24342,BRACNet Limited,1287.76,1796516553.0921774
+socks5,67.201.33.10,25283,United States,US,El Segundo,elite,true,53.77,AS46562,PacketExchange,1072.12,1796516553.02824
+socks5,37.18.73.60,5566,Russia,RU,Moscow,elite,true,76.9,AS208677,"""Cloud Technologies"" LLC trading as Cloud.ru",671.34,1796516552.9555426
+socks5,186.219.212.53,7080,Brazil,BR,Cássia,elite,true,19.14,AS262996,Minas Telecomunicacoes E Informatica Ltda ME,2527.23,1796516552.8040907
+socks5,104.222.242.132,20025,United States,US,Los Angeles,elite,true,83.33,AS22552,eSited Solutions,973.84,1796516552.738538
+socks5,5.75.133.113,10813,Germany,DE,Nuremberg,elite,true,75.15,AS24940,Hetzner Online GmbH,6526.17,1796516552.6211896
+socks5,134.19.149.8,1080,Russia,RU,Moscow,elite,true,32.67,AS50477,Kostroma-SVEN Networks,7556.18,1796516552.5553985
+socks5,98.178.72.21,10919,United States,US,Pensacola,elite,true,71.01,AS22773,Cox Communications Inc.,2096.53,1796516552.464491
+socks5,84.205.229.213,8080,Greece,GR,Athens,elite,true,95.32,AS35506,Information Society S.A,3638.04,1796516552.450097
+socks5,8.211.194.78,4002,United Kingdom,GB,London,elite,true,1.4,AS45102,"Alibaba (US) Technology Co., Ltd.",13268.01,1796516552.422472
+socks5,109.194.174.104,1080,Russia,RU,Tyumen,elite,true,25.19,AS41682,"CJSC ""ER-Telecom Holding"" Tyumen' branch",8520.22,1796516552.0883474
+socks5,113.249.111.67,1080,China,CN,Chongqing,elite,true,96.75,AS134420,Chongqing Telecom,1597.2,1796516551.8984177
+socks5,5.255.103.55,1080,The Netherlands,NL,Dronten,elite,true,89.05,AS60404,The Infrastructure Group B.V.,1111.3,1796516551.795801
+socks5,94.183.150.152,1080,Iran,IR,Tehran,elite,true,37.1,AS214957,"Nahor Hadish Design and Architecture Co., Ltd",705.59,1796516551.7908494
+socks5,123.58.219.171,10808,Hong Kong,HK,Hong Kong,elite,true,89.63,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,1267.19,1796516551.5979881
+socks5,216.105.128.144,4145,United States,US,Atlanta,elite,true,93.88,AS20081,NET2ATLANTA.COM LLC,1101.76,1796516551.5663311
+socks5,124.248.177.43,1080,Cambodia,KH,Phnom Penh,elite,true,62.33,AS23673,"COGETEL Co., Ltd",2195.63,1796516551.5482194
+socks5,95.217.167.252,11110,Finland,FI,Helsinki,elite,true,10.37,AS24940,Hetzner Online GmbH,13114.24,1796516551.5442154
+socks5,184.178.172.18,15280,United States,US,Roanoke,elite,true,76.24,AS22773,Cox Communications Inc.,1233.27,1796516551.384352
+socks5,103.39.49.101,1082,Indonesia,ID,Arjawinangun,elite,true,28.08,AS63501,PT. Mega Mentari Mandiri,1218.62,1796516551.3760061
+socks5,5.75.133.113,10808,Germany,DE,Nuremberg,elite,true,76.47,AS24940,Hetzner Online GmbH,2592.81,1796516551.3580616
+socks5,94.141.178.82,1088,Russia,RU,Moscow,elite,true,37.23,AS34602,Starlink-nln 4,7531.58,1796516551.3431103
+socks5,8.211.194.78,1081,United Kingdom,GB,London,elite,true,1.39,AS45102,"Alibaba (US) Technology Co., Ltd.",13343.25,1796516551.3241744
+socks5,104.222.242.132,20167,United States,US,Los Angeles,elite,true,97.01,AS22552,eSited Solutions,1189.05,1796516551.2712755
+socks5,95.216.117.50,9050,Finland,FI,Helsinki,elite,true,21.11,AS24940,Hetzner Online GmbH,2089.05,1796516551.0419724
+socks5,195.13.182.210,443,Latvia,LV,Riga,elite,true,16.32,AS12578,SIA Tet,2692.15,1796516550.9266343
+socks5,68.1.210.163,4145,United States,US,San Diego,elite,true,65.96,AS22773,Cox Communications Inc.,4112.54,1796516550.6882749
+socks5,102.211.145.179,1080,Kenya,KE,Nairobi,elite,true,30.15,AS328490,Unwired Communications Ltd,4010.48,1796516550.4972525
+socks5,82.21.200.154,1080,United Kingdom,GB,London,elite,true,37.83,AS199415,Yorkhost SAS,7053.24,1796516550.490313
+socks5,184.170.245.148,4145,United States,US,Atlanta,elite,true,57.95,AS46562,Performive LLC,1112.57,1796516550.375005
+socks5,8.213.134.213,4145,South Korea,KR,Seoul,elite,true,1.28,AS45102,"Alibaba (US) Technology Co., Ltd.",6475.19,1796516550.211394
+socks5,144.24.171.189,555,Germany,DE,Frankfurt am Main,elite,true,34.47,AS31898,Oracle Corporation,10307.47,1796516549.8517225
+socks5,72.195.34.41,4145,United States,US,Irvine,elite,true,65.32,AS22773,Cox Communications Inc.,1310.01,1796516549.8353364
+socks5,98.190.239.3,4145,United States,US,Wichita,elite,true,71.09,AS22773,Cox Communications Inc.,2022.05,1796516549.73698
+socks5,154.23.242.244,1080,United States,US,Rancho Cucamonga,elite,true,72.7,AS8796,Starcloud Global Pte. LTD,10276.4,1796516549.7060087
+socks5,103.197.243.244,1080,Cambodia,KH,Phnom Penh,elite,true,6.08,AS23673,"COGETEL Co., Ltd",1564.6,1796516549.4705832
+socks5,180.93.102.159,40014,Vietnam,VN,Quận Bốn,elite,true,39.96,AS7602,SPT,13317.08,1796516549.3039875
+socks5,68.71.243.14,4145,United States,US,Beverly Hills,elite,true,54.03,AS46562,Performive LLC,1459.28,1796516549.2686088
+socks5,45.143.94.111,1080,Russia,RU,Moscow,elite,true,26.85,AS214822,MT FINANCE LLC,5439.3,1796516549.2333398
+socks5,165.154.20.187,10808,Hong Kong,HK,Hong Kong,elite,true,81.97,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,15403.18,1796516549.0991309
+socks5,77.108.100.166,1080,Russia,RU,Moscow,elite,true,20.89,AS8732,JSC Comcor,1944.2,1796516548.9361453
+socks5,216.105.143.146,4145,United States,US,Simpsonville,elite,true,98.94,AS20081,NET2ATLANTA.COM LLC,1347.33,1796516548.8939977
+socks5,131.222.244.3,9999,Türkiye,TR,Istanbul,elite,true,37.21,AS214095,E Sim international LLC,3761.86,1796516548.8534536
+socks5,82.21.200.144,1080,United Kingdom,GB,London,elite,true,28.27,AS199415,Yorkhost SAS,7540.45,1796516548.8200939
+socks5,94.103.90.107,1080,Russia,RU,Moscow,elite,true,32.66,AS48282,Hosting technology LTD,1868.43,1796516548.806718
+socks5,124.248.177.44,1080,Cambodia,KH,Phnom Penh,elite,true,39.89,AS23673,"COGETEL Co., Ltd",8330.27,1796516548.1442373
+socks5,217.12.209.4,1080,The Netherlands,NL,Amsterdam,elite,true,33.57,AS21100,Route 95 LLC,637.41,1796516548.0540612
+socks5,45.77.27.98,10802,Japan,JP,Minamishinagawa,elite,true,88.31,AS20473,The Constant Company,5959.91,1796516548.009888
+socks5,192.252.211.197,14921,United States,US,Atlanta,elite,true,58.28,AS46562,Performive LLC,1371.09,1796516547.6832948
+socks5,89.43.133.56,1080,Syria,SY,Ḩīsh,elite,true,33.15,AS216472,High Speed For Internet Services L.L.C,902.62,1796516547.6446514
+socks5,101.36.104.239,10808,Japan,JP,Tokyo,elite,true,93.23,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,2233.11,1796516547.5853832
+socks5,8.213.134.213,9098,South Korea,KR,Seoul,elite,true,1.26,AS45102,"Alibaba (US) Technology Co., Ltd.",9515.94,1796516547.4052806
+socks5,46.37.59.97,1080,United Kingdom,GB,London,elite,true,35.47,AS51918,Cerberus Networks Ltd,7468.48,1796516547.322524
+socks5,174.77.111.197,4145,United States,US,Pensacola,elite,true,71.06,AS22773,Cox Communications Inc.,1531.26,1796516547.1947856
+socks5,103.103.146.149,7080,Indonesia,ID,Pangkalpinang,elite,true,42.6,AS136861,ARTAMEDIANET,3154.33,1796516547.0903664
+socks5,178.158.198.212,1080,Ukraine,UA,Petropavlivska Borshchahivka,elite,true,49.28,AS43139,Maximum-Net LLC,7405.32,1796516546.95604
+socks5,101.53.238.37,1080,Pakistan,PK,Lahore,elite,true,35.74,AS9541,Cyber Internet Services Pakistan,3617.42,1796516546.856306
+socks5,110.39.13.162,1080,Pakistan,PK,Lahore,elite,true,44.06,AS38264,Wateen Telecom Limited,1445.66,1796516546.7621522
+socks5,5.255.99.75,1080,The Netherlands,NL,Dronten,elite,true,81.16,AS60404,The Infrastructure Group B.V.,801.75,1796516546.7322028
+socks5,103.88.234.239,40006,Mexico,MX,Mexico City,elite,true,80.53,AS396356,Latitude.sh,2069.5,1796516546.6665828
+socks5,8.213.134.213,3129,South Korea,KR,Seoul,elite,true,1.3,AS45102,"Alibaba (US) Technology Co., Ltd.",9555.95,1796516546.4002116
+socks5,8.213.134.213,9200,South Korea,KR,Seoul,elite,true,1.27,AS45102,"Alibaba (US) Technology Co., Ltd.",9590.53,1796516546.396024
+socks5,184.182.240.12,4145,United States,US,Macon,elite,true,99.41,AS22773,Cox Communications Inc.,1579.12,1796516546.3822188
+socks5,8.213.134.213,8080,South Korea,KR,Seoul,elite,true,1.25,AS45102,"Alibaba (US) Technology Co., Ltd.",9704.01,1796516546.3052514
+socks5,23.141.116.9,9000,Vietnam,VN,Dương Nội,elite,true,61.83,AS153391,Minium NET LLC,3177.96,1796516546.2446976
+socks5,185.193.26.120,9050,Lithuania,LT,Vilnius,elite,true,12.78,AS62282,UAB Delska Lithuania,9199.67,1796516546.027547
+socks5,5.75.133.113,10805,Germany,DE,Nuremberg,elite,true,82.61,AS24940,Hetzner Online GmbH,4282.02,1796516545.7829213
+socks5,103.155.185.26,1088,Bangladesh,BD,Dhaka,elite,true,37.05,AS141181,BCL Online Service,8393.33,1796516545.7760217
+socks5,172.105.192.212,9080,Japan,JP,Tokyo,elite,true,29.8,AS63949,Akamai Technologies,2004.36,1796516545.3491642
+socks5,203.189.135.105,1080,Cambodia,KH,Phnom Penh,elite,true,40.48,AS23673,COGETEL Co,2646.31,1796516545.3323565
+socks5,203.189.135.73,1080,Cambodia,KH,Phnom Penh,elite,true,42.7,AS23673,COGETEL Co,2825.38,1796516545.2898822
+socks5,78.107.58.51,1080,Russia,RU,Saratov,elite,true,7.04,AS8402,"PJSC ""Vimpelcom""",4022.29,1796516545.2146368
+socks5,183.90.187.248,9050,Hong Kong,HK,Tseung Kwan O,elite,true,24.38,AS400619,Arosscloud Sdn. BHD,20764.64,1796516545.1670175
+socks5,69.61.200.104,36181,United States,US,Cincinnati,elite,true,99.73,AS6181,Fuse Internet Access,1927.98,1796516545.0484984
+socks5,178.234.14.86,1080,Russia,RU,Yelets,elite,true,26.29,AS8570,Rostelecom networks,7791.66,1796516544.9721053
+socks5,37.193.218.66,1080,Russia,RU,Novosibirsk,elite,true,24.95,AS31200,Novotelecom Ltd,3974.35,1796516544.643995
+socks5,98.170.57.241,4145,United States,US,Atlanta,elite,true,71.02,AS22773,Cox Communications Inc.,1561.81,1796516544.2900002
+socks5,171.25.158.95,1080,Sweden,SE,Rottne,elite,true,94.47,AS35100,Patrik Lagerman,7255.07,1796516544.231019
+socks5,72.205.0.93,4145,United States,US,Herndon,elite,true,66.0,AS22773,Cox Communications Inc.,2053.8,1796516543.9444551
+socks5,203.189.152.79,1080,Cambodia,KH,Phnom Penh,elite,true,43.12,AS23673,ONLINE,5650.07,1796516543.833899
+socks5,174.64.199.82,4145,United States,US,Pensacola,elite,true,66.04,AS22773,Cox Communications Inc.,4642.79,1796516543.803975
+socks5,101.36.104.46,10808,Japan,JP,Tokyo,elite,true,92.55,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,4403.1,1796516543.6274045
+socks5,8.213.134.213,8090,South Korea,KR,Seoul,elite,true,1.28,AS45102,"Alibaba (US) Technology Co., Ltd.",13531.27,1796516543.5912564
+socks5,199.102.107.145,4145,United States,US,Beverly Hills,elite,true,54.21,AS46562,Performive LLC,1261.84,1796516543.1661608
+socks5,157.230.186.76,9050,United States,US,North Bergen,elite,true,19.46,AS14061,"DigitalOcean, LLC",19338.95,1796516542.8510733
+socks5,107.174.30.93,1080,United States,US,Buffalo,elite,true,94.19,AS27176,DataWagon LLC,882.77,1796516542.790415
+socks5,95.80.120.246,1080,Russia,RU,St Petersburg,elite,true,29.06,AS12418,Prostor Telecom Service Provider,4167.87,1796516542.773327
+socks5,8.213.134.213,80,South Korea,KR,Seoul,elite,true,1.25,AS45102,"Alibaba (US) Technology Co., Ltd.",13644.25,1796516542.7521436
+socks5,138.199.222.72,9050,Germany,DE,Nuremberg,elite,true,25.71,AS24940,Hetzner Online GmbH,15974.16,1796516542.5239165
+socks5,101.36.112.205,1081,Hong Kong,HK,Hong Kong,elite,true,81.74,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,7160.21,1796516542.166826
+socks5,68.71.241.33,4145,United States,US,Santa Ana,elite,true,53.47,AS46562,Total Server Solutions L.L.C.,1032.55,1796516542.1359427
+socks5,220.158.232.118,1080,Cambodia,KH,Phnom Penh,elite,true,97.7,AS38623,BUCT,6069.3,1796516541.9500678
+socks5,82.21.200.222,1080,United Kingdom,GB,London,elite,true,34.96,AS199415,Yorkhost SAS,3509.66,1796516541.76316
+socks5,103.240.68.154,1080,Indonesia,ID,Aek Kanopan,elite,true,23.88,AS58495,PT Parsaoran Global Datatrans,1705.25,1796516541.627952
+socks5,158.173.216.140,1080,United States,US,New York,elite,true,48.57,AS27284,Fourplex Telecom LLC,10169.43,1796516541.5715084
+socks5,149.248.18.106,1081,United States,US,Los Angeles,elite,true,85.29,AS20473,The Constant Company,8299.46,1796516541.5443416
+socks5,46.99.181.38,1080,Kosovo,XK,Pristina,elite,true,45.01,AS21246,IPKO Telecommunications LLC,4822.0,1796516541.52494
+socks5,46.160.90.7,1080,Ukraine,UA,Kharkiv,elite,true,56.05,AS34700,Maxnet LLC,8035.59,1796516540.6381953
+socks5,167.99.3.26,9100,United States,US,North Bergen,elite,true,3.15,AS14061,"DigitalOcean, LLC",1636.6,1796516540.574791
+socks5,180.93.102.159,40015,Vietnam,VN,Quận Bốn,elite,true,35.97,AS7602,SPT,12744.32,1796516540.1679938
+socks5,184.178.172.28,15294,United States,US,Roanoke,elite,true,76.11,AS22773,Cox Communications Inc.,1125.37,1796516539.8128784
+socks5,92.205.186.129,1080,France,FR,Strasbourg,elite,true,66.86,AS21499,Host Europe GmbH,12550.22,1796516539.5644033
+socks5,184.182.240.211,4145,United States,US,Macon,elite,true,99.63,AS22773,Cox Communications Inc.,1097.16,1796516539.5473418
+socks5,203.99.63.97,1080,Pakistan,PK,Islamabad,elite,true,33.84,AS23674,Nayatel (Pvt) Ltd,8507.0,1796516539.5205536
+socks5,195.13.182.211,8080,Latvia,LV,Riga,elite,true,58.6,AS12578,SIA Tet,6118.13,1796516539.3670454
+socks5,104.222.242.132,20106,United States,US,Los Angeles,elite,true,91.94,AS22552,eSited Solutions,914.71,1796516539.1828258
+socks5,209.97.150.167,1080,United States,US,Clifton,elite,true,54.9,AS14061,"DigitalOcean, LLC",819.61,1796516539.1288807
+socks5,109.199.96.116,9050,France,FR,Lauterbourg,elite,true,24.69,AS51167,Contabo GmbH,8785.75,1796516538.5326636
+socks5,180.93.102.159,40001,Vietnam,VN,Quận Bốn,elite,true,30.55,AS7602,SPT,9311.81,1796516538.4151673
+socks5,87.255.30.130,1080,Russia,RU,Khimki,elite,true,24.15,AS35810,BIG TELECOM CLOSED JSC,255.69,1796516537.9972863
+socks5,151.145.63.243,1080,Canada,CA,Montreal,elite,true,37.72,AS31898,Oracle Corporation,4577.61,1796516537.159813
+socks5,209.250.236.82,10801,Germany,DE,Frankfurt am Main,elite,true,79.3,AS20473,"The Constant Company, LLC",1710.18,1796516537.1382673
+socks5,80.211.131.230,9050,Italy,IT,Arezzo,elite,true,25.51,AS31034,Aruba S.p.A. Network,13838.2,1796516537.0640113
+socks5,213.171.26.67,8008,Russia,RU,Moscow,elite,true,24.29,AS208677,"""Cloud Technologies"" LLC trading as Cloud.ru",16313.8,1796516536.9810388
+socks5,164.152.122.199,19100,United States,US,Dallas,elite,true,29.05,AS55285,Serverside.com,11774.05,1796516536.9517884
+socks5,124.248.191.83,1080,Cambodia,KH,Phnom Penh,elite,true,43.65,AS23673,"COGETEL Co., Ltd",4266.67,1796516536.832607
+socks5,103.158.97.3,1080,Indonesia,ID,Sumedang,elite,true,12.97,AS141130,PT Dinar Wahana Gemilang,1839.9,1796516536.602556
+socks5,188.132.150.240,1080,Turkey,TR,Istanbul,elite,true,37.65,AS216472,High Speed For Internet Services L.L.C,8046.48,1796516536.538068
+socks5,113.160.188.21,1080,Vietnam,VN,Phu Ly,elite,true,31.22,AS45899,VietNam Post and Telecom Corporation,9289.02,1796516536.5359695
+socks5,194.87.79.243,2333,The Netherlands,NL,Amsterdam,elite,true,22.93,AS48207,GLB Bulut Teknolojisi Limited Sirketi,3376.38,1796516536.0920556
+socks5,180.93.102.159,40004,Vietnam,VN,Quận Bốn,elite,true,73.32,AS7602,SPT,14734.3,1796516535.9873931
+socks5,142.54.236.97,4145,United States,US,Los Angeles,elite,true,54.22,AS46562,Performive LLC,977.64,1796516535.981311
+socks5,82.21.200.223,1080,United Kingdom,GB,London,elite,true,27.88,AS199415,Yorkhost SAS,3006.61,1796516535.449403
+socks5,163.47.37.190,1080,Bangladesh,BD,Gulshan,elite,true,51.3,AS63961,Bangladesh Research and Education Network (BdREN),1108.54,1796516535.4160118
+socks5,72.195.34.58,4145,United States,US,Irvine,elite,true,65.88,AS22773,Cox Communications Inc.,4242.07,1796516535.0271313
+socks5,49.13.22.249,10807,Germany,DE,Falkenstein,elite,true,78.06,AS24940,Hetzner Online GmbH,1932.12,1796516534.7452047
+socks5,158.101.8.92,1080,United States,US,Phoenix,elite,true,49.64,AS31898,Oracle Corporation,1129.45,1796516534.2907588
+socks5,92.43.166.54,1080,Russia,RU,Sergiyev Posad,elite,true,28.22,AS62340,Infotelecom SP Ltd,3237.49,1796516534.0372567
+socks5,47.237.107.41,135,Singapore,SG,Singapore,elite,true,1.51,AS45102,"Alibaba (US) Technology Co., Ltd.",6322.52,1796516533.6244032
+socks5,175.27.252.26,1080,China,CN,Nanjing,elite,true,12.51,AS45090,China Internet Network Information Center,3184.29,1796516533.2032392
+socks5,158.101.152.7,7890,Japan,JP,Tokyo,elite,true,85.96,AS31898,Oracle Corporation,4271.21,1796516532.7821445
+socks5,77.221.152.59,1080,France,FR,Paris,elite,true,86.1,AS210644,Aeza Group LLC,21645.31,1796516532.77328
+socks5,47.237.107.41,55443,Singapore,SG,Singapore,elite,true,1.45,AS45102,"Alibaba (US) Technology Co., Ltd.",6323.67,1796516532.6998882
+socks5,68.71.249.153,48606,United States,US,Los Angeles,elite,true,54.0,AS46562,Performive LLC,987.72,1796516532.204813
+socks5,47.237.107.41,2000,Singapore,SG,Singapore,elite,true,1.44,AS45102,"Alibaba (US) Technology Co., Ltd.",6324.41,1796516532.038323
+socks5,149.248.18.106,1080,United States,US,Los Angeles,elite,true,84.68,AS20473,The Constant Company,13486.38,1796516531.8056934
+socks5,184.185.2.12,4145,United States,US,Pensacola,elite,true,99.67,AS22773,Cox Communications Inc.,2311.44,1796516531.4506667
+socks5,47.237.107.41,20,Singapore,SG,Singapore,elite,true,1.44,AS45102,"Alibaba (US) Technology Co., Ltd.",6852.16,1796516531.3307843
+socks5,5.75.133.113,10809,Germany,DE,Nuremberg,elite,true,31.47,AS24940,Hetzner Online GmbH,7308.93,1796516531.2640357
+socks5,120.133.82.62,44185,China,CN,Chaowai,elite,true,2.49,AS133119,China Unicom IP network,18981.74,1796516531.201913
+socks5,192.171.18.128,1080,United States,US,Miami,elite,true,11.11,AS63452,Velocihost Inc.,7958.68,1796516531.1726089
+socks5,82.21.200.149,1080,United Kingdom,GB,London,elite,true,37.18,AS199415,Yorkhost SAS,4857.06,1796516531.1014183
+socks5,90.150.21.88,1080,Russia,RU,Salekhard,elite,true,25.82,AS12389,YANFES deaprtment,3572.97,1796516530.6842964
+socks5,138.2.216.186,1080,United States,US,Ashburn,elite,true,37.34,AS31898,Oracle Corporation,11024.2,1796516530.4323626
+socks5,192.252.208.70,14282,United States,US,Atlanta,elite,true,58.09,AS46562,Performive LLC,901.45,1796516530.0470166
+socks5,174.77.111.196,4145,United States,US,Pensacola,elite,true,71.1,AS22773,Cox Communications Inc.,1105.2,1796516529.8260348
+socks5,202.95.9.144,1080,Singapore,SG,Singapore,elite,true,91.78,AS152194,CTG Server Limited,4619.48,1796516529.535562
+socks5,72.214.108.67,4145,United States,US,East Irvine,elite,true,66.17,AS22773,Cox Communications Inc,1516.41,1796516529.0911288
+socks5,82.162.57.129,1080,Russia,RU,Vladivostok,elite,true,21.0,AS12389,Primorye NET,3974.88,1796516528.9573736
+socks5,138.124.74.22,1080,Netherlands,NL,Dronten,elite,true,46.43,AS41745,Ilia Baikov,3959.5,1796516528.7982366
+socks5,150.228.188.60,1080,Philippines,PH,Manila,elite,true,29.45,AS14593,Space Exploration Technologies Corporation,8413.17,1796516528.7616682
+socks5,129.205.198.122,1080,Botswana,BW,Gaborone,elite,true,14.81,AS37678,BOTSWANA FIBRE NETWORKS (Proprietary) Limited,1255.67,1796516528.26655
+socks5,31.56.78.41,1080,Indonesia,ID,Jakarta,elite,true,12.56,AS211407,PT Perwira Media Solusi,2031.8,1796516528.1559951
+socks5,217.171.85.178,1080,Democratic Republic of the Congo,CD,Kalemie,elite,true,14.97,AS43076,Global Broadband Solution Inc,6491.77,1796516528.0200658
+socks5,167.71.204.247,9050,Singapore,SG,Singapore,elite,true,22.45,AS14061,"DigitalOcean, LLC",19542.83,1796516527.374414
+socks5,185.135.81.149,9060,Russia,RU,Novosibirsk,elite,true,26.16,AS57494,Adman LLC,5698.51,1796516527.3359861
+socks5,178.183.91.132,1080,Poland,PL,Leszno,elite,true,45.35,AS12912,T-Mobile Polska S.A.,850.6,1796516526.9302528
+socks5,47.237.107.41,443,Singapore,SG,Singapore,elite,true,1.49,AS45102,"Alibaba (US) Technology Co., Ltd.",11486.23,1796516526.667138
+socks5,217.145.72.99,1080,France,FR,Vélizy-Villacoublay,elite,true,67.31,AS199415,GCI Com City Road,11329.12,1796516526.0541399
+socks5,110.235.240.223,1080,Cambodia,KH,Phnom Penh,elite,true,40.04,AS23673,COGETEL Co,4242.65,1796516525.6280599
+socks5,82.21.200.221,1080,United Kingdom,GB,London,elite,true,27.37,AS199415,Yorkhost SAS,4637.53,1796516525.2140045
+socks5,1.53.40.240,1080,Vietnam,VN,Ho Chi Minh City,elite,true,31.89,AS18403,FPT Telecom Company,8297.46,1796516525.2101078
+socks5,34.124.190.108,8080,Singapore,SG,Singapore,elite,true,78.6,AS396982,Google LLC,23493.43,1796516524.843496
+socks5,138.201.36.238,8881,Germany,DE,Falkenstein,elite,true,11.17,AS24940,Hetzner Online GmbH,6400.57,1796516524.243732
+socks5,180.93.102.159,40016,Vietnam,VN,Quận Bốn,elite,true,34.31,AS7602,SPT,11534.95,1796516523.3486602
+socks5,154.29.145.165,1080,United States,US,Los Angeles,elite,true,55.9,AS979,NetLab Global,7086.3,1796516522.8561327
+socks5,103.17.215.9,20021,Cambodia,KH,Phnom Penh,elite,true,56.41,AS24492,WiCAM Corporation Ltd,2507.55,1796516522.6573546
+socks5,216.234.216.76,1080,Malawi,MW,Lilongwe,elite,true,31.97,AS14593,Space Exploration Technologies Corporation,8488.88,1796516521.3979065
+socks5,104.248.151.220,57554,Singapore,SG,Singapore,elite,true,41.34,AS14061,"DigitalOcean, LLC",10628.11,1796516521.1029534
+socks5,103.174.122.197,8199,Indonesia,ID,Sumedang,elite,true,50.14,AS147096,PT Jaya Sejahtra Nugraha,1329.69,1796516520.1463733
+socks5,194.163.174.78,9050,France,FR,Lauterbourg,elite,true,22.69,AS51167,Contabo GmbH,18180.45,1796516520.033202
+socks5,85.92.156.165,1080,Japan,JP,Tokyo,elite,true,42.48,AS41745,Ilia Baikov,7110.71,1796516519.3712404
+socks5,203.189.155.68,1080,Cambodia,KH,Phnom Penh,elite,true,42.51,AS23673,COGETEL Co,4227.25,1796516518.9486144
+socks5,103.4.95.90,1080,Pakistan,PK,Islamabad,elite,true,42.25,AS45773,HEC,1070.77,1796516518.7272806
+socks5,119.148.20.109,22122,Bangladesh,BD,Dhaka,elite,true,43.07,AS23923,Agni Systems Ltd. SUB,8451.14,1796516518.3173094
+socks5,37.49.224.243,1080,The Netherlands,NL,Amsterdam,elite,true,24.35,AS61254,ESTOXY OU,56.23,1796516517.558317
+socks5,142.54.228.193,4145,United States,US,Los Angeles,elite,true,54.04,AS46562,Performive LLC,1205.43,1796516517.5442238
+socks5,85.92.153.31,1080,Finland,FI,Helsinki,elite,true,20.77,AS41745,Ilia Baikov,6755.86,1796516517.502562
+socks5,98.181.137.80,4145,United States,US,Henderson,elite,true,66.1,AS22773,Cox Communications Inc.,8739.08,1796516516.4104497
+socks5,157.90.113.23,9052,Germany,DE,Nuremberg,elite,true,60.57,AS24940,Hetzner Online GmbH,61.41,1796516515.9653924
+socks5,103.156.0.249,1080,Vietnam,VN,Ho Chi Minh City,elite,true,17.95,AS131429,MOBIFONEDAKLAK,8656.66,1796516515.8143854
+socks5,45.202.240.161,10808,United States,US,Los Angeles,elite,true,34.45,AS61112,Akile LTD,27295.53,1796516515.7169073
+socks5,103.66.62.187,1080,Indonesia,ID,Jambi City,elite,true,36.44,AS139982,PT Buana Visualnet Sentra,2068.55,1796516515.1804028
+socks5,185.193.25.181,9050,Lithuania,LT,Vilnius,elite,true,29.41,AS62282,UAB Delska Lithuania,15862.62,1796516514.9204443
+socks5,98.170.57.249,4145,United States,US,Atlanta,elite,true,71.04,AS22773,Cox Communications Inc.,1098.41,1796516514.6882074
+socks5,78.156.229.34,1080,Russia,RU,Makhachkala,elite,true,9.22,AS43574,"OJSC ""Dagsvyazinform""",7926.47,1796516514.4161823
+socks5,81.211.116.10,1080,Russia,RU,Nizhnekamsk,elite,true,18.59,AS3216,"PJSC ""Vimpelcom""",330.19,1796516513.7405002
+socks5,103.9.185.113,1080,Bangladesh,BD,Dhaka,elite,true,22.94,AS63967,Bangla Trac Communications Ltd.,8319.3,1796516512.6520696
+socks5,38.242.158.117,9050,France,FR,Lauterbourg,elite,true,23.06,AS51167,Cogent Communications,8270.22,1796516512.360363
+socks5,167.99.3.26,9869,United States,US,North Bergen,elite,true,1.78,AS14061,"DigitalOcean, LLC",527.33,1796516512.3231535
+socks5,120.133.82.62,44236,China,CN,Chaowai,elite,true,2.48,AS133119,China Unicom IP network,21901.97,1796516512.072164
+socks5,47.85.9.228,10800,United States,US,Henrico,elite,true,74.01,AS45102,Alibaba.com LLC,495.27,1796516511.867094
+socks5,203.89.25.35,1080,Indonesia,ID,Serpong,elite,true,32.73,AS24521,DATAUTAMANET,2047.95,1796516509.9073799
+socks5,43.153.84.220,9050,United States,US,Santa Clara,elite,true,24.82,AS132203,Shenzhen Tencent Computer Systems Company Limited,25208.5,1796516509.4840403
+socks5,144.91.83.39,9050,France,FR,Lauterbourg,elite,true,27.33,AS51167,Contabo GmbH,15383.31,1796516508.8226175
+socks5,158.173.216.29,1080,United States,US,New York,elite,true,49.3,AS27284,Fourplex Telecom LLC,6645.73,1796516508.4682572
+socks5,209.250.236.82,10805,Germany,DE,Frankfurt am Main,elite,true,83.66,AS20473,"The Constant Company, LLC",14293.38,1796516506.3337154
+socks5,47.83.197.140,20000,Hong Kong,HK,Hong Kong,elite,true,21.87,AS45102,Alibaba.com LLC,12080.23,1796516505.0089626
+socks5,61.247.178.146,1080,Bangladesh,BD,Dhaka,elite,true,50.32,AS38031,OptiMax Communication Ltd,2249.24,1796516504.9312608
+socks5,144.91.82.211,9050,France,FR,Lauterbourg,elite,true,21.87,AS51167,Contabo GmbH,16684.88,1796516502.610059
+socks5,80.65.211.149,8888,France,FR,Lauterbourg,elite,true,69.19,AS51167,Contabo GmbH,22342.53,1796516502.460593
+socks5,154.127.93.117,1080,Niger,NE,Niamey,elite,true,18.34,AS37385,Societe Nigerienne des Telecommunications,2437.04,1796516501.1763918
+socks5,5.255.113.177,1080,The Netherlands,NL,Dronten,elite,true,85.8,AS60404,The Infrastructure Group B.V.,65.25,1796516500.4673645
+socks5,77.91.108.85,1080,Russia,RU,Mytishchi,elite,true,19.57,AS56340,Grand Ltd,3234.76,1796516499.888036
+socks5,175.155.178.210,1080,China,CN,Chengdu,elite,true,5.24,AS4837,China Unicom Sichuan Province Network,4612.92,1796516499.736022
+socks5,168.138.155.212,9050,Brazil,BR,São Paulo,elite,true,20.94,AS31898,Oracle Corporation,34062.15,1796516498.682748
+socks5,78.129.141.197,1080,United Kingdom,GB,Putney,elite,true,33.66,AS20860,Iomart Hosting Ltd,128.94,1796516497.1655247
+socks5,119.148.31.170,22122,Bangladesh,BD,Dhaka,elite,true,11.45,AS23923,Agni Systems Limited,2374.33,1796516496.7319705
+socks5,80.78.25.87,9050,Sweden,SE,Stockholm,elite,true,20.18,AS39287,Materialism s.r.l.,20509.09,1796516495.8649144
+socks5,209.250.236.82,10802,Germany,DE,Frankfurt am Main,elite,true,79.68,AS20473,"The Constant Company, LLC",11806.51,1796516494.0337398
+socks5,185.151.86.121,3699,Ukraine,UA,Horodyshche,elite,true,14.34,AS199995,Omega Telecom,1288.42,1796516491.3270938
+socks5,89.208.34.183,1080,Russia,RU,Moscow,elite,true,22.25,AS12695,LLC Digital Network,1269.48,1796516490.9578173
+socks5,184.178.172.26,4145,United States,US,Roanoke,elite,true,75.6,AS22773,Cox Communications Inc.,1173.91,1796516488.9201179
+socks5,8.216.40.169,7890,Japan,JP,Tokyo,elite,true,24.86,AS45102,"Alibaba (US) Technology Co., Ltd.",4315.31,1796516486.0521064
+socks5,122.176.19.155,1080,India,IN,Gurugram,elite,true,8.3,AS24560,Bharti Airtel,1108.19,1796516485.8418715
+socks5,221.176.85.232,1080,China,CN,Guangzhou,elite,true,11.44,AS9808,China Mobile communications corporation,9810.68,1796516483.2080035
+socks5,103.176.187.228,9090,India,IN,Pune,elite,true,43.76,AS138311,Limerick Technologies Pvt Ltd,1345.06,1796516480.48433
+socks5,47.90.167.27,8443,United States,US,Henrico,elite,true,1.36,AS45102,Alibaba.com LLC,10562.18,1796516476.7442687
+socks5,47.90.167.27,1000,United States,US,Henrico,elite,true,1.41,AS45102,Alibaba.com LLC,16422.51,1796516470.8279316
