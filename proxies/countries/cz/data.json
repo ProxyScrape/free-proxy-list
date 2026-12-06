@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "188.119.98.126",
-    "port": 9999,
+    "protocol": "socks4",
+    "ip": "91.199.137.21",
+    "port": 10000,
     "country": "Czechia",
     "country_code": "CZ",
-    "city": "Uherské Hradiště",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 15.59,
-    "asn": "AS42908",
-    "isp": "O2 Czech Republic, a.s.",
-    "latency_ms": 4609.35,
-    "last_checked": 1796550143.720827
+    "city": "Veselí nad Lužnicí",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 48.89,
+    "asn": "AS62212",
+    "isp": "SmartApe OU",
+    "latency_ms": 8963.81,
+    "last_checked": 1796550552.545414
+  },
+  {
+    "protocol": "socks5",
+    "ip": "91.199.137.21",
+    "port": 10000,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Veselí nad Lužnicí",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 76.15,
+    "asn": "AS62212",
+    "isp": "SmartApe OU",
+    "latency_ms": 13564.06,
+    "last_checked": 1796550551.4278538
   },
   {
     "protocol": "socks5",
@@ -26,7 +41,22 @@
     "uptime_percent": 33.77,
     "asn": "AS204666",
     "isp": "TLAPNET",
-    "latency_ms": 17276.1,
-    "last_checked": 1796550118.9097176
+    "latency_ms": 9002.91,
+    "last_checked": 1796550544.233754
+  },
+  {
+    "protocol": "socks4",
+    "ip": "37.221.248.119",
+    "port": 10002,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Přelouč",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 20.96,
+    "asn": "AS204666",
+    "isp": "TLAPNET",
+    "latency_ms": 15028.77,
+    "last_checked": 1796550531.1210575
   }
 ]
