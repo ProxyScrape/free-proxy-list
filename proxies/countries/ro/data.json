@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "185.128.240.2",
-    "port": 3128,
+    "protocol": "socks4",
+    "ip": "81.12.157.98",
+    "port": 5678,
     "country": "Romania",
     "country_code": "RO",
-    "city": "Drobeta-Turnu Severin",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 24.23,
-    "asn": "AS49052",
-    "isp": "Data ZYX SRL",
-    "latency_ms": 8846.04,
-    "last_checked": 1796520856.7573364
+    "city": "Bucharest",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 57.77,
+    "asn": "AS12302",
+    "isp": "Vodafone RO",
+    "latency_ms": 209.09,
+    "last_checked": 1796521190.6532075
+  },
+  {
+    "protocol": "socks5",
+    "ip": "89.33.93.134",
+    "port": 30000,
+    "country": "Romania",
+    "country_code": "RO",
+    "city": "Năvodari",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 27.25,
+    "asn": "AS39347",
+    "isp": "Orasul Navodari - Primarie",
+    "latency_ms": 3884.07,
+    "last_checked": 1796521179.1520884
   }
 ]
