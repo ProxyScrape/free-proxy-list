@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "77.81.230.90",
-    "port": 9050,
-    "country": "Italy",
-    "country_code": "IT",
-    "city": "Arezzo",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 26.01,
-    "asn": "AS31034",
-    "isp": "Aruba S.p.A.",
-    "latency_ms": 15284.95,
-    "last_checked": 1796577278.8134615
-  },
-  {
     "protocol": "http",
     "ip": "84.8.248.36",
     "port": 8686,
@@ -26,23 +11,23 @@
     "uptime_percent": 95.31,
     "asn": "AS31898",
     "isp": "Oracle Corporation",
-    "latency_ms": 956.16,
-    "last_checked": 1796577254.6098177
+    "latency_ms": 4694.79,
+    "last_checked": 1796577647.385559
   },
   {
-    "protocol": "http",
-    "ip": "85.208.200.185",
-    "port": 8081,
+    "protocol": "socks5",
+    "ip": "77.81.230.90",
+    "port": 9050,
     "country": "Italy",
     "country_code": "IT",
-    "city": "Milan",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 11.07,
-    "asn": "AS44092",
-    "isp": "HAL Service SpA",
-    "latency_ms": 3838.88,
-    "last_checked": 1796577249.1370182
+    "city": "Arezzo",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 26.01,
+    "asn": "AS31034",
+    "isp": "Aruba S.p.A.",
+    "latency_ms": 11315.35,
+    "last_checked": 1796577645.0337324
   },
   {
     "protocol": "http",
@@ -56,38 +41,8 @@
     "uptime_percent": 56.24,
     "asn": "AS42669",
     "isp": "MegaWeb",
-    "latency_ms": 5037.08,
-    "last_checked": 1796577238.3831658
-  },
-  {
-    "protocol": "http",
-    "ip": "79.52.108.2",
-    "port": 8081,
-    "country": "Italy",
-    "country_code": "IT",
-    "city": "Catania",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 30.31,
-    "asn": "AS3269",
-    "isp": "INTERBUSINESS",
-    "latency_ms": 1648.97,
-    "last_checked": 1796577237.3888268
-  },
-  {
-    "protocol": "http",
-    "ip": "93.55.126.190",
-    "port": 8080,
-    "country": "Italy",
-    "country_code": "IT",
-    "city": "Porto Empedocle",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 15.72,
-    "asn": "AS12874",
-    "isp": "Fastweb Networks",
-    "latency_ms": 13352.89,
-    "last_checked": 1796577236.929482
+    "latency_ms": 3896.51,
+    "last_checked": 1796577635.7790692
   },
   {
     "protocol": "http",
@@ -97,27 +52,12 @@
     "country_code": "IT",
     "city": "Milan",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 7.69,
     "asn": "AS60501",
     "isp": "Sirius Technology SRL",
-    "latency_ms": 2184.03,
-    "last_checked": 1796577220.8460903
-  },
-  {
-    "protocol": "http",
-    "ip": "85.235.150.219",
-    "port": 3128,
-    "country": "Italy",
-    "country_code": "IT",
-    "city": "Arezzo",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 12.48,
-    "asn": "AS31034",
-    "isp": "Aruba S.p.A.",
-    "latency_ms": 8478.96,
-    "last_checked": 1796577193.0283363
+    "latency_ms": 8375.41,
+    "last_checked": 1796577620.1409178
   },
   {
     "protocol": "http",
@@ -131,7 +71,52 @@
     "uptime_percent": 26.89,
     "asn": "AS203540",
     "isp": "AZ EBGP RETAIL DYNAMIC",
-    "latency_ms": 4265.26,
-    "last_checked": 1796577081.2352955
+    "latency_ms": 2880.0,
+    "last_checked": 1796577618.1385536
+  },
+  {
+    "protocol": "http",
+    "ip": "85.208.200.185",
+    "port": 8081,
+    "country": "Italy",
+    "country_code": "IT",
+    "city": "Milan",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 11.07,
+    "asn": "AS44092",
+    "isp": "HAL Service SpA",
+    "latency_ms": 5301.41,
+    "last_checked": 1796577616.8292398
+  },
+  {
+    "protocol": "http",
+    "ip": "85.235.150.219",
+    "port": 3128,
+    "country": "Italy",
+    "country_code": "IT",
+    "city": "Arezzo",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 12.48,
+    "asn": "AS31034",
+    "isp": "Aruba S.p.A.",
+    "latency_ms": 12705.18,
+    "last_checked": 1796577612.6814585
+  },
+  {
+    "protocol": "http",
+    "ip": "79.52.108.2",
+    "port": 8081,
+    "country": "Italy",
+    "country_code": "IT",
+    "city": "Catania",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 30.31,
+    "asn": "AS3269",
+    "isp": "INTERBUSINESS",
+    "latency_ms": 4880.02,
+    "last_checked": 1796577541.9509354
   }
 ]
