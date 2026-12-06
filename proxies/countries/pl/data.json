@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "51.38.129.42",
-    "port": 3169,
+    "protocol": "socks5",
+    "ip": "57.128.249.250",
+    "port": 9052,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Wroclaw",
+    "city": "Warsaw",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 66.59,
+    "ssl": true,
+    "uptime_percent": 51.49,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 13592.36,
-    "last_checked": 1796541778.6043446
+    "latency_ms": 759.06,
+    "last_checked": 1796542165.4790869
+  },
+  {
+    "protocol": "http",
+    "ip": "185.32.4.210",
+    "port": 8070,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Szczecin",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 29.44,
+    "asn": "AS60645",
+    "isp": "AS Consulting Sp. z o. o.",
+    "latency_ms": 8531.78,
+    "last_checked": 1796542125.1609461
   }
 ]
