@@ -1,33 +1,48 @@
 [
   {
-    "protocol": "http",
-    "ip": "114.111.151.41",
-    "port": 80,
+    "protocol": "socks5",
+    "ip": "168.138.9.147",
+    "port": 1080,
     "country": "Australia",
     "country_code": "AU",
-    "city": "Adelaide",
+    "city": "Melbourne",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 75.84,
-    "asn": "AS45577",
-    "isp": "Intervolve Pty Ltd",
-    "latency_ms": 3955.3,
-    "last_checked": 1796601252.9521787
+    "ssl": true,
+    "uptime_percent": 28.18,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 6019.42,
+    "last_checked": 1796601737.2364566
   },
   {
     "protocol": "http",
-    "ip": "202.174.103.98",
-    "port": 3128,
+    "ip": "61.29.96.146",
+    "port": 8000,
     "country": "Australia",
     "country_code": "AU",
-    "city": "Brisbane",
-    "anonymity": "transparent",
+    "city": "Melbourne",
+    "anonymity": "anonymous",
+    "ssl": true,
+    "uptime_percent": 11.7,
+    "asn": "AS2764",
+    "isp": "AAPT Limited",
+    "latency_ms": 11088.85,
+    "last_checked": 1796601708.9197865
+  },
+  {
+    "protocol": "http",
+    "ip": "61.29.96.146",
+    "port": 80,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "anonymous",
     "ssl": false,
-    "uptime_percent": 37.2,
-    "asn": "AS4851",
-    "isp": "Host Networks",
-    "latency_ms": 5524.86,
-    "last_checked": 1796601232.4767363
+    "uptime_percent": 11.51,
+    "asn": "AS2764",
+    "isp": "AAPT Limited",
+    "latency_ms": 7552.2,
+    "last_checked": 1796601705.406149
   },
   {
     "protocol": "http",
@@ -41,7 +56,7 @@
     "uptime_percent": 29.51,
     "asn": "AS4764",
     "isp": "Aussie Fibre Pty Ltd",
-    "latency_ms": 3999.5,
-    "last_checked": 1796601223.8110185
+    "latency_ms": 4946.93,
+    "last_checked": 1796601660.7004068
   }
 ]
