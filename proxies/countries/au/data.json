@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "http",
-    "ip": "114.111.151.41",
-    "port": 80,
-    "country": "Australia",
-    "country_code": "AU",
-    "city": "Melbourne",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 75.73,
-    "asn": "AS45577",
-    "isp": "Intervolve Pty Ltd",
-    "latency_ms": 3054.55,
-    "last_checked": 1796764482.9943972
-  },
-  {
     "protocol": "socks5",
     "ip": "168.138.9.147",
     "port": 1080,
@@ -26,8 +11,23 @@
     "uptime_percent": 28.02,
     "asn": "AS31898",
     "isp": "Oracle Corporation",
-    "latency_ms": 1313.4,
-    "last_checked": 1796764482.300027
+    "latency_ms": 5362.87,
+    "last_checked": 1796765086.6599596
+  },
+  {
+    "protocol": "socks4",
+    "ip": "168.138.9.147",
+    "port": 1080,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 30.09,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 2040.75,
+    "last_checked": 1796765076.2689934
   },
   {
     "protocol": "http",
@@ -38,40 +38,10 @@
     "city": "Forest Lodge",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 97.51,
+    "uptime_percent": 97.56,
     "asn": "AS7600",
     "isp": "AAPT Limited",
-    "latency_ms": 1027.03,
-    "last_checked": 1796764471.1222587
-  },
-  {
-    "protocol": "http",
-    "ip": "159.196.182.72",
-    "port": 8080,
-    "country": "Australia",
-    "country_code": "AU",
-    "city": "St Helena",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 25.11,
-    "asn": "AS4764",
-    "isp": "Aussie Fibre Pty Ltd",
-    "latency_ms": 5145.26,
-    "last_checked": 1796764467.3329346
-  },
-  {
-    "protocol": "http",
-    "ip": "61.29.96.146",
-    "port": 80,
-    "country": "Australia",
-    "country_code": "AU",
-    "city": "Melbourne",
-    "anonymity": "anonymous",
-    "ssl": false,
-    "uptime_percent": 11.53,
-    "asn": "AS2764",
-    "isp": "AAPT Limited",
-    "latency_ms": 16182.35,
-    "last_checked": 1796764444.8809142
+    "latency_ms": 4037.35,
+    "last_checked": 1796765048.3270679
   }
 ]
