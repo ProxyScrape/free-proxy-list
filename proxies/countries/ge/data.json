@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "85.117.32.166",
-    "port": 4153,
+    "protocol": "socks5",
+    "ip": "185.143.176.162",
+    "port": 1080,
+    "country": "Georgia",
+    "country_code": "GE",
+    "city": "Zugdidi",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 50.93,
+    "asn": "AS203136",
+    "isp": "LLC Ordunet",
+    "latency_ms": 579.79,
+    "last_checked": 1796690981.2658432
+  },
+  {
+    "protocol": "http",
+    "ip": "85.117.56.38",
+    "port": 8080,
     "country": "Georgia",
     "country_code": "GE",
     "city": "Tbilisi",
-    "anonymity": "elite",
+    "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 44.17,
+    "uptime_percent": 17.51,
     "asn": "AS20771",
     "isp": "Caucasus Online Ltd.",
-    "latency_ms": 280.01,
-    "last_checked": 1796690374.594378
+    "latency_ms": 4460.64,
+    "last_checked": 1796690974.5453663
   },
   {
     "protocol": "http",
@@ -22,26 +37,41 @@
     "country_code": "GE",
     "city": "Tbilisi",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 11.92,
     "asn": "AS209012",
     "isp": "Multisoft LLC",
-    "latency_ms": 8710.42,
-    "last_checked": 1796690317.2490897
+    "latency_ms": 7952.11,
+    "last_checked": 1796690918.6469274
   },
   {
     "protocol": "http",
-    "ip": "85.117.56.28",
+    "ip": "85.117.56.29",
     "port": 8080,
     "country": "Georgia",
     "country_code": "GE",
     "city": "Tbilisi",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 28.84,
+    "uptime_percent": 26.97,
     "asn": "AS20771",
     "isp": "Caucasus Online Ltd.",
-    "latency_ms": 5265.56,
-    "last_checked": 1796690308.3536723
+    "latency_ms": 1082.11,
+    "last_checked": 1796690905.4551141
+  },
+  {
+    "protocol": "http",
+    "ip": "85.117.61.120",
+    "port": 8080,
+    "country": "Georgia",
+    "country_code": "GE",
+    "city": "Tbilisi",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 33.44,
+    "asn": "AS20771",
+    "isp": "Caucasus Online Ltd.",
+    "latency_ms": 2608.03,
+    "last_checked": 1796690904.6718113
   }
 ]
