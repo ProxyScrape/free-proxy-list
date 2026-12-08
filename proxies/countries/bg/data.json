@@ -1,32 +1,47 @@
 [
   {
+    "protocol": "socks5",
+    "ip": "31.13.239.6",
+    "port": 1080,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 44.59,
+    "asn": "AS34224",
+    "isp": "Neterra Ltd.",
+    "latency_ms": 1315.36,
+    "last_checked": 1796768026.5119383
+  },
+  {
+    "protocol": "socks4",
+    "ip": "109.160.97.49",
+    "port": 4145,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Opaka",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 24.32,
+    "asn": "AS205352",
+    "isp": "Kabelnet LTD",
+    "latency_ms": 1687.65,
+    "last_checked": 1796768023.0325127
+  },
+  {
     "protocol": "http",
-    "ip": "213.169.33.7",
+    "ip": "213.169.33.12",
     "port": 8001,
     "country": "Bulgaria",
     "country_code": "BG",
     "city": "Sofia",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 14.06,
+    "ssl": true,
+    "uptime_percent": 25.92,
     "asn": "AS8717",
     "isp": "A1 Bulgaria EAD",
-    "latency_ms": 2520.31,
-    "last_checked": 1796767457.7545245
-  },
-  {
-    "protocol": "http",
-    "ip": "88.87.6.135",
-    "port": 3030,
-    "country": "Bulgaria",
-    "country_code": "BG",
-    "city": "Dryanovo",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 30.69,
-    "asn": "AS8866",
-    "isp": "Telnet Limited",
-    "latency_ms": 1612.52,
-    "last_checked": 1796767399.5638678
+    "latency_ms": 10675.53,
+    "last_checked": 1796767977.9713447
   }
 ]
