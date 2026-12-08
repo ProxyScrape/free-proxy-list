@@ -1,21 +1,6 @@
 [
   {
     "protocol": "http",
-    "ip": "219.93.101.60",
-    "port": 80,
-    "country": "Malaysia",
-    "country_code": "MY",
-    "city": "Inanam",
-    "anonymity": "anonymous",
-    "ssl": false,
-    "uptime_percent": 89.84,
-    "asn": "AS4788",
-    "isp": "ADSL Streamyx Telekom Malaysia",
-    "latency_ms": 592.1,
-    "last_checked": 1796707763.8122919
-  },
-  {
-    "protocol": "http",
     "ip": "219.93.101.62",
     "port": 80,
     "country": "Malaysia",
@@ -26,8 +11,8 @@
     "uptime_percent": 93.78,
     "asn": "AS4788",
     "isp": "ADSL Streamyx Telekom Malaysia",
-    "latency_ms": 598.94,
-    "last_checked": 1796707757.3232532
+    "latency_ms": 608.86,
+    "last_checked": 1796708360.0620646
   },
   {
     "protocol": "http",
@@ -37,11 +22,56 @@
     "country_code": "MY",
     "city": "Kuala Lumpur",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 26.04,
+    "ssl": true,
+    "uptime_percent": 26.05,
     "asn": "AS4788",
     "isp": "TM TECHNOLOGY SERVICES SDN BHD",
-    "latency_ms": 10380.66,
-    "last_checked": 1796707654.954279
+    "latency_ms": 9270.31,
+    "last_checked": 1796708346.7421975
+  },
+  {
+    "protocol": "http",
+    "ip": "219.93.101.60",
+    "port": 80,
+    "country": "Malaysia",
+    "country_code": "MY",
+    "city": "Inanam",
+    "anonymity": "anonymous",
+    "ssl": false,
+    "uptime_percent": 89.84,
+    "asn": "AS4788",
+    "isp": "ADSL Streamyx Telekom Malaysia",
+    "latency_ms": 607.73,
+    "last_checked": 1796708342.7687953
+  },
+  {
+    "protocol": "socks5",
+    "ip": "47.250.159.65",
+    "port": 6969,
+    "country": "Malaysia",
+    "country_code": "MY",
+    "city": "Kuala Lumpur",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 1.35,
+    "asn": "AS45102",
+    "isp": "Alibaba (US) Technology Co., Ltd.",
+    "latency_ms": 13800.99,
+    "last_checked": 1796708277.2308176
+  },
+  {
+    "protocol": "socks5",
+    "ip": "47.250.159.65",
+    "port": 80,
+    "country": "Malaysia",
+    "country_code": "MY",
+    "city": "Kuala Lumpur",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 1.35,
+    "asn": "AS45102",
+    "isp": "Alibaba (US) Technology Co., Ltd.",
+    "latency_ms": 15560.9,
+    "last_checked": 1796708275.261691
   }
 ]
