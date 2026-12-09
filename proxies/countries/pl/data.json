@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "57.128.249.250",
-    "port": 9052,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Warsaw",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 51.76,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 1999.62,
-    "last_checked": 1796799561.8739314
-  },
-  {
     "protocol": "http",
     "ip": "51.38.129.42",
     "port": 3169,
@@ -22,11 +7,26 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 66.05,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 17275.06,
-    "last_checked": 1796799558.6818998
+    "latency_ms": 14526.88,
+    "last_checked": 1796800119.0604951
+  },
+  {
+    "protocol": "http",
+    "ip": "78.9.232.205",
+    "port": 8080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Świnoujście",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 12.94,
+    "asn": "AS12741",
+    "isp": "Netia SA",
+    "latency_ms": 9479.89,
+    "last_checked": 1796800117.3771632
   }
 ]
