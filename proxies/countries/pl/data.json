@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "82.160.138.224",
-    "port": 1080,
+    "protocol": "http",
+    "ip": "146.59.14.197",
+    "port": 8118,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Koźmin Wielkopolski",
+    "city": "Warsaw",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 8.7,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 576.92,
+    "last_checked": 1796844927.4226704
+  },
+  {
+    "protocol": "socks4",
+    "ip": "37.131.164.94",
+    "port": 59341,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Krzęcin",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 26.09,
-    "asn": "AS204086",
-    "isp": "Jaroslaw Wszol PHU Jaranet",
-    "latency_ms": 795.95,
-    "last_checked": 1796844592.2135866
+    "uptime_percent": 14.43,
+    "asn": "AS35745",
+    "isp": "Provector Sp. z o.o",
+    "latency_ms": 1392.3,
+    "last_checked": 1796844921.9956546
   },
   {
     "protocol": "socks5",
@@ -26,22 +41,37 @@
     "uptime_percent": 51.83,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 5192.64,
-    "last_checked": 1796844581.2100775
+    "latency_ms": 1346.79,
+    "last_checked": 1796844912.0966582
   },
   {
     "protocol": "http",
-    "ip": "80.51.61.1",
+    "ip": "195.205.134.1",
     "port": 8080,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Bukowina Tatrzańska",
+    "city": "Białka Tatrzańska",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 15.66,
+    "uptime_percent": 15.64,
     "asn": "AS5617",
     "isp": "Orange Polska Spolka Akcyjna",
-    "latency_ms": 3116.28,
-    "last_checked": 1796844571.3837218
+    "latency_ms": 21283.94,
+    "last_checked": 1796844911.272905
+  },
+  {
+    "protocol": "http",
+    "ip": "51.38.129.42",
+    "port": 3169,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Wroclaw",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 65.85,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 11864.54,
+    "last_checked": 1796844891.0231805
   }
 ]
