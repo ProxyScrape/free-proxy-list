@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "46.151.118.108",
-    "port": 5678,
+    "protocol": "socks5",
+    "ip": "57.128.249.250",
+    "port": 9052,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Lipsko",
+    "city": "Warsaw",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 42.78,
-    "asn": "AS197418",
-    "isp": "KONTAKT",
-    "latency_ms": 1405.37,
-    "last_checked": 1796913579.496931
+    "uptime_percent": 51.98,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 1773.53,
+    "last_checked": 1796914186.9606206
   },
   {
     "protocol": "socks4",
@@ -23,11 +23,11 @@
     "city": "Zakopane",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 46.39,
+    "uptime_percent": 46.56,
     "asn": "AS62201",
     "isp": "Krzysztof Trzop trading as KTM Telekom",
-    "latency_ms": 3187.52,
-    "last_checked": 1796913568.6803806
+    "latency_ms": 3174.0,
+    "last_checked": 1796914185.9228883
   },
   {
     "protocol": "http",
@@ -37,11 +37,26 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 65.67,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 10564.76,
-    "last_checked": 1796913559.4221816
+    "latency_ms": 11935.93,
+    "last_checked": 1796914150.3007584
+  },
+  {
+    "protocol": "http",
+    "ip": "185.32.4.210",
+    "port": 8070,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Szczecin",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 28.98,
+    "asn": "AS60645",
+    "isp": "AS Consulting Sp. z o. o.",
+    "latency_ms": 10403.56,
+    "last_checked": 1796914132.7242434
   }
 ]
