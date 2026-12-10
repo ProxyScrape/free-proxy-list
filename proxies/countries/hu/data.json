@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "89.186.119.31",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "109.61.117.11",
+    "port": 1080,
     "country": "Hungary",
     "country_code": "HU",
-    "city": "Érd",
-    "anonymity": "transparent",
+    "city": "Budapest",
+    "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 62.94,
-    "asn": "AS20845",
-    "isp": "DIGI Tavkozlesi es Szolgaltato Kft",
-    "latency_ms": 292.49,
-    "last_checked": 1796889264.3748453
+    "uptime_percent": 50.78,
+    "asn": "AS197248",
+    "isp": "Dravanet",
+    "latency_ms": 766.51,
+    "last_checked": 1796889597.0084553
+  },
+  {
+    "protocol": "socks4",
+    "ip": "91.82.46.156",
+    "port": 56665,
+    "country": "Hungary",
+    "country_code": "HU",
+    "city": "Délegyháza",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 29.15,
+    "asn": "AS213455",
+    "isp": "Invitech",
+    "latency_ms": 178.06,
+    "last_checked": 1796889588.1579938
   },
   {
     "protocol": "socks5",
@@ -23,11 +38,11 @@
     "city": "Győr",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 19.11,
+    "uptime_percent": 19.17,
     "asn": "AS5483",
     "isp": "Magyar Telekom",
-    "latency_ms": 967.91,
-    "last_checked": 1796889262.2471128
+    "latency_ms": 8042.66,
+    "last_checked": 1796889586.5684407
   },
   {
     "protocol": "socks5",
@@ -38,10 +53,25 @@
     "city": "Budapest",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 58.27,
+    "uptime_percent": 58.32,
     "asn": "AS20845",
     "isp": "HDSNET",
-    "latency_ms": 3224.12,
-    "last_checked": 1796889241.5952313
+    "latency_ms": 7285.18,
+    "last_checked": 1796889562.4240859
+  },
+  {
+    "protocol": "http",
+    "ip": "89.186.119.31",
+    "port": 8080,
+    "country": "Hungary",
+    "country_code": "HU",
+    "city": "Érd",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 63.28,
+    "asn": "AS20845",
+    "isp": "DIGI Tavkozlesi es Szolgaltato Kft",
+    "latency_ms": 1028.99,
+    "last_checked": 1796889507.3381777
   }
 ]
