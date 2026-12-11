@@ -1,5 +1,35 @@
 [
   {
+    "protocol": "socks5",
+    "ip": "185.6.54.236",
+    "port": 1080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Lublin",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 42.87,
+    "asn": "AS56391",
+    "isp": "Virtual Telecom SP. z o.o.",
+    "latency_ms": 1376.29,
+    "last_checked": 1797028476.1888115
+  },
+  {
+    "protocol": "socks4",
+    "ip": "46.151.118.108",
+    "port": 5678,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Lipsko",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 42.59,
+    "asn": "AS197418",
+    "isp": "KONTAKT",
+    "latency_ms": 3829.07,
+    "last_checked": 1797028475.308247
+  },
+  {
     "protocol": "socks4",
     "ip": "185.149.202.10",
     "port": 1080,
@@ -8,26 +38,41 @@
     "city": "Zakopane",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 35.45,
+    "uptime_percent": 35.49,
     "asn": "AS62201",
     "isp": "Krzysztof Trzop trading as KTM Telekom",
-    "latency_ms": 120.97,
-    "last_checked": 1797028175.3495848
+    "latency_ms": 120.59,
+    "last_checked": 1797028458.529554
   },
   {
-    "protocol": "socks5",
-    "ip": "109.95.175.64",
-    "port": 1080,
+    "protocol": "http",
+    "ip": "78.9.234.55",
+    "port": 8080,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Kurzętnik",
-    "anonymity": "elite",
+    "city": "Wroclaw",
+    "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 34.17,
-    "asn": "AS43420",
-    "isp": "TVK ELtronik Brodnica",
-    "latency_ms": 792.72,
-    "last_checked": 1797028147.3205433
+    "uptime_percent": 15.86,
+    "asn": "AS12741",
+    "isp": "Netia SA",
+    "latency_ms": 3814.24,
+    "last_checked": 1797028432.216684
+  },
+  {
+    "protocol": "http",
+    "ip": "185.32.4.210",
+    "port": 8090,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Szczecin",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 14.5,
+    "asn": "AS60645",
+    "isp": "AS Consulting Sp. z o. o.",
+    "latency_ms": 6483.55,
+    "last_checked": 1797028426.4721801
   },
   {
     "protocol": "http",
@@ -37,11 +82,11 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 65.3,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 16113.92,
-    "last_checked": 1797028070.397339
+    "latency_ms": 17553.71,
+    "last_checked": 1797028396.0580142
   }
 ]
