@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "92.86.207.198",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "81.12.157.98",
+    "port": 5678,
     "country": "Romania",
     "country_code": "RO",
-    "city": "Giroc",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 16.37,
-    "asn": "AS9050",
-    "isp": "Romtelecom",
-    "latency_ms": 5738.47,
-    "last_checked": 1796988247.3182523
+    "city": "Bucharest",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 57.33,
+    "asn": "AS12302",
+    "isp": "Vodafone RO",
+    "latency_ms": 284.18,
+    "last_checked": 1796988862.0133443
+  },
+  {
+    "protocol": "socks4",
+    "ip": "93.115.174.1",
+    "port": 1080,
+    "country": "Romania",
+    "country_code": "RO",
+    "city": "Covasna",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 28.57,
+    "asn": "AS39531",
+    "isp": "Alter-NET SRL",
+    "latency_ms": 3361.55,
+    "last_checked": 1796988840.8010483
   },
   {
     "protocol": "http",
@@ -26,22 +41,7 @@
     "uptime_percent": 24.56,
     "asn": "AS49052",
     "isp": "Data ZYX SRL",
-    "latency_ms": 2660.05,
-    "last_checked": 1796988246.2415054
-  },
-  {
-    "protocol": "socks5",
-    "ip": "85.122.120.119",
-    "port": 30016,
-    "country": "Romania",
-    "country_code": "RO",
-    "city": "Năvodari",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 14.19,
-    "asn": "AS39347",
-    "isp": "STYLISH BY A&L SRL",
-    "latency_ms": 4052.76,
-    "last_checked": 1796988223.5000598
+    "latency_ms": 2971.56,
+    "last_checked": 1796988826.9087663
   }
 ]
