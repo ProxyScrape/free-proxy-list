@@ -1,36 +1,65 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-socks4,1.20.254.32,4153,Thailand,TH,Bangkok,elite,true,46.73,AS23969,TOT Public Company Limited,3857.03,1797002116.9581087
-http,8.213.215.187,8888,Thailand,TH,Bangkok,elite,false,1.07,AS45102,"Alibaba (US) Technology Co., Ltd.",9131.35,1797002115.9123216
-socks4,49.0.85.207,1080,Thailand,TH,Bangkok,elite,true,57.18,AS133481,AIS-Fibre,8331.71,1797002113.7719746
-http,1.20.101.35,80,Thailand,TH,Phibun Mangsahan,transparent,false,33.26,AS23969,TOT Public Company Limited,3857.43,1797002111.7854545
-socks4,125.25.57.57,4153,Thailand,TH,Bangkok,elite,true,47.81,AS23969,TOT Public Company Limited,861.99,1797002110.672926
-http,43.251.205.146,8080,Thailand,TH,Bangkok,transparent,false,32.82,AS134100,"United Information Highway Co., Ltd.",786.0,1797002107.2528415
-socks4,125.26.4.197,4145,Thailand,TH,Bangkok,elite,true,29.94,AS23969,TOT Public Company Limited,812.02,1797002107.1353505
-http,106.0.158.114,8080,Thailand,TH,Khun Han,transparent,false,12.76,AS23974,Ministry of Education - EMISC,5814.88,1797002103.1865826
-http,1.20.178.208,80,Thailand,TH,Pattaya,transparent,false,27.92,AS23969,TOT Public Company Limited,8228.77,1797002100.4185593
-socks4,1.179.172.45,31225,Thailand,TH,Ban Khok,elite,true,29.71,AS131293,TOT Public Company Limited,1952.57,1797002096.9145167
-http,182.53.202.218,80,Thailand,TH,Songkhla,transparent,false,33.68,AS23969,TOT Public Company Limited,3675.06,1797002096.509481
-http,182.52.136.70,80,Thailand,TH,Bangkok,transparent,false,30.9,AS23969,TOT Public Company Limited,9742.12,1797002095.3893943
-http,113.53.29.115,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,28.54,AS23969,TOT Public Company Limited,1854.5,1797002094.099932
-http,182.52.149.68,80,Thailand,TH,Bangkok,transparent,true,26.81,AS23969,TOT Public Company Limited,8478.14,1797002090.6511002
-http,118.173.233.203,80,Thailand,TH,Bangkok,transparent,false,29.19,AS23969,TOT Public Company Limited,4812.23,1797002088.412455
-http,1.20.178.212,8080,Thailand,TH,Pattaya,transparent,false,21.73,AS23969,TOT Public Company Limited,13865.52,1797002086.172859
-http,125.25.167.132,80,Thailand,TH,Bangkok,transparent,false,28.37,AS23969,TOT Public Company Limited,2083.38,1797002084.111208
-socks4,8.213.195.191,34567,Thailand,TH,Bangkok,elite,true,1.99,AS45102,Alibaba Cloud (Singapore) Private Limited,3392.71,1797002083.521001
-socks4,8.213.195.191,202,Thailand,TH,Bangkok,elite,true,1.51,AS45102,Alibaba Cloud (Singapore) Private Limited,4669.34,1797002082.1010184
-http,113.53.29.222,8080,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,17.47,AS23969,TOT Public Company Limited,20315.0,1797002079.263918
-socks4,8.213.195.191,31433,Thailand,TH,Bangkok,elite,true,1.98,AS45102,Alibaba Cloud (Singapore) Private Limited,9327.56,1797002077.508939
-http,1.4.141.68,8080,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,15.71,AS23969,TOT Public Company Limited,21936.16,1797002073.46486
-http,182.52.113.84,80,Thailand,TH,Bangkok,transparent,false,29.94,AS23969,TOT Public Company Limited,10508.58,1797002073.2727518
-http,1.2.248.41,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,30.31,AS23969,TOT Public Company Limited,11731.67,1797002068.9332767
-http,113.53.29.144,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,29.36,AS23969,TOT Public Company Limited,2373.06,1797002067.3519306
-http,113.53.29.115,8080,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,11.2,AS23969,TOT Public Company Limited,7710.73,1797002060.9309697
-socks4,119.63.95.3,4153,Thailand,TH,Din Daeng,elite,true,42.26,AS38794,"United Information Highway Co., Ltd.",4052.99,1797002057.9942648
-http,103.10.228.119,8080,Thailand,TH,Samut Sakhon,transparent,false,13.84,AS131090,CATBB,9016.19,1797002055.8687732
-http,182.52.113.71,80,Thailand,TH,Bangkok,transparent,false,29.7,AS23969,TOT Public Company Limited,11859.42,1797002046.1728199
-http,49.48.84.198,8080,Thailand,TH,Nakhon Ratchasima,transparent,false,29.13,AS45758,Advanced Wireless Network Company Limited,6299.23,1797002043.5839982
-http,182.52.113.101,8080,Thailand,TH,Bangkok,transparent,false,21.74,AS23969,TOT Public Company Limited,17697.73,1797002035.1115878
-http,113.53.60.42,8080,Thailand,TH,Pattaya,transparent,false,44.83,AS23969,TOT Public Company Limited,1990.59,1797002030.3372767
-http,1.4.141.80,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,28.81,AS23969,TOT Public Company Limited,1969.09,1797002029.8570554
-http,182.52.136.32,443,Thailand,TH,Bangkok,transparent,false,5.52,AS23969,TOT Public Company Limited,19382.09,1797002019.1678507
-http,180.180.217.52,8080,Thailand,TH,Bang Khun Thian,transparent,false,18.91,AS23969,TOT Public Company Limited,20706.69,1797002016.1739202
+socks4,49.0.85.207,1080,Thailand,TH,Bangkok,elite,true,57.19,AS133481,AIS-Fibre,1375.03,1797002666.0307195
+socks4,1.179.172.45,31225,Thailand,TH,Ban Khok,elite,true,29.71,AS131293,TOT Public Company Limited,910.01,1797002663.575725
+socks5,8.213.215.187,143,Thailand,TH,Bangkok,elite,true,1.31,AS45102,"Alibaba (US) Technology Co., Ltd.",6384.49,1797002662.2827303
+socks4,8.213.215.187,443,Thailand,TH,Bangkok,elite,true,1.61,AS45102,"Alibaba (US) Technology Co., Ltd.",3395.49,1797002661.7021923
+socks5,8.213.215.187,41890,Thailand,TH,Bangkok,elite,true,1.36,AS45102,"Alibaba (US) Technology Co., Ltd.",8217.15,1797002659.8373365
+socks5,8.213.215.187,8443,Thailand,TH,Bangkok,elite,true,1.31,AS45102,"Alibaba (US) Technology Co., Ltd.",9127.11,1797002658.9258056
+socks5,8.213.222.247,9091,Thailand,TH,Bangkok,elite,true,1.34,AS45102,"Alibaba (US) Technology Co., Ltd.",6371.82,1797002656.4954913
+socks5,8.213.222.247,10000,Thailand,TH,Bangkok,elite,true,1.32,AS45102,"Alibaba (US) Technology Co., Ltd.",6386.17,1797002656.2906847
+socks4,8.213.215.187,9080,Thailand,TH,Bangkok,elite,true,1.56,AS45102,"Alibaba (US) Technology Co., Ltd.",9024.91,1797002656.0769124
+socks5,8.213.222.247,5060,Thailand,TH,Bangkok,elite,true,1.38,AS45102,"Alibaba (US) Technology Co., Ltd.",6370.21,1797002655.1913173
+socks5,8.213.222.247,8118,Thailand,TH,Bangkok,elite,true,1.28,AS45102,"Alibaba (US) Technology Co., Ltd.",7378.27,1797002654.0610409
+socks5,8.213.222.247,666,Thailand,TH,Bangkok,elite,true,1.34,AS45102,"Alibaba (US) Technology Co., Ltd.",7273.46,1797002653.8677113
+socks5,8.213.222.247,8443,Thailand,TH,Bangkok,elite,true,1.35,AS45102,"Alibaba (US) Technology Co., Ltd.",7844.09,1797002653.2740967
+socks5,8.213.215.187,443,Thailand,TH,Bangkok,elite,true,1.33,AS45102,"Alibaba (US) Technology Co., Ltd.",15816.96,1797002652.2343569
+socks5,8.213.215.187,9098,Thailand,TH,Bangkok,elite,true,1.35,AS45102,"Alibaba (US) Technology Co., Ltd.",15996.74,1797002652.054067
+socks4,8.213.215.187,3129,Thailand,TH,Bangkok,elite,true,1.56,AS45102,"Alibaba (US) Technology Co., Ltd.",13339.94,1797002651.7570527
+socks5,8.213.215.187,106,Thailand,TH,Bangkok,elite,true,1.35,AS45102,"Alibaba (US) Technology Co., Ltd.",16672.29,1797002651.3232648
+socks5,8.213.215.187,8888,Thailand,TH,Bangkok,elite,true,1.4,AS45102,"Alibaba (US) Technology Co., Ltd.",17699.73,1797002650.2497997
+socks5,8.213.222.247,9080,Thailand,TH,Bangkok,elite,true,1.31,AS45102,"Alibaba (US) Technology Co., Ltd.",10970.9,1797002650.2284124
+socks5,8.213.222.247,80,Thailand,TH,Bangkok,elite,true,1.35,AS45102,"Alibaba (US) Technology Co., Ltd.",11328.64,1797002649.866799
+http,1.10.248.249,80,Thailand,TH,Bangkok,transparent,false,30.09,AS23969,TOT Public Company Limited,3515.22,1797002648.5291216
+socks5,8.213.222.247,8090,Thailand,TH,Bangkok,elite,true,1.33,AS45102,"Alibaba (US) Technology Co., Ltd.",14791.08,1797002646.3373191
+socks5,8.213.222.247,9098,Thailand,TH,Bangkok,elite,true,1.36,AS45102,"Alibaba (US) Technology Co., Ltd.",14936.57,1797002646.194827
+http,1.20.101.31,80,Thailand,TH,Phibun Mangsahan,transparent,false,29.15,AS23969,TOT Public Company Limited,6402.27,1797002646.0007741
+socks5,8.213.222.247,8083,Thailand,TH,Bangkok,elite,true,1.34,AS45102,"Alibaba (US) Technology Co., Ltd.",15473.38,1797002645.899511
+socks5,8.213.222.247,8888,Thailand,TH,Bangkok,elite,true,1.32,AS45102,"Alibaba (US) Technology Co., Ltd.",15706.71,1797002645.6738758
+socks5,8.213.222.247,81,Thailand,TH,Bangkok,elite,true,1.33,AS45102,"Alibaba (US) Technology Co., Ltd.",15888.74,1797002645.4733675
+socks5,8.213.222.247,6666,Thailand,TH,Bangkok,elite,true,1.33,AS45102,"Alibaba (US) Technology Co., Ltd.",16431.23,1797002644.928753
+socks5,8.213.222.247,6379,Thailand,TH,Bangkok,elite,true,1.34,AS45102,"Alibaba (US) Technology Co., Ltd.",17236.07,1797002644.2062237
+http,180.180.156.70,8080,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,20.11,AS23969,TOT Public Company Limited,15077.78,1797002644.130273
+socks5,8.213.222.247,9999,Thailand,TH,Bangkok,elite,true,1.31,AS45102,"Alibaba (US) Technology Co., Ltd.",17666.44,1797002643.7659562
+http,101.51.55.153,8080,Thailand,TH,Bangkok,transparent,false,8.55,AS23969,TOT Public Company Limited,15983.12,1797002643.7538412
+http,182.52.113.84,80,Thailand,TH,Bangkok,transparent,false,29.94,AS23969,TOT Public Company Limited,9455.59,1797002643.0577753
+socks4,1.179.151.165,31948,Thailand,TH,Bangkok,elite,true,27.04,AS131293,TOT Public Company Limited,1321.35,1797002642.9574413
+http,1.10.248.195,80,Thailand,TH,Bangkok,transparent,false,31.25,AS23969,TOT Public Company Limited,5098.11,1797002642.8448558
+socks5,8.213.222.247,20000,Thailand,TH,Bangkok,elite,true,1.29,AS45102,"Alibaba (US) Technology Co., Ltd.",18899.87,1797002642.5286188
+http,125.25.167.129,80,Thailand,TH,Bangkok,transparent,false,34.11,AS23969,TOT Public Company Limited,9792.6,1797002642.4245548
+http,1.10.248.239,80,Thailand,TH,Bangkok,transparent,false,31.79,AS23969,TOT Public Company Limited,9046.27,1797002638.106246
+http,180.180.156.96,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,29.57,AS23969,TOT Public Company Limited,3549.89,1797002635.9887915
+http,113.53.29.222,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,25.7,AS23969,TOT Public Company Limited,4007.35,1797002634.7931023
+http,203.150.172.151,8080,Thailand,TH,Vadhana,transparent,false,7.92,AS4618,Internet Thailand Company Ltd.,2893.76,1797002630.6282105
+http,1.20.101.17,80,Thailand,TH,Phibun Mangsahan,transparent,false,27.07,AS23969,TOT Public Company Limited,2699.94,1797002628.032087
+http,203.172.201.226,8080,Thailand,TH,Bangkok,transparent,false,10.35,AS23974,Ministry of Education - EMISC,793.64,1797002626.9003415
+http,113.53.29.204,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,30.11,AS23969,TOT Public Company Limited,3635.94,1797002626.6487463
+http,1.20.178.200,80,Thailand,TH,Pattaya,transparent,false,33.15,AS23969,TOT Public Company Limited,2179.44,1797002626.3869803
+http,58.136.169.184,8080,Thailand,TH,Bangkok,transparent,true,28.48,AS133481,AIS-Fibre,1924.23,1797002624.5670328
+http,1.20.178.221,8080,Thailand,TH,Pattaya,transparent,false,17.25,AS23969,TOT Public Company Limited,6635.32,1797002623.3191369
+http,113.53.29.48,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,25.95,AS23969,TOT Public Company Limited,7227.66,1797002617.2420666
+http,1.10.248.240,80,Thailand,TH,Bangkok,transparent,false,32.23,AS23969,TOT Public Company Limited,4882.54,1797002617.2368226
+http,125.25.167.208,8080,Thailand,TH,Bangkok,transparent,false,19.46,AS23969,TOT Public Company Limited,2697.1,1797002616.674522
+http,182.52.136.59,80,Thailand,TH,Bangkok,transparent,false,29.81,AS23969,TOT Public Company Limited,2778.44,1797002615.4091048
+http,1.2.248.41,80,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,30.3,AS23969,TOT Public Company Limited,7223.7,1797002612.648339
+socks4,125.26.4.197,4145,Thailand,TH,Bangkok,elite,true,29.94,AS23969,TOT Public Company Limited,3830.87,1797002608.620853
+http,125.25.167.202,443,Thailand,TH,Bangkok,transparent,false,7.44,AS23969,TOT Public Company Limited,11015.56,1797002604.7465844
+http,182.52.229.165,8080,Thailand,TH,Khwaeng Thung Song Hong,transparent,false,8.9,AS23969,TOT Public Company Limited,3356.91,1797002600.240857
+http,1.20.101.33,80,Thailand,TH,Phibun Mangsahan,transparent,false,35.59,AS23969,TOT Public Company Limited,9295.65,1797002596.0302987
+http,182.52.113.57,80,Thailand,TH,Bangkok,transparent,false,27.83,AS23969,TOT Public Company Limited,8910.41,1797002586.3402474
+http,182.52.136.39,8080,Thailand,TH,Bangkok,transparent,false,19.99,AS23969,TOT Public Company Limited,17694.02,1797002577.817996
+http,113.53.29.222,8080,Thailand,TH,Khwaeng Thung Song Hong,transparent,true,17.47,AS23969,TOT Public Company Limited,7707.1,1797002575.27429
+http,1.20.101.20,80,Thailand,TH,Phibun Mangsahan,transparent,false,32.67,AS23969,TOT Public Company Limited,7481.82,1797002573.940574
+http,1.20.101.35,8080,Thailand,TH,Phibun Mangsahan,transparent,false,20.8,AS23969,TOT Public Company Limited,17570.74,1797002573.537737
+http,182.52.149.42,8080,Thailand,TH,Bangkok,transparent,false,18.7,AS23969,TOT Public Company Limited,20133.81,1797002567.9482954
+http,1.20.101.35,80,Thailand,TH,Phibun Mangsahan,transparent,false,33.27,AS23969,TOT Public Company Limited,6222.69,1797002556.3926694
+http,58.136.219.79,8080,Thailand,TH,Bangkok,transparent,false,30.97,AS133481,AIS-Fibre,5902.66,1797002536.9903417
