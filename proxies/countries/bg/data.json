@@ -1,5 +1,35 @@
 [
   {
+    "protocol": "socks4",
+    "ip": "46.10.198.10",
+    "port": 4153,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 42.56,
+    "asn": "AS8866",
+    "isp": "Vivacom Bulgaria EAD",
+    "latency_ms": 174.04,
+    "last_checked": 1797005062.1816986
+  },
+  {
+    "protocol": "socks5",
+    "ip": "31.13.239.6",
+    "port": 1080,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 38.77,
+    "asn": "AS34224",
+    "isp": "Neterra Ltd.",
+    "latency_ms": 3293.53,
+    "last_checked": 1797005032.4761355
+  },
+  {
     "protocol": "http",
     "ip": "213.169.33.10",
     "port": 8001,
@@ -11,37 +41,37 @@
     "uptime_percent": 18.45,
     "asn": "AS8717",
     "isp": "A1 Bulgaria EAD",
-    "latency_ms": 2325.75,
-    "last_checked": 1797004750.3727322
-  },
-  {
-    "protocol": "socks4",
-    "ip": "217.145.94.124",
-    "port": 1080,
-    "country": "Bulgaria",
-    "country_code": "BG",
-    "city": "Varna",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 28.6,
-    "asn": "AS20665",
-    "isp": "Varna",
-    "latency_ms": 7412.5,
-    "last_checked": 1797004748.3248188
+    "latency_ms": 13091.58,
+    "last_checked": 1797005017.896811
   },
   {
     "protocol": "http",
-    "ip": "213.169.33.8",
+    "ip": "213.169.33.12",
     "port": 8001,
     "country": "Bulgaria",
     "country_code": "BG",
     "city": "Sofia",
     "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 18.53,
+    "ssl": false,
+    "uptime_percent": 25.94,
     "asn": "AS8717",
     "isp": "A1 Bulgaria EAD",
-    "latency_ms": 3575.33,
-    "last_checked": 1797004740.0634737
+    "latency_ms": 11957.84,
+    "last_checked": 1797005008.3125181
+  },
+  {
+    "protocol": "http",
+    "ip": "88.87.6.135",
+    "port": 3030,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Dryanovo",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 30.39,
+    "asn": "AS8866",
+    "isp": "Telnet Limited",
+    "latency_ms": 4770.32,
+    "last_checked": 1797004996.8132203
   }
 ]
