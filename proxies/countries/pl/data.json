@@ -1,32 +1,47 @@
 [
   {
     "protocol": "socks5",
-    "ip": "57.128.249.250",
-    "port": 9052,
+    "ip": "185.6.54.236",
+    "port": 1080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Lublin",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 43.6,
+    "asn": "AS56391",
+    "isp": "Virtual Telecom SP. z o.o.",
+    "latency_ms": 8416.38,
+    "last_checked": 1797012550.8535163
+  },
+  {
+    "protocol": "socks4",
+    "ip": "185.149.202.10",
+    "port": 1080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Zakopane",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 36.12,
+    "asn": "AS62201",
+    "isp": "Krzysztof Trzop trading as KTM Telekom",
+    "latency_ms": 3229.69,
+    "last_checked": 1797012506.7486024
+  },
+  {
+    "protocol": "http",
+    "ip": "146.59.14.197",
+    "port": 8118,
     "country": "Poland",
     "country_code": "PL",
     "city": "Warsaw",
     "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 52.08,
+    "ssl": false,
+    "uptime_percent": 8.58,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 3511.7,
-    "last_checked": 1797012280.0869477
-  },
-  {
-    "protocol": "http",
-    "ip": "78.9.234.55",
-    "port": 8080,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Wroclaw",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 15.86,
-    "asn": "AS12741",
-    "isp": "Netia SA",
-    "latency_ms": 2285.53,
-    "last_checked": 1797012275.7208061
+    "latency_ms": 1441.78,
+    "last_checked": 1797012505.4134169
   }
 ]
