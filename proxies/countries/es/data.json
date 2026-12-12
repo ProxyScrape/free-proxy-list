@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "195.114.209.50",
-    "port": 80,
+    "protocol": "socks4",
+    "ip": "188.127.161.1",
+    "port": 40000,
     "country": "Spain",
     "country_code": "ES",
-    "city": "Alcobendas",
+    "city": "Madrid",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 72.46,
-    "asn": "AS57286",
-    "isp": "Gigas Hosting SL",
-    "latency_ms": 4268.16,
-    "last_checked": 1797054590.9465425
+    "ssl": true,
+    "uptime_percent": 2.79,
+    "asn": "AS15704",
+    "isp": "Xtratelecom customers.",
+    "latency_ms": 577.41,
+    "last_checked": 1797055124.8863883
+  },
+  {
+    "protocol": "http",
+    "ip": "188.127.161.1",
+    "port": 40000,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 4.66,
+    "asn": "AS15704",
+    "isp": "Xtratelecom customers.",
+    "latency_ms": 4038.64,
+    "last_checked": 1797055121.0348172
   },
   {
     "protocol": "http",
@@ -26,7 +41,37 @@
     "uptime_percent": 26.47,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 7471.65,
-    "last_checked": 1797054566.7287734
+    "latency_ms": 599.14,
+    "last_checked": 1797055116.98729
+  },
+  {
+    "protocol": "http",
+    "ip": "195.114.209.50",
+    "port": 80,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Alcobendas",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 72.46,
+    "asn": "AS57286",
+    "isp": "Gigas Hosting SL",
+    "latency_ms": 5262.38,
+    "last_checked": 1797055116.8783934
+  },
+  {
+    "protocol": "http",
+    "ip": "2.139.41.14",
+    "port": 3128,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 32.21,
+    "asn": "AS3352",
+    "isp": "RIMA (Red IP Multi Acceso)",
+    "latency_ms": 8765.17,
+    "last_checked": 1797055105.7519605
   }
 ]
