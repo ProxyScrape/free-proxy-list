@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
+    "protocol": "socks5",
     "ip": "103.233.207.34",
-    "port": 8080,
+    "port": 1080,
     "country": "Myanmar",
     "country_code": "MM",
     "city": "Yangon",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 39.45,
+    "ssl": true,
+    "uptime_percent": 61.73,
     "asn": "AS133524",
     "isp": "Global technology",
-    "latency_ms": 7063.47,
-    "last_checked": 1797043038.1808548
+    "latency_ms": 6836.13,
+    "last_checked": 1797043755.7909806
+  },
+  {
+    "protocol": "http",
+    "ip": "204.157.171.42",
+    "port": 8080,
+    "country": "Myanmar",
+    "country_code": "MM",
+    "city": "Yangon",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 32.71,
+    "asn": "AS133524",
+    "isp": "Global Technology Co., Ltd.",
+    "latency_ms": 4602.35,
+    "last_checked": 1797043706.548515
   }
 ]
