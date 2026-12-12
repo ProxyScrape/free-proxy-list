@@ -1,33 +1,18 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "190.13.147.241",
-    "port": 5678,
+    "protocol": "socks5",
+    "ip": "200.114.67.49",
+    "port": 1080,
     "country": "Chile",
     "country_code": "CL",
-    "city": "Osorno",
+    "city": "Salamanca",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 48.2,
-    "asn": "AS14117",
-    "isp": "Telefonica del Sur S.A",
-    "latency_ms": 2215.82,
-    "last_checked": 1797085149.527557
-  },
-  {
-    "protocol": "socks4",
-    "ip": "190.54.100.74",
-    "port": 5678,
-    "country": "Chile",
-    "country_code": "CL",
-    "city": "Santiago",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 31.22,
-    "asn": "AS6429",
-    "isp": "Telmex Chile Internet S.A.",
-    "latency_ms": 2131.62,
-    "last_checked": 1797085145.4218266
+    "uptime_percent": 34.54,
+    "asn": "AS270065",
+    "isp": "Chile TV Cable S.A.",
+    "latency_ms": 4378.79,
+    "last_checked": 1797085784.6523635
   },
   {
     "protocol": "http",
@@ -41,23 +26,8 @@
     "uptime_percent": 33.89,
     "asn": "AS14117",
     "isp": "Telefonica del Sur S.A.",
-    "latency_ms": 6872.01,
-    "last_checked": 1797085129.4043643
-  },
-  {
-    "protocol": "http",
-    "ip": "45.225.205.240",
-    "port": 999,
-    "country": "Chile",
-    "country_code": "CL",
-    "city": "Las Cabras",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 13.64,
-    "asn": "AS265858",
-    "isp": "Netdelsur Telecomunicaciones SPA",
-    "latency_ms": 16861.58,
-    "last_checked": 1797085114.0111687
+    "latency_ms": 4227.29,
+    "last_checked": 1797085773.1990454
   },
   {
     "protocol": "http",
@@ -67,11 +37,41 @@
     "country_code": "CL",
     "city": "Santiago",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 13.92,
     "asn": "AS27651",
     "isp": "Entel Chile S.A.",
-    "latency_ms": 6561.22,
-    "last_checked": 1797085101.2826197
+    "latency_ms": 2671.16,
+    "last_checked": 1797085772.3618088
+  },
+  {
+    "protocol": "http",
+    "ip": "45.4.2.24",
+    "port": 999,
+    "country": "Chile",
+    "country_code": "CL",
+    "city": "Santiago",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 15.21,
+    "asn": "AS265662",
+    "isp": "Tlink SPA",
+    "latency_ms": 8173.56,
+    "last_checked": 1797085740.4028492
+  },
+  {
+    "protocol": "http",
+    "ip": "181.74.82.91",
+    "port": 999,
+    "country": "Chile",
+    "country_code": "CL",
+    "city": "Limache",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 25.52,
+    "asn": "AS6535",
+    "isp": "Telmex Servicios Empresariales S.A.",
+    "latency_ms": 6851.88,
+    "last_checked": 1797085724.2930403
   }
 ]
