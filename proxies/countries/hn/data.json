@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "45.190.13.17",
-    "port": 999,
+    "protocol": "socks4",
+    "ip": "45.190.13.12",
+    "port": 1080,
     "country": "Honduras",
     "country_code": "HN",
     "city": "Puerto Cortés",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 23.59,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 34.07,
     "asn": "AS269934",
     "isp": "AIR NETWORK S. DE R. L. DE C.V.",
-    "latency_ms": 5632.67,
-    "last_checked": 1797169362.2013614
+    "latency_ms": 1724.31,
+    "last_checked": 1797169771.731967
+  },
+  {
+    "protocol": "http",
+    "ip": "45.68.63.201",
+    "port": 999,
+    "country": "Honduras",
+    "country_code": "HN",
+    "city": "San Pedro Sula",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 25.16,
+    "asn": "AS64150",
+    "isp": "PIT HONDURAS S. DE R.L. DE C.V",
+    "latency_ms": 6095.0,
+    "last_checked": 1797169769.186749
   }
 ]
