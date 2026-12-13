@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "151.243.236.236",
-    "port": 80,
+    "protocol": "socks5",
+    "ip": "159.203.61.169",
+    "port": 1080,
     "country": "Canada",
     "country_code": "CA",
-    "city": "Beauharnois",
+    "city": "Toronto",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 55.56,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 4214.09,
-    "last_checked": 1797197634.4492655
+    "ssl": true,
+    "uptime_percent": 50.6,
+    "asn": "AS14061",
+    "isp": "DigitalOcean, LLC",
+    "latency_ms": 460.56,
+    "last_checked": 1797198208.3767912
+  },
+  {
+    "protocol": "socks4",
+    "ip": "24.37.245.42",
+    "port": 51056,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Montreal",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 24.99,
+    "asn": "AS5769",
+    "isp": "Le Groupe Videotron Ltee",
+    "latency_ms": 520.75,
+    "last_checked": 1797198191.8293858
   },
   {
     "protocol": "http",
@@ -23,25 +38,10 @@
     "city": "Beauharnois",
     "anonymity": "anonymous",
     "ssl": true,
-    "uptime_percent": 89.4,
+    "uptime_percent": 89.41,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 1596.83,
-    "last_checked": 1797197631.0162485
-  },
-  {
-    "protocol": "http",
-    "ip": "96.1.101.113",
-    "port": 80,
-    "country": "Canada",
-    "country_code": "CA",
-    "city": "Calgary",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 34.13,
-    "asn": "AS852",
-    "isp": "TELUS Communications Inc.",
-    "latency_ms": 15549.27,
-    "last_checked": 1797197594.8350334
+    "latency_ms": 309.12,
+    "last_checked": 1797198190.1811113
   }
 ]
