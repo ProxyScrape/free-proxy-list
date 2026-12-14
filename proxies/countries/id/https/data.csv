@@ -1,36 +1,73 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,103.187.147.106,3128,Indonesia,ID,Jakarta,transparent,true,98.61,AS138608,Cloud Host Pte Ltd,713.74,1797206309.3395367
-http,103.176.96.91,8081,Indonesia,ID,Jakarta,transparent,true,36.49,AS147131,PT Global Sarana Elektronika,2575.85,1797206303.785702
-http,203.28.53.55,8090,Indonesia,ID,Sungguminasa,anonymous,true,23.86,AS154203,PT DELTA SKY TECH,637.35,1797206300.8928323
-http,182.253.151.18,3128,Indonesia,ID,Tasikmalaya,transparent,true,62.12,AS17451,BIZNET,2577.85,1797206300.2501569
-http,203.190.113.93,8079,Indonesia,ID,Jakarta,transparent,true,19.96,AS38156,PT Union Routelink Communication,4064.64,1797206296.06035
-http,103.172.118.107,8090,Indonesia,ID,Tangerang,transparent,true,52.89,AS142395,PT Global Internet Indonesia,5181.01,1797206294.392738
-http,103.226.138.230,1009,Indonesia,ID,Cicurug,transparent,true,7.43,AS136052,PT Cloud Hosting Indonesia,885.42,1797206293.606185
-http,103.102.13.93,1111,Indonesia,ID,Legok,transparent,true,41.84,AS136865,FISNET,4566.34,1797206289.7973108
-http,103.184.54.9,8080,Indonesia,ID,Tegalgede Kulon,transparent,true,25.92,AS140401,PT Proxi Jaringan Nusantara,8635.67,1797206283.9247427
-http,103.67.85.150,3127,Indonesia,ID,Giri Krajan,transparent,true,26.08,AS152004,PT Tujuh Fondasi Teknologi,4041.05,1797206278.4533012
-http,8.215.15.163,1337,Indonesia,ID,Jakarta,elite,true,1.23,AS45102,"Alibaba (US) Technology Co., Ltd.",3977.4,1797206273.675269
-http,103.67.46.221,8080,Indonesia,ID,Jakarta,transparent,true,36.86,AS64300,PT JARINGANKU SARANA NUSANTARA,10041.31,1797206272.844702
-http,103.188.173.111,8080,Indonesia,ID,Jakarta,transparent,true,26.06,AS149736,PT Satria Digital Media,2478.64,1797206272.0007565
-http,157.20.121.93,1111,Indonesia,ID,South Jakarta,transparent,true,43.37,AS141955,PT Core Digital Network,5765.09,1797206269.0089605
-http,192.147.114.171,8080,Indonesia,ID,Surabaya,transparent,true,26.73,AS154146,PT Global Asta Systelematika,2968.01,1797206263.5273082
-http,160.25.250.57,8080,Indonesia,ID,Medan,transparent,true,21.34,AS153098,PT Mms Digital Communication,11273.47,1797206263.523561
-http,101.255.151.246,8080,Indonesia,ID,North Jakarta,transparent,true,31.48,AS38511,PT Remala Abadi,11794.18,1797206259.0465846
-http,103.158.162.226,8080,Indonesia,ID,Malang,transparent,true,27.55,AS17995,PT iForte Global Internet,4184.37,1797206258.7025104
-http,165.99.86.235,8080,Indonesia,ID,Palu,elite,true,41.8,AS153939,PT Sandeq Media Teknologi,10802.52,1797206255.8847444
-http,119.235.220.194,3128,Indonesia,ID,Bekasi,transparent,true,31.35,AS131111,PT. Mora Telematika Indonesia,7262.25,1797206255.7294736
-http,9.154.234.180,8080,Indonesia,ID,Tangerang,transparent,true,54.43,AS63859,PT Mora Telematika Indonesia TBK,1432.95,1797206253.6677508
-http,103.153.134.62,1111,Indonesia,ID,Cikupa,transparent,true,29.54,AS140464,WMINET,4244.09,1797206246.4040031
-http,103.155.199.101,8080,Indonesia,ID,Sumedang,transparent,true,41.87,AS58821,PT Lintas Jaringan Nusantara,2818.35,1797206244.1208792
-http,103.165.157.110,3125,Indonesia,ID,Taman,transparent,true,50.0,AS136873,MEGADATA-ISP,768.99,1797206242.802737
-http,162.4.154.10,8080,Indonesia,ID,Belajen,transparent,true,43.88,AS154687,PT BUMI MASPUL INTERNET,10108.21,1797206227.6823325
-http,101.255.104.117,8181,Indonesia,ID,West Jakarta,transparent,true,23.73,AS38511,PT Remala Abadi,7932.13,1797206225.0649912
-http,103.188.173.149,7777,Indonesia,ID,Jakarta,transparent,true,21.33,AS149736,PT Satria Digital Media,4633.55,1797206209.978817
-http,45.198.10.27,8282,Indonesia,ID,Boyolali,transparent,true,49.52,AS142386,PT Jaringan Lintas Artha,4869.64,1797206208.252861
-http,160.25.237.73,1111,Indonesia,ID,Cikarang,transparent,true,15.74,AS153105,PT Nada Freedom Indonesia,1749.64,1797206205.7367826
-http,103.191.169.126,8080,Indonesia,ID,Makassar,transparent,true,25.38,AS149924,PT Sugi Bintang Jaya,10357.93,1797206200.6448
-http,103.176.96.179,8090,Indonesia,ID,Jakarta,transparent,true,34.35,AS147131,PT Global Sarana Elektronika,1130.8,1797206196.0600033
-http,124.40.249.207,8080,Indonesia,ID,Gombong,transparent,true,44.28,AS45305,PT Lintas Data Prima,5048.31,1797206188.5361881
-http,103.189.249.210,8080,Indonesia,ID,Jatiroto,transparent,true,19.64,AS149888,PT Berkah Media Kusuma Vision,8062.6,1797206175.3118992
-http,160.19.16.54,8181,Indonesia,ID,Tanjungbalai,transparent,true,31.98,AS152073,PT Media Balai Nusa,1015.25,1797206162.795469
-http,160.25.119.87,3125,Indonesia,ID,Purwodadi Grobogan,transparent,true,9.62,AS153096,PT High Speed Connection Network,8831.82,1797206154.3328998
+http,103.187.147.106,3128,Indonesia,ID,Jakarta,transparent,true,98.63,AS138608,Cloud Host Pte Ltd,609.77,1797206819.3901644
+http,103.165.41.114,3128,Indonesia,ID,Surabaya,anonymous,true,90.62,AS17995,PT iForte Global Internet,6926.13,1797206812.8392062
+http,38.188.63.195,8080,Indonesia,ID,Margasari,transparent,true,26.65,AS151006,PT Nesta Indo Media,3057.19,1797206809.6568484
+http,38.58.117.72,8080,Indonesia,ID,Batam,transparent,true,23.5,AS58821,PT Lintas Jaringan Nusantara,13175.75,1797206805.0327423
+http,157.15.0.144,8112,Indonesia,ID,Ngawi,transparent,true,25.83,AS152769,Gopalnet,7725.66,1797206802.2087288
+http,103.55.22.52,8090,Indonesia,ID,Kisaran,transparent,true,16.25,AS150490,PT General Media Network,5100.39,1797206791.0408561
+http,165.101.43.181,8080,Indonesia,ID,Panaragan,transparent,true,30.87,AS58821,PT Lintas Jaringan Nusantara,12938.57,1797206790.3114812
+http,103.172.122.54,8080,Indonesia,ID,Rasabou,transparent,true,26.71,AS141595,PRIME,6360.11,1797206789.583686
+http,163.47.25.50,8080,Indonesia,ID,Purwakarta,transparent,true,27.45,AS153555,PT STAR HOME INDONESIA,2492.31,1797206781.1327395
+http,103.173.141.6,8080,Indonesia,ID,Ngawi,transparent,true,8.88,AS58485,DIAZANETWORKS,15335.52,1797206779.3432753
+http,103.144.102.62,8181,Indonesia,ID,Jatiwangi,transparent,true,50.8,AS139421,PANDAWANET,1913.7,1797206779.159077
+http,103.182.78.166,8080,Indonesia,ID,Krian,transparent,true,34.93,AS149665,PT Cybernet Data Multimedia,497.56,1797206778.056795
+http,45.127.205.10,7777,Indonesia,ID,Bogor,transparent,true,27.24,AS55699,FORPRO,2165.08,1797206777.8855484
+http,103.165.156.134,8888,Indonesia,ID,Jember,anonymous,true,31.94,AS136873,MEGADATA-ISP,2892.9,1797206777.1407902
+http,124.158.184.21,64999,Indonesia,ID,Jakarta,transparent,true,11.59,AS55685,PT Jala Lintas Media,4839.14,1797206777.0526874
+http,103.173.162.95,8818,Indonesia,ID,Jatiwangi,transparent,true,22.93,AS141077,Paket Data Andal,3452.54,1797206776.049249
+http,157.20.252.15,8833,Indonesia,ID,Tanjung Pinang,transparent,true,13.3,AS138089,PT.Global Media Data Prima,2048.03,1797206775.1596255
+http,157.15.40.253,7777,Indonesia,ID,Madiun,transparent,true,32.66,AS139952,PT Trisari Data Indonusa,2390.77,1797206774.888827
+http,103.147.135.16,8082,Indonesia,ID,Gunungtengah,transparent,true,45.81,AS139963,PT.MURNI MAKMUR ABADI,3995.69,1797206773.2666137
+http,157.15.62.167,7777,Indonesia,ID,Malang,transparent,true,54.23,AS152373,AMAN ISP Customer Malang,940.76,1797206772.5687537
+http,103.176.99.46,8080,Indonesia,ID,Kediri,transparent,true,27.77,AS149344,Dhoho ISP,1731.25,1797206771.434901
+http,163.47.25.26,3128,Indonesia,ID,Cikampek,transparent,true,46.47,AS153555,PT STAR HOME INDONESIA,4178.45,1797206770.3779979
+http,103.178.171.161,8080,Indonesia,ID,Pacitan,transparent,true,15.67,AS139952,PT Trisari Data Indonusa,1753.04,1797206770.3552105
+http,34.101.229.7,80,Indonesia,ID,Jakarta,anonymous,true,26.95,AS396982,Google LLC,1719.08,1797206769.4148474
+http,103.208.103.41,80,Indonesia,ID,Bandung,transparent,true,27.92,AS134648,PT Tidar Lintas Nusa,1156.87,1797206768.4935026
+http,43.252.238.102,8080,Indonesia,ID,Bogor,transparent,true,33.94,AS55701,PT Usaha Adi Sanggoro,3859.93,1797206768.460986
+http,202.58.77.73,800,Indonesia,ID,Blitar,anonymous,true,25.27,AS138886,PT Data Buana Nusantara,4493.31,1797206768.3210986
+http,103.189.250.65,8082,Indonesia,ID,Banyuwangi,transparent,true,56.94,AS150247,PT Pandawa Lima Java Network,4348.37,1797206767.92007
+http,223.25.96.117,8080,Indonesia,ID,Prapen,transparent,true,34.75,AS9341,PT.Indonesia Comnets Plus,7687.21,1797206766.98288
+http,103.155.196.48,8181,Indonesia,ID,Sukabumi,transparent,true,29.84,AS141071,JEMBATANDATA,2236.8,1797206766.859096
+http,119.2.45.55,8080,Indonesia,ID,Bogor,transparent,true,19.18,AS38524,PT. Laxo Global Akses,8568.85,1797206766.8027663
+http,103.84.228.73,8080,Indonesia,ID,Bandung,transparent,true,28.61,AS55699,STARNET,498.9,1797206766.0033705
+http,103.112.44.197,8085,Indonesia,ID,Simpang,transparent,true,33.26,AS132669,PT.Globalnet Multi Data,478.06,1797206765.869121
+http,103.152.148.21,8080,Indonesia,ID,South Jakarta,transparent,true,28.31,AS152032,PT Satu Nusa Bangsa,770.03,1797206764.8298333
+http,110.92.72.204,8081,Indonesia,ID,Bojonegoro,transparent,true,30.01,AS17995,NEXIS,5248.84,1797206764.7136521
+http,101.255.210.11,3125,Indonesia,ID,West Jakarta,transparent,true,14.8,AS38511,PT Remala Abadi,1499.82,1797206764.4331305
+http,103.188.168.225,8080,Indonesia,ID,Karawang,transparent,true,31.78,AS149725,PT Lintas Jaringan Nusantara,591.31,1797206764.3729835
+http,175.106.14.126,3128,Indonesia,ID,Jakarta,transparent,true,17.4,AS46023,Quantum Dist POP GC,741.22,1797206764.2017813
+http,198.15.30.235,8080,Indonesia,ID,Pamekasan,elite,true,45.45,AS154503,PT Trimafa Computindo Networking,4225.64,1797206763.7407281
+http,160.19.16.54,8181,Indonesia,ID,Tanjungbalai,transparent,true,31.98,AS152073,PT Media Balai Nusa,3752.1,1797206762.725948
+http,202.152.37.86,8080,Indonesia,ID,Depok,transparent,true,29.94,AS4800,PT Aplikanusa Lintasarta,3721.52,1797206762.6226916
+http,160.19.206.28,8080,Indonesia,ID,Cirebon,transparent,true,52.4,AS152764,PT CEMERLANG INTERNET INDONESIA,2624.78,1797206762.2156174
+http,162.4.154.22,8080,Indonesia,ID,Belajen,transparent,true,35.1,AS154687,PT BUMI MASPUL INTERNET,3787.27,1797206761.4996188
+http,157.10.97.153,8080,Indonesia,ID,Palembang,transparent,true,26.04,AS58821,PT Lintas Jaringan Nusantara,3860.17,1797206761.492697
+http,36.64.193.226,8080,Indonesia,ID,West Bandung Regency,transparent,true,17.22,AS7713,PT. Telekomunikasi Indonesia,3180.02,1797206761.4020832
+http,160.25.174.3,8080,Indonesia,ID,Rejoagung,transparent,true,20.0,AS153073,PT KANAL TELU MULTITEKNOLOGI,3693.59,1797206761.0701458
+http,202.154.19.7,8080,Indonesia,ID,Kertosono,transparent,true,9.48,AS136121,DIGITNET,5081.18,1797206760.9607399
+http,103.154.152.104,8090,Indonesia,ID,Bekasi,transparent,true,21.3,AS131111,MORATELINDONAP,3804.67,1797206760.769108
+http,157.20.252.229,8080,Indonesia,ID,Tanjung Pinang,transparent,true,28.82,AS138089,PT.Global Media Data Prima,4095.24,1797206760.6859758
+http,103.145.149.230,80,Indonesia,ID,East Jakarta,transparent,true,30.99,AS9341,PT. Indonesia Comnets Plus,7584.84,1797206759.1728275
+http,202.154.19.168,8090,Indonesia,ID,Jombang,transparent,true,6.61,AS136121,DIGITNET,9032.87,1797206757.191554
+http,165.101.43.255,8080,Indonesia,ID,Panaragan,transparent,true,32.6,AS58821,PT Lintas Jaringan Nusantara,830.6,1797206755.749145
+http,138.252.98.245,8080,Indonesia,ID,Labuhanmaringgai,anonymous,true,31.61,AS154344,PT Java Internet Solution,9235.54,1797206755.682645
+http,103.156.17.40,8085,Indonesia,ID,Pamanukan,transparent,true,30.96,AS141077,RSTNET,11492.83,1797206752.874514
+http,103.167.68.84,8080,Indonesia,ID,Kabupaten Bandung,transparent,true,23.6,AS141982,PT Kataji Nukami Indonesia,7455.06,1797206749.9288266
+http,103.151.35.213,8080,Indonesia,ID,Tangerang,transparent,true,47.55,AS140413,GAYUHNET,2181.17,1797206749.5895514
+http,182.253.143.157,8080,Indonesia,ID,Semarang,transparent,true,11.35,AS17451,Biznet Networks,1683.42,1797206747.1889102
+http,160.19.18.219,8080,Indonesia,ID,Kendal,transparent,true,24.02,AS149360,PT Indo Telemedia Solusi,7605.69,1797206746.6813233
+http,45.198.20.223,8080,Indonesia,ID,Bekasi,transparent,true,27.81,AS140457,PT IKHLAS CIPTA TEKNOLOGI,1776.41,1797206744.805251
+http,103.226.138.230,1009,Indonesia,ID,Cicurug,transparent,true,7.49,AS136052,PT Cloud Hosting Indonesia,823.91,1797206744.324107
+http,45.123.143.10,8080,Indonesia,ID,Bayunglincir,transparent,true,27.64,AS152023,PT Gelam Net Solusi,1171.5,1797206743.482967
+http,49.0.0.25,8080,Indonesia,ID,Rangkasbitung,transparent,true,30.94,AS55701,PT Usaha Adi Sanggoro,3373.59,1797206742.796305
+http,36.50.56.238,8818,Indonesia,ID,Cibinong,transparent,true,49.27,AS152029,PT Andromega Data Nusantara,4647.69,1797206742.292839
+http,103.144.102.239,8181,Indonesia,ID,Jatiwangi,transparent,true,52.37,AS139421,PANDAWANET,4585.18,1797206742.1092231
+http,163.52.215.250,8080,Indonesia,ID,Siak Sri Indrapura,elite,true,47.92,AS154123,PT Rayunet Broadcast Solution,8183.37,1797206739.1278536
+http,103.19.59.186,8080,Indonesia,ID,Banyuwangi,transparent,true,31.91,AS132637,BITSNET,3063.41,1797206734.3968446
+http,216.243.112.30,3128,Indonesia,ID,South Tangerang,transparent,true,32.32,AS142387,PT Integrasi Jaringan Ekosistem,8485.37,1797206733.3528936
+http,103.191.58.106,3125,Indonesia,ID,Kediri,transparent,true,47.79,AS149909,Panjalu Sarana Data Indonesia,10061.9,1797206732.293175
+http,101.255.211.46,8181,Indonesia,ID,West Jakarta,transparent,true,29.9,AS38511,PT Remala Abadi,1689.69,1797206726.6967883
+http,103.150.12.175,8080,Indonesia,ID,Banjaran,transparent,true,32.44,AS133815,PT Primacom Interbuana -ISP,4409.56,1797206724.315864
+http,165.99.86.235,8080,Indonesia,ID,Palu,elite,true,41.92,AS153939,PT Sandeq Media Teknologi,4621.32,1797206661.2043293
+http,31.58.57.77,1111,Indonesia,ID,Bekasi,transparent,true,12.94,AS150249,RIPE-GOERNET,7424.03,1797206639.8544626
