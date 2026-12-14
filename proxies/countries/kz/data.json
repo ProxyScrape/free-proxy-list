@@ -1,17 +1,47 @@
 [
   {
-    "protocol": "http",
-    "ip": "91.185.20.162",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "109.248.131.121",
+    "port": 1080,
     "country": "Kazakhstan",
     "country_code": "KZ",
     "city": "Astana",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 35.12,
+    "asn": "AS201179",
+    "isp": "Teraline Telecom LLP",
+    "latency_ms": 392.46,
+    "last_checked": 1797209390.4316761
+  },
+  {
+    "protocol": "socks5",
+    "ip": "109.248.20.105",
+    "port": 1080,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Karaganda",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 51.5,
+    "asn": "AS203087",
+    "isp": "PE Fedinyak Sergey Vyacheslavovich",
+    "latency_ms": 9917.21,
+    "last_checked": 1797209360.5048015
+  },
+  {
+    "protocol": "http",
+    "ip": "37.221.202.30",
+    "port": 8080,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Urzhar",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 24.64,
-    "asn": "AS41798",
-    "isp": "TTC Network",
-    "latency_ms": 4679.79,
-    "last_checked": 1797208937.5594416
+    "ssl": true,
+    "uptime_percent": 27.54,
+    "asn": "AS43370",
+    "isp": "Obit Telecommunications",
+    "latency_ms": 10580.49,
+    "last_checked": 1797209292.598378
   }
 ]
