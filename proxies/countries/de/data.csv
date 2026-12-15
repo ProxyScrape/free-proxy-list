@@ -1,36 +1,53 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-socks4,104.238.176.200,10808,Germany,DE,Frankfurt am Main,elite,true,97.35,AS20473,The Constant Company,30.08,1797321881.9900622
-socks4,193.158.12.141,4153,Germany,DE,Berlin,elite,true,41.74,AS3320,Deutsche Telekom AG,78.54,1797321881.2986546
-socks4,46.232.249.209,40001,Germany,DE,Nuremberg,elite,true,34.05,AS197540,netcup GmbH,1375.66,1797321878.7931328
-socks5,88.198.69.51,1085,Germany,DE,Falkenstein,elite,true,37.09,AS24940,Hetzner,280.25,1797321877.7920635
-http,139.162.185.210,3128,Germany,DE,Frankfurt am Main,elite,false,99.28,AS63949,"Akamai Technologies, Inc.",762.23,1797321876.7241557
-socks5,88.198.69.51,1081,Germany,DE,Falkenstein,elite,true,31.68,AS24940,Hetzner,277.58,1797321874.6800823
-socks5,46.232.249.209,40001,Germany,DE,Nuremberg,elite,true,52.82,AS197540,netcup GmbH,1481.75,1797321873.9694164
-socks5,116.202.32.250,1083,Germany,DE,Falkenstein,elite,true,33.07,AS24940,Hetzner Online GmbH,1280.45,1797321873.0966718
-socks4,92.5.160.32,1080,Germany,DE,Frankfurt am Main,elite,true,23.35,AS31898,Oracle Corporation,9655.33,1797321870.271115
-socks5,144.24.171.189,555,Germany,DE,Frankfurt am Main,elite,true,35.38,AS31898,Oracle Corporation,3328.7,1797321867.4651213
-socks5,91.107.179.68,10809,Germany,DE,Frankfurt Am Main,elite,true,81.34,AS24940,Hetzner Online AG,722.38,1797321865.5623093
-http,8.211.42.167,3128,Germany,DE,Frankfurt am Main,elite,false,1.1,AS45102,"Alibaba (US) Technology Co., Ltd.",2687.19,1797321865.2938354
-socks5,195.201.246.53,1080,Germany,DE,Falkenstein,elite,true,24.75,AS24940,Hetzner Online GmbH,298.08,1797321863.7666228
-http,8.211.42.167,1080,Germany,DE,Frankfurt am Main,elite,false,0.99,AS45102,"Alibaba (US) Technology Co., Ltd.",6223.35,1797321861.7484426
-socks5,179.253.66.78,1080,Germany,DE,Frankfurt am Main,elite,true,54.3,AS210546,Chsl ONE LTD,4917.08,1797321861.0508993
-socks5,45.137.98.74,1080,Germany,DE,Frankfurt am Main,elite,true,71.49,AS49581,Ferdinand Zink trading as Tube-Hosting,1090.11,1797321860.5798426
-socks5,8.209.96.245,80,Germany,DE,Frankfurt am Main,elite,true,1.44,AS45102,Alibaba.com Singapore E-Commerce Private Limited,9055.44,1797321858.2010424
-socks5,8.209.96.245,1234,Germany,DE,Frankfurt am Main,elite,true,1.44,AS45102,Alibaba.com Singapore E-Commerce Private Limited,13148.6,1797321854.5242112
-socks5,8.209.96.245,81,Germany,DE,Frankfurt am Main,elite,true,1.42,AS45102,Alibaba.com Singapore E-Commerce Private Limited,13214.14,1797321854.2022846
-socks5,8.209.96.245,5060,Germany,DE,Frankfurt am Main,elite,true,1.45,AS45102,Alibaba.com Singapore E-Commerce Private Limited,13307.53,1797321853.3490238
-http,158.180.35.21,8888,Germany,DE,Frankfurt am Main,elite,true,87.9,AS31898,Oracle Corporation,607.22,1797321848.5383267
-socks5,104.238.176.200,10808,Germany,DE,Frankfurt am Main,elite,true,98.05,AS20473,The Constant Company,193.69,1797321847.4459333
-http,130.61.148.213,8888,Germany,DE,Frankfurt am Main,anonymous,false,34.94,AS31898,Oracle Corporation,17662.14,1797321847.405419
-socks5,47.245.165.201,1080,Germany,DE,Frankfurt am Main,elite,true,90.67,AS45102,"Alibaba (US) Technology Co., Ltd.",232.24,1797321846.775099
-http,84.247.171.137,3128,Germany,DE,Düsseldorf,transparent,true,22.58,AS51167,Contabo GmbH,6465.59,1797321846.4532557
-http,80.74.54.148,3128,Germany,DE,Kevelaer,anonymous,false,90.64,AS60294,Deutsche Glasfaser Wholesale GmbH,12998.8,1797321845.4894264
-socks5,176.9.107.170,1081,Germany,DE,Falkenstein,elite,true,49.8,AS24940,Hetzner Online GmbH,11191.58,1797321844.045041
-socks5,155.254.35.53,8443,Germany,DE,Frankfurt am Main,elite,true,82.85,AS213535,YottaSrc,11612.14,1797321843.784299
-http,104.238.176.200,10808,Germany,DE,Frankfurt am Main,elite,true,98.81,AS20473,The Constant Company,35.67,1797321842.263791
-socks5,92.5.95.105,1080,Germany,DE,Frankfurt am Main,elite,true,41.66,AS31898,Oracle Corporation,4768.82,1797321841.2827497
-http,155.254.35.53,8443,Germany,DE,Frankfurt am Main,elite,true,78.13,AS213535,YottaSrc,13770.49,1797321839.976811
-http,37.1.193.26,3128,Germany,DE,Frankfurt am Main,transparent,true,40.43,AS28753,Leaseweb Deutschland GmbH,8869.82,1797321834.069753
-socks5,161.35.70.249,1080,Germany,DE,Frankfurt am Main,elite,true,50.19,AS14061,"DigitalOcean, LLC",80.39,1797321833.4076915
-http,91.107.248.7,80,Germany,DE,Frankfurt Am Main,elite,false,96.05,AS24940,Hetzner Online AG,32.67,1797321822.5884864
-http,47.91.65.23,3128,Germany,DE,Frankfurt am Main,elite,false,78.83,AS45102,Alibaba.com LLC,16.65,1797321821.0439863
+socks5,104.238.176.200,10808,Germany,DE,Frankfurt am Main,elite,true,98.06,AS20473,The Constant Company,73.04,1797322199.9194083
+socks4,193.158.12.141,4153,Germany,DE,Berlin,elite,true,41.74,AS3320,Deutsche Telekom AG,78.11,1797322199.04527
+socks5,116.202.32.250,1083,Germany,DE,Falkenstein,elite,true,33.09,AS24940,Hetzner Online GmbH,1333.54,1797322196.0142274
+socks5,195.201.246.53,1085,Germany,DE,Falkenstein,elite,true,27.08,AS24940,Hetzner Online GmbH,108.8,1797322195.7385929
+socks5,46.232.249.209,40001,Germany,DE,Nuremberg,elite,true,52.83,AS197540,netcup GmbH,1688.75,1797322195.2593987
+socks5,195.201.246.53,1092,Germany,DE,Falkenstein,elite,true,17.89,AS24940,Hetzner Online GmbH,238.76,1797322194.0481024
+socks4,49.13.150.79,9050,Germany,DE,Nuremberg,elite,true,18.8,AS24940,Hetzner Online GmbH,889.08,1797322192.2656214
+socks5,88.198.69.51,1087,Germany,DE,Falkenstein,elite,true,32.73,AS24940,Hetzner,866.92,1797322192.2350633
+socks5,49.13.150.79,9050,Germany,DE,Nuremberg,elite,true,27.44,AS24940,Hetzner Online GmbH,2957.65,1797322192.1367493
+socks5,88.198.69.51,1081,Germany,DE,Falkenstein,elite,true,31.69,AS24940,Hetzner,424.32,1797322187.8837345
+socks5,88.198.69.51,1080,Germany,DE,Falkenstein,elite,true,30.68,AS24940,Hetzner,229.42,1797322187.4844878
+socks5,47.245.165.201,1080,Germany,DE,Frankfurt am Main,elite,true,90.67,AS45102,"Alibaba (US) Technology Co., Ltd.",2098.57,1797322180.9213529
+socks5,46.167.48.9,1080,Germany,DE,Marienberg,elite,true,47.24,AS21413,Envia Tel GmbH,1467.83,1797322180.8983283
+http,80.74.54.148,3128,Germany,DE,Kevelaer,anonymous,false,90.64,AS60294,Deutsche Glasfaser Wholesale GmbH,5520.16,1797322180.1544995
+socks5,88.198.69.51,1085,Germany,DE,Falkenstein,elite,true,37.11,AS24940,Hetzner,272.66,1797322178.423936
+socks4,104.238.176.200,10808,Germany,DE,Frankfurt am Main,elite,true,97.35,AS20473,The Constant Company,202.59,1797322177.1201727
+socks5,72.56.104.252,9058,Germany,DE,Frankfurt am Main,elite,true,21.18,AS210976,"Timeweb, LLP",5714.4,1797322175.8424778
+http,91.107.248.7,80,Germany,DE,Frankfurt Am Main,elite,false,96.05,AS24940,Hetzner Online AG,24.4,1797322174.5471578
+http,217.154.195.87,8888,Germany,DE,Berlin,elite,true,54.18,AS8560,IONOS SE,5598.76,1797322174.1705031
+socks5,176.9.107.170,1081,Germany,DE,Falkenstein,elite,true,49.81,AS24940,Hetzner Online GmbH,7211.87,1797322173.4275246
+http,194.58.33.49,3128,Germany,DE,Frankfurt am Main,transparent,false,43.15,AS216127,International Hosting Company Limited,13708.04,1797322169.842803
+socks4,47.91.89.3,8085,Germany,DE,Frankfurt am Main,elite,true,1.52,AS45102,Alibaba.com LLC,3489.56,1797322168.0878665
+http,179.253.66.78,3128,Germany,DE,Frankfurt am Main,elite,false,48.87,AS210546,Chsl ONE LTD,10852.85,1797322166.289409
+socks5,116.202.32.250,1084,Germany,DE,Falkenstein,elite,true,27.68,AS24940,Hetzner Online GmbH,169.9,1797322166.0729418
+socks4,179.253.66.78,1080,Germany,DE,Frankfurt am Main,elite,true,39.19,AS210546,Chsl ONE LTD,1346.41,1797322165.5358014
+socks4,47.91.89.3,9119,Germany,DE,Frankfurt am Main,elite,true,1.77,AS45102,Alibaba.com LLC,7003.08,1797322164.3541062
+socks4,47.91.89.3,4000,Germany,DE,Frankfurt am Main,elite,true,1.52,AS45102,Alibaba.com LLC,7646.33,1797322163.621092
+socks4,47.91.89.3,139,Germany,DE,Frankfurt am Main,elite,true,1.53,AS45102,Alibaba.com LLC,8220.03,1797322162.9999783
+socks4,47.91.89.3,9050,Germany,DE,Frankfurt am Main,elite,true,1.54,AS45102,Alibaba.com LLC,8690.36,1797322162.4765737
+socks5,45.137.98.74,1080,Germany,DE,Frankfurt am Main,elite,true,71.46,AS49581,Ferdinand Zink trading as Tube-Hosting,1091.64,1797322161.5647066
+socks4,47.91.89.3,55443,Germany,DE,Frankfurt am Main,elite,true,2.34,AS45102,Alibaba.com LLC,9811.23,1797322161.356344
+http,78.31.64.152,3133,Germany,DE,Düsseldorf,transparent,false,21.19,AS24961,WIIT AG,9850.79,1797322159.7573218
+socks5,8.211.49.86,7777,Germany,DE,Frankfurt am Main,elite,true,1.35,AS45102,"Alibaba (US) Technology Co., Ltd.",6126.99,1797322156.8763611
+http,193.30.123.172,3128,Germany,DE,Nuremberg,transparent,false,22.77,AS197540,netcup GmbH,11546.57,1797322156.7484365
+http,37.1.193.26,3128,Germany,DE,Frankfurt am Main,transparent,true,40.45,AS28753,Leaseweb Deutschland GmbH,3363.72,1797322156.712818
+socks5,8.211.49.86,808,Germany,DE,Frankfurt am Main,elite,true,1.41,AS45102,"Alibaba (US) Technology Co., Ltd.",7047.71,1797322156.375429
+http,104.238.176.200,10808,Germany,DE,Frankfurt am Main,elite,true,98.81,AS20473,The Constant Company,9.84,1797322156.181189
+socks5,8.211.49.86,1080,Germany,DE,Frankfurt am Main,elite,true,1.39,AS45102,"Alibaba (US) Technology Co., Ltd.",7021.84,1797322156.016039
+socks5,8.211.49.86,17,Germany,DE,Frankfurt am Main,elite,true,1.4,AS45102,"Alibaba (US) Technology Co., Ltd.",7232.2,1797322155.7878342
+socks5,8.211.49.86,6666,Germany,DE,Frankfurt am Main,elite,true,1.42,AS45102,"Alibaba (US) Technology Co., Ltd.",7149.01,1797322155.747532
+http,139.162.185.210,3128,Germany,DE,Frankfurt am Main,elite,false,99.28,AS63949,"Akamai Technologies, Inc.",284.78,1797322154.3922844
+http,185.204.168.184,8090,Germany,DE,Frankfurt am Main,transparent,true,25.85,AS57568,Arvancloud Global Technologies L.L.C,2918.13,1797322151.0071855
+socks5,8.211.49.86,8008,Germany,DE,Frankfurt am Main,elite,true,1.37,AS45102,"Alibaba (US) Technology Co., Ltd.",13131.37,1797322150.7373095
+http,84.247.171.137,3128,Germany,DE,Düsseldorf,transparent,true,22.58,AS51167,Contabo GmbH,2497.9,1797322150.7274919
+socks5,43.131.25.228,9000,Germany,DE,Frankfurt am Main,elite,true,9.25,AS132203,Aceville Pte.ltd,1409.17,1797322148.3041422
+http,57.129.24.167,3128,Germany,DE,Frankfurt am Main,transparent,true,28.86,AS16276,OVH SAS,7969.44,1797322145.2838328
+http,158.180.35.21,8888,Germany,DE,Frankfurt am Main,elite,true,87.93,AS31898,Oracle Corporation,666.04,1797322142.6094239
+http,47.91.65.23,3128,Germany,DE,Frankfurt am Main,elite,true,78.83,AS45102,Alibaba.com LLC,9.0,1797322124.8126256
+http,185.194.190.28,8080,Germany,DE,Frankfurt am Main,elite,false,39.5,AS200315,NetConnect Innovations LLC,13002.77,1797322105.3577638
+http,155.254.35.53,8443,Germany,DE,Frankfurt am Main,elite,true,78.17,AS213535,YottaSrc,2267.95,1797322101.1189978
+http,159.195.77.126,3128,Germany,DE,Nuremberg,elite,false,20.54,AS197540,netcup GmbH,18900.34,1797322076.931139
+http,62.60.216.244,3128,Germany,DE,Frankfurt am Main,elite,false,23.96,AS203273,NetCrafters OU,9979.7,1797322015.0723965
