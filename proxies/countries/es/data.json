@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "http",
-    "ip": "195.114.209.50",
-    "port": 80,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Alcobendas",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 72.59,
-    "asn": "AS57286",
-    "isp": "Gigas Hosting SL",
-    "latency_ms": 2016.4,
-    "last_checked": 1797299627.517115
-  },
-  {
-    "protocol": "http",
-    "ip": "90.161.220.67",
-    "port": 3128,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Conil de la Frontera",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 27.21,
-    "asn": "AS12479",
-    "isp": "UNI2-ABI",
-    "latency_ms": 3637.55,
-    "last_checked": 1797299618.1983125
-  },
-  {
     "protocol": "socks4",
     "ip": "83.56.15.57",
     "port": 5678,
@@ -41,8 +11,23 @@
     "uptime_percent": 40.66,
     "asn": "AS3352",
     "isp": "Telefonica de Espana SAU",
-    "latency_ms": 899.55,
-    "last_checked": 1797299610.316467
+    "latency_ms": 3338.92,
+    "last_checked": 1797299982.0635467
+  },
+  {
+    "protocol": "http",
+    "ip": "195.114.209.50",
+    "port": 80,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Alcobendas",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 72.59,
+    "asn": "AS57286",
+    "isp": "Gigas Hosting SL",
+    "latency_ms": 8905.58,
+    "last_checked": 1797299960.5978484
   },
   {
     "protocol": "http",
@@ -52,11 +37,41 @@
     "country_code": "ES",
     "city": "Madrid",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 26.27,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 3272.8,
-    "last_checked": 1797299535.1973133
+    "latency_ms": 3469.29,
+    "last_checked": 1797299934.5008216
+  },
+  {
+    "protocol": "http",
+    "ip": "91.126.244.112",
+    "port": 8080,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Barcelona",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 26.81,
+    "asn": "AS35699",
+    "isp": "Adamo Telecom Iberia S.A Catalonia",
+    "latency_ms": 3120.72,
+    "last_checked": 1797299904.2306476
+  },
+  {
+    "protocol": "http",
+    "ip": "90.161.186.147",
+    "port": 3128,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Pineda de Mar",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 10.37,
+    "asn": "AS12479",
+    "isp": "UNI2-ABI",
+    "latency_ms": 567.07,
+    "last_checked": 1797299882.271042
   }
 ]
