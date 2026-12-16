@@ -1,18 +1,48 @@
 [
   {
-    "protocol": "http",
-    "ip": "185.32.4.210",
-    "port": 8070,
+    "protocol": "socks4",
+    "ip": "37.131.164.94",
+    "port": 59341,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Szczecin",
-    "anonymity": "transparent",
+    "city": "Krzęcin",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 14.32,
+    "asn": "AS35745",
+    "isp": "Provector Sp. z o.o",
+    "latency_ms": 157.59,
+    "last_checked": 1797389734.5708055
+  },
+  {
+    "protocol": "socks5",
+    "ip": "57.128.249.250",
+    "port": 9052,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Warsaw",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 51.88,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 770.04,
+    "last_checked": 1797389732.97418
+  },
+  {
+    "protocol": "http",
+    "ip": "146.59.14.197",
+    "port": 8118,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Warsaw",
+    "anonymity": "elite",
     "ssl": false,
-    "uptime_percent": 28.4,
-    "asn": "AS60645",
-    "isp": "AS Consulting Sp. z o. o.",
-    "latency_ms": 320.61,
-    "last_checked": 1797389287.3833733
+    "uptime_percent": 8.42,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 999.57,
+    "last_checked": 1797389707.227354
   },
   {
     "protocol": "http",
@@ -26,7 +56,22 @@
     "uptime_percent": 64.62,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 14616.99,
-    "last_checked": 1797389270.1968071
+    "latency_ms": 2348.92,
+    "last_checked": 1797389707.141034
+  },
+  {
+    "protocol": "http",
+    "ip": "188.137.244.116",
+    "port": 3128,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Poznan",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 18.24,
+    "asn": "AS210895",
+    "isp": "Podaon SIA",
+    "latency_ms": 13954.05,
+    "last_checked": 1797389645.6171036
   }
 ]
