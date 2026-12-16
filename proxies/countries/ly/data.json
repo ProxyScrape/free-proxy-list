@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "102.38.13.8",
-    "port": 19000,
+    "protocol": "socks4",
+    "ip": "102.38.16.255",
+    "port": 1080,
     "country": "Libya",
     "country_code": "LY",
     "city": "Tripoli",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 14.27,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 14.77,
     "asn": "AS328539",
     "isp": "Giga for Telecommunication and Technology Limited",
-    "latency_ms": 6627.9,
-    "last_checked": 1797412558.6425664
+    "latency_ms": 247.77,
+    "last_checked": 1797413097.0490468
+  },
+  {
+    "protocol": "socks5",
+    "ip": "102.38.29.36",
+    "port": 1080,
+    "country": "Libya",
+    "country_code": "LY",
+    "city": "Tripoli",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 34.17,
+    "asn": "AS328539",
+    "isp": "GZA",
+    "latency_ms": 7767.09,
+    "last_checked": 1797413063.7037292
   }
 ]
