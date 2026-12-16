@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "217.169.223.18",
-    "port": 1080,
-    "country": "Serbia",
-    "country_code": "RS",
-    "city": "Belgrade",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 11.59,
-    "asn": "AS9125",
-    "isp": "Orion Telekom Client Network",
-    "latency_ms": 3145.95,
-    "last_checked": 1797387269.7256064
-  },
-  {
     "protocol": "http",
     "ip": "82.117.211.42",
     "port": 8085,
@@ -22,11 +7,26 @@
     "country_code": "RS",
     "city": "Ečka",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 26.99,
     "asn": "AS31042",
     "isp": "Serbia BroadBand",
-    "latency_ms": 1299.14,
-    "last_checked": 1797387226.99894
+    "latency_ms": 2328.92,
+    "last_checked": 1797387606.076399
+  },
+  {
+    "protocol": "http",
+    "ip": "212.200.223.89",
+    "port": 8080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Novi Sad",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 41.01,
+    "asn": "AS8400",
+    "isp": "TELEKOM SRBIJA a.d.",
+    "latency_ms": 6020.16,
+    "last_checked": 1797387604.2059114
   }
 ]
