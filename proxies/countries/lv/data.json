@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "31.170.17.141",
-    "port": 4153,
-    "country": "Latvia",
-    "country_code": "LV",
-    "city": "Saldus",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 9.05,
-    "asn": "AS43513",
-    "isp": "Sia Nano IT",
-    "latency_ms": 1169.5,
-    "last_checked": 1797521989.2400832
-  },
-  {
-    "protocol": "socks4",
-    "ip": "195.13.182.211",
-    "port": 443,
-    "country": "Latvia",
-    "country_code": "LV",
-    "city": "Riga",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 6.36,
-    "asn": "AS12578",
-    "isp": "SIA Tet",
-    "latency_ms": 743.81,
-    "last_checked": 1797521965.1925738
-  },
-  {
     "protocol": "http",
     "ip": "31.58.171.182",
     "port": 8081,
@@ -37,12 +7,27 @@
     "country_code": "LV",
     "city": "Riga",
     "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 16.76,
+    "ssl": false,
+    "uptime_percent": 16.85,
     "asn": "AS56971",
     "isp": "CGI GLOBAL LIMITED",
-    "latency_ms": 12635.72,
-    "last_checked": 1797521956.65167
+    "latency_ms": 8548.93,
+    "last_checked": 1797522485.9151607
+  },
+  {
+    "protocol": "socks5",
+    "ip": "195.13.182.211",
+    "port": 8080,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 55.31,
+    "asn": "AS12578",
+    "isp": "SIA Tet",
+    "latency_ms": 903.92,
+    "last_checked": 1797522484.8578832
   },
   {
     "protocol": "socks5",
@@ -53,10 +38,25 @@
     "city": "Riga",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 16.18,
+    "uptime_percent": 16.19,
     "asn": "AS12578",
     "isp": "SIA Tet",
-    "latency_ms": 11893.49,
-    "last_checked": 1797521900.385951
+    "latency_ms": 606.66,
+    "last_checked": 1797522483.3258321
+  },
+  {
+    "protocol": "http",
+    "ip": "31.58.171.182",
+    "port": 3128,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 15.82,
+    "asn": "AS56971",
+    "isp": "CGI GLOBAL LIMITED",
+    "latency_ms": 10418.85,
+    "last_checked": 1797522479.3728294
   }
 ]
