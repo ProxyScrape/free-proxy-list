@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "213.169.33.12",
-    "port": 8001,
+    "protocol": "socks4",
+    "ip": "46.10.198.10",
+    "port": 4153,
     "country": "Bulgaria",
     "country_code": "BG",
     "city": "Sofia",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 26.1,
-    "asn": "AS8717",
-    "isp": "A1 Bulgaria EAD",
-    "latency_ms": 7608.92,
-    "last_checked": 1797518450.5643644
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 42.28,
+    "asn": "AS8866",
+    "isp": "Vivacom Bulgaria EAD",
+    "latency_ms": 333.44,
+    "last_checked": 1797518934.7979941
+  },
+  {
+    "protocol": "socks5",
+    "ip": "31.13.239.6",
+    "port": 1080,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 35.76,
+    "asn": "AS34224",
+    "isp": "Neterra Ltd.",
+    "latency_ms": 480.01,
+    "last_checked": 1797518923.330652
   }
 ]
