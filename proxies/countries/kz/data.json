@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "37.221.202.30",
-    "port": 8080,
+    "protocol": "socks5",
+    "ip": "37.208.45.30",
+    "port": 1080,
     "country": "Kazakhstan",
     "country_code": "KZ",
-    "city": "Urzhar",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 27.16,
-    "asn": "AS43370",
-    "isp": "Obit Telecommunications",
-    "latency_ms": 10095.89,
-    "last_checked": 1797612495.6906297
+    "city": "Astana",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 24.87,
+    "asn": "AS41798",
+    "isp": "JSC Transtelecom",
+    "latency_ms": 2072.22,
+    "last_checked": 1797612859.794685
+  },
+  {
+    "protocol": "socks5",
+    "ip": "31.169.30.214",
+    "port": 1080,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Kyzylorda",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 20.95,
+    "asn": "AS9198",
+    "isp": "JSC Kazakhtelecom",
+    "latency_ms": 1662.55,
+    "last_checked": 1797612854.4640925
   },
   {
     "protocol": "socks4",
@@ -26,22 +41,37 @@
     "uptime_percent": 38.11,
     "asn": "AS201179",
     "isp": "Teraline Telecom LLP",
-    "latency_ms": 1057.1,
-    "last_checked": 1797612494.1024668
+    "latency_ms": 450.95,
+    "last_checked": 1797612827.230732
   },
   {
     "protocol": "http",
-    "ip": "93.185.68.82",
+    "ip": "37.221.202.30",
     "port": 8080,
     "country": "Kazakhstan",
     "country_code": "KZ",
-    "city": "Atyrau",
+    "city": "Urzhar",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 28.27,
+    "uptime_percent": 27.17,
+    "asn": "AS43370",
+    "isp": "Obit Telecommunications",
+    "latency_ms": 1832.91,
+    "last_checked": 1797612796.6647885
+  },
+  {
+    "protocol": "socks5",
+    "ip": "46.235.83.76",
+    "port": 1080,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Atyrau",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 26.12,
     "asn": "AS35104",
-    "isp": "JSC \"KazTransCom\"",
-    "latency_ms": 10144.34,
-    "last_checked": 1797612436.2408688
+    "isp": "Jusan Mobile JSC",
+    "latency_ms": 3871.87,
+    "last_checked": 1797612792.341274
   }
 ]
