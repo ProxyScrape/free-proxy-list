@@ -1,35 +1,72 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-socks4,46.39.252.44,1080,Russia,RU,Moscow,elite,true,37.58,AS29124,Iskratelecom JSC,414.56,1797636997.6094055
-http,185.76.242.207,80,Russia,RU,Kemerovo,elite,false,97.62,AS207713,Global Internet Solutions LLC,363.46,1797636996.5356402
-socks5,188.113.182.218,1080,Russia,RU,Yuzhno-Sakhalinsk,elite,true,39.28,AS51004,Sakhalin Cable Telesystems Ltd,2112.37,1797636992.8520818
-socks5,37.193.125.198,1080,Russia,RU,Novosibirsk,elite,true,24.66,AS31200,Novotelecom Ltd,2053.84,1797636990.956116
-socks5,62.33.159.119,1080,Russia,RU,Kursk,elite,true,22.96,AS20485,TRANS-TELECOM,4137.73,1797636990.8579195
-socks5,178.234.14.86,1080,Russia,RU,Yelets,elite,true,25.63,AS8570,Rostelecom networks,7693.73,1797636989.3396049
-socks5,94.141.178.82,1088,Russia,RU,Moscow,elite,true,34.3,AS34602,Starlink-nln 4,1799.01,1797636989.3079643
-socks5,37.131.222.71,28167,Russia,RU,Yekaterinburg,elite,true,78.56,AS48524,VPN (PPPoE) customers Polevskoy Sverdlovsk reg. Interra Ltd.,2639.72,1797636989.2802944
-socks5,46.242.19.30,1080,Russia,RU,Moscow,elite,true,32.73,AS42610,NCNET,1844.64,1797636989.2663023
-socks5,195.151.240.233,10808,Russia,RU,Moscow,elite,true,86.85,AS2854,ROSPRINT,12568.9,1797636981.4816346
-http,109.252.226.30,8080,Russia,RU,Moscow,transparent,true,25.45,AS25513,Moscow Local Telephone Network (OAO MGTS),5007.22,1797636979.888841
-http,188.191.18.66,15212,Russia,RU,Sochi,transparent,true,33.1,AS28761,CrimeaCom South LLC,4315.07,1797636976.4968724
-http,195.190.107.62,3389,Russia,RU,Moscow,transparent,false,17.99,AS3216,"PJSC ""Vimpelcom""",3721.15,1797636968.3943503
-socks5,92.43.166.54,1080,Russia,RU,Sergiyev Posad,elite,true,30.04,AS62340,Infotelecom SP Ltd,751.25,1797636951.8145275
-http,62.113.114.246,8443,Russia,RU,Moscow,elite,false,15.38,AS48282,Hosting technology LTD,6330.29,1797636950.1101167
-socks5,77.91.108.85,1080,Russia,RU,Mytishchi,elite,true,19.34,AS56340,Grand Ltd,1277.43,1797636947.8524597
-http,81.23.179.135,3128,Russia,RU,Tolyatti,elite,true,41.67,AS8416,Infoline networks,272.45,1797636947.8440337
-socks5,194.9.233.171,1080,Russia,RU,Nakhabino,elite,true,22.83,AS48166,Fortex Cjsc,1255.69,1797636947.5981946
-socks5,91.206.92.212,9050,Russia,RU,Moscow,elite,true,21.68,AS51659,LLC Baxet,585.66,1797636947.4060698
-socks5,178.176.118.74,1080,Russia,RU,Kytlym,elite,true,21.11,AS29648,MegaFon,373.96,1797636945.580116
-http,89.175.174.212,8080,Russia,RU,Moscow,transparent,false,18.09,AS8359,Mobile TeleSystems PJSC,3890.49,1797636942.2207808
-socks5,45.143.94.111,1080,Russia,RU,Moscow,elite,true,29.29,AS214822,MT FINANCE LLC,6325.69,1797636938.2457547
-http,94.247.244.120,3128,Russia,RU,St Petersburg,transparent,true,18.66,AS41733,Teleport Sankt-Peterburg Networks,6895.31,1797636935.1835935
-http,85.237.39.139,8080,Russia,RU,Kuznetsk,elite,true,18.58,AS12389,PJSC Rostelecom,3359.4,1797636933.6502783
-http,193.19.190.59,8095,Russia,RU,Voronezh,transparent,false,26.96,AS43991,Voronezh Telecom LLC,2608.15,1797636932.6154728
-socks5,94.41.126.107,1080,Russia,RU,Sterlitamak,elite,true,8.65,AS24955,"JSC ""Ufanet""",7474.58,1797636932.4786484
-http,82.148.13.136,80,Russia,RU,Moscow,elite,false,61.47,AS50340,JSC Selectel,11857.93,1797636932.2019563
-http,81.177.6.63,3128,Russia,RU,Moscow,elite,false,6.49,AS8342,RTCOMM,4826.59,1797636930.3118405
-http,87.225.97.15,81,Russia,RU,Khabarovsk,transparent,true,24.54,AS12389,PJSC Rostelecom,610.93,1797636930.276899
-http,91.218.244.153,8989,Russia,RU,Moscow,elite,true,10.03,AS50867,Hostkey B.V.,1471.8,1797636929.7824209
-http,195.151.240.233,10808,Russia,RU,Moscow,elite,true,80.26,AS2854,ROSPRINT,1368.64,1797636927.2836754
-http,91.224.77.229,8090,Russia,RU,Moscow,transparent,false,23.13,AS44927,LLC Telecom MPK,7486.07,1797636926.0107892
-http,89.175.174.213,8080,Russia,RU,Moscow,transparent,true,17.49,AS8359,Mobile TeleSystems PJSC,8754.1,1797636911.5006516
-http,212.44.134.166,3128,Russia,RU,Novlyanka,transparent,true,25.62,AS3216,"PJSC ""Vimpelcom""",1082.37,1797636911.3713734
+socks5,178.234.14.86,1080,Russia,RU,Yelets,elite,true,25.64,AS8570,Rostelecom networks,1340.53,1797637427.683973
+socks4,95.163.20.1,4153,Russia,RU,Lytkarino,elite,true,28.18,AS12695,Digital Network JSC,3260.64,1797637425.232039
+socks5,90.151.107.14,1080,Russia,RU,Tyumen,elite,true,9.13,AS12389,Ekaterinburg department,1477.84,1797637424.6726243
+socks5,77.108.100.166,1080,Russia,RU,Moscow,elite,true,19.66,AS8732,JSC Comcor,377.24,1797637422.6319716
+socks5,83.237.82.146,1080,Russia,RU,Moscow,elite,true,22.42,AS8359,ZAO MTU-Intel's Moscow Region Network,262.11,1797637422.0321426
+socks5,46.172.125.101,1080,Russia,RU,Myski,elite,true,20.31,AS196791,RTA Telecom Ltd.,1078.48,1797637421.1648035
+socks5,95.64.176.90,1080,Russia,RU,Moscow,elite,true,25.18,AS8359,MTS PJSC,714.4,1797637418.0756488
+socks5,81.211.26.237,1080,Russia,RU,Moscow,elite,true,21.47,AS3216,"PJSC ""Vimpelcom""",3774.34,1797637416.220026
+socks5,188.113.182.218,1080,Russia,RU,Yuzhno-Sakhalinsk,elite,true,39.29,AS51004,Sakhalin Cable Telesystems Ltd,2507.14,1797637413.5440335
+socks5,80.79.241.118,1080,Russia,RU,St Petersburg,elite,true,24.52,AS31376,Smart Telecom Company,2558.38,1797637412.871116
+socks4,31.148.13.96,1080,Russia,RU,Moscow,elite,true,33.69,AS61372,AZIMUT TELECOM Ltd.,748.19,1797637412.7391868
+socks5,80.82.54.243,1080,Russia,RU,Voronezh,elite,true,19.58,AS21017,CenterTelecom Voronezh ISP,1912.78,1797637411.7611735
+socks5,188.17.153.86,11080,Russia,RU,Perm,elite,true,24.73,AS12389,Rostelecom networks,1796.44,1797637411.1988423
+socks5,94.103.90.107,1080,Russia,RU,Moscow,elite,true,32.93,AS48282,Hosting technology LTD,1533.16,1797637410.5602627
+socks5,62.148.143.229,1080,Russia,RU,Kaluga,elite,true,22.53,AS15468,JSC CenterTelecom Kaluga branch,9206.35,1797637408.0120437
+socks5,84.42.102.18,1080,Russia,RU,St Petersburg,elite,true,22.4,AS12389,PJSC Rostelecom,8568.42,1797637407.8080797
+http,91.204.107.38,8080,Russia,RU,Mugreyevskiy,transparent,true,25.92,AS43712,Open Systems,5241.43,1797637407.721178
+http,91.224.77.229,8090,Russia,RU,Moscow,transparent,false,23.13,AS44927,LLC Telecom MPK,3130.17,1797637407.5974844
+socks5,176.215.246.216,1080,Russia,RU,Irkutsk,elite,true,21.27,AS51645,"CJSC ""ER-Telecom Holding"" Irkutsk branch",8455.72,1797637407.2144842
+socks5,109.201.65.165,1080,Russia,RU,Vladimir,elite,true,26.55,AS42322,MTS Vladimir broadband network (b2b),5656.47,1797637404.9540539
+socks5,195.151.240.233,10808,Russia,RU,Moscow,elite,true,86.96,AS2854,ROSPRINT,10081.82,1797637404.9269755
+http,85.30.219.207,80,Russia,RU,Moscow,transparent,false,11.36,AS42610,National Cable Networks,2453.9,1797637404.924795
+socks5,77.95.201.16,9150,Russia,RU,Moscow,elite,true,28.53,AS9123,"JSC ""TIMEWEB""",7055.79,1797637404.7682843
+http,82.148.19.201,3128,Russia,RU,Moscow,elite,false,16.52,AS50340,Selectel,1115.8,1797637403.241343
+socks4,212.46.242.185,1080,Russia,RU,Moscow,elite,true,35.67,AS3216,SOVINTEL/END broadband internet,7312.65,1797637401.8048756
+socks5,94.141.178.82,1088,Russia,RU,Moscow,elite,true,34.3,AS34602,Starlink-nln 4,3784.32,1797637401.6495855
+socks5,46.242.20.165,1080,Russia,RU,Moscow,elite,true,11.94,AS42610,NCNET,244.26,1797637401.5856128
+socks4,46.8.104.176,1080,Russia,RU,St Petersburg,elite,true,54.18,AS207952,Evro Telecom OOO,1240.24,1797637401.2186358
+socks5,89.188.124.8,1080,Russia,RU,Moscow,elite,true,22.48,AS29076,Citytelecom LLC,7479.04,1797637400.0001774
+socks5,81.23.187.118,1080,Russia,RU,Tolyatti,elite,true,21.24,AS8416,Infoline networks,1529.92,1797637398.4882495
+http,80.82.55.71,80,Russia,RU,Voronezh,transparent,false,8.86,AS21017,CenterTelecom Voronezh ISP,1120.9,1797637397.9607966
+socks5,46.39.252.44,1080,Russia,RU,Moscow,elite,true,48.99,AS29124,Iskratelecom JSC,325.45,1797637397.6236532
+socks4,195.151.240.233,10808,Russia,RU,Moscow,elite,true,77.17,AS2854,ROSPRINT,1379.9,1797637396.6493678
+http,188.191.18.66,15212,Russia,RU,Sochi,transparent,true,33.1,AS28761,CrimeaCom South LLC,1261.1,1797637396.108573
+socks5,95.189.109.115,1080,Russia,RU,Chita,elite,true,22.98,AS12389,"OJSC ""Sibirtelecom""",715.87,1797637396.0399933
+http,195.190.107.62,3389,Russia,RU,Moscow,transparent,true,17.99,AS3216,"PJSC ""Vimpelcom""",1781.21,1797637394.9855866
+socks5,77.91.108.85,1080,Russia,RU,Mytishchi,elite,true,19.35,AS56340,Grand Ltd,456.74,1797637394.4857712
+http,212.44.134.166,3128,Russia,RU,Novlyanka,transparent,true,25.62,AS3216,"PJSC ""Vimpelcom""",701.21,1797637394.1603553
+http,45.133.107.128,81,Russia,RU,Tul'skiy,transparent,false,15.84,AS216086,Art-net LLC,1455.76,1797637393.9719186
+http,82.148.13.136,80,Russia,RU,Moscow,elite,false,61.47,AS50340,JSC Selectel,12499.39,1797637393.8341675
+socks4,46.39.252.44,1080,Russia,RU,Moscow,elite,true,37.71,AS29124,Iskratelecom JSC,226.56,1797637393.4990165
+socks5,91.122.216.160,10888,Russia,RU,Arkhangelsk,elite,true,44.23,AS12389,"JSC ""North-West Telecom""",11807.49,1797637392.9066427
+socks5,194.87.232.240,1080,Russia,RU,Korolyov,elite,true,22.94,AS48347,JSC Mediasoft ekspert,282.83,1797637392.8307946
+http,80.246.16.184,3128,Russia,RU,Vladivostok,elite,true,13.37,AS34434,Server-Center JSC Network,3891.77,1797637392.7487628
+socks5,188.233.187.89,1080,Russia,RU,Volgograd,elite,true,21.81,AS39435,"CJSC ""ER-Telecom Holding"" Volgograd branch",615.52,1797637392.2569835
+http,89.111.155.50,3128,Russia,RU,Moscow,transparent,true,17.41,AS197695,REGRU-RC,14969.55,1797637392.1698697
+http,91.122.216.160,8080,Russia,RU,Arkhangelsk,transparent,true,22.46,AS12389,"JSC ""North-West Telecom""",4650.83,1797637391.1210182
+socks5,94.41.68.94,1080,Russia,RU,Sterlitamak,elite,true,5.55,AS24955,"JSC ""Ufanet""",10132.93,1797637389.7105224
+socks5,62.152.37.189,1080,Russia,RU,St Petersburg,elite,true,24.27,AS29076,Citytelecom LLC,1608.58,1797637389.5284946
+http,217.119.19.170,8080,Russia,RU,St Petersburg,elite,true,55.62,AS31376,Smart Telecom Limited,7539.42,1797637387.8775928
+socks5,37.193.218.66,1080,Russia,RU,Novosibirsk,elite,true,23.96,AS31200,Novotelecom Ltd,594.41,1797637387.1744905
+socks5,134.19.149.8,1080,Russia,RU,Moscow,elite,true,26.52,AS50477,Kostroma-SVEN Networks,278.08,1797637383.8217843
+socks5,83.69.80.63,8443,Russia,RU,Tuapse,elite,true,26.22,AS20485,Joint Stock Company TransTeleCom,3402.21,1797637382.6073542
+socks5,178.205.98.80,1080,Russia,RU,Kazan',elite,true,29.7,AS28840,TATTELECOM,413.81,1797637379.9457464
+http,195.151.240.233,10808,Russia,RU,Moscow,elite,true,81.25,AS2854,ROSPRINT,1078.96,1797637378.7155726
+http,92.39.129.50,1256,Russia,RU,Moscow,transparent,false,27.37,AS8595,OOO WestCall Ltd,6183.24,1797637378.2280517
+socks5,80.248.53.90,1080,Russia,RU,Moscow,elite,true,24.05,AS39612,TEVIA,3369.18,1797637377.7422504
+socks5,188.235.21.247,2080,Russia,RU,Voronezh,elite,true,11.18,AS50542,"CJSC ""ER-Telecom Holding"" Voronezh branch",7598.55,1797637375.1261203
+http,217.76.46.230,8080,Russia,RU,Moscow,transparent,true,19.02,AS16143,OOO NIIR-RadioNet,7845.63,1797637371.2107415
+socks5,37.131.222.71,28167,Russia,RU,Yekaterinburg,elite,true,78.58,AS48524,VPN (PPPoE) customers Polevskoy Sverdlovsk reg. Interra Ltd.,457.21,1797637368.5270405
+socks5,89.208.34.183,1080,Russia,RU,Moscow,elite,true,20.18,AS12695,LLC Digital Network,1025.98,1797637366.7162294
+http,89.151.133.216,8080,Russia,RU,Cheboksary,transparent,true,10.05,AS12389,VolgaTelecom Cheboxary,7919.65,1797637360.8208003
+socks5,45.143.94.111,1080,Russia,RU,Moscow,elite,true,29.29,AS214822,MT FINANCE LLC,2443.15,1797637359.7824357
+http,80.246.16.160,3128,Russia,RU,Vladivostok,elite,false,13.31,AS34434,Server-Center JSC Network,7190.25,1797637359.5671878
+http,185.76.242.207,80,Russia,RU,Kemerovo,elite,false,97.63,AS207713,Global Internet Solutions LLC,336.45,1797637358.5460184
+socks5,46.242.19.30,1080,Russia,RU,Moscow,elite,true,32.75,AS42610,NCNET,654.12,1797637356.5918186
+http,92.241.108.185,8080,Russia,RU,Smolensk,transparent,false,22.09,AS44265,Smoltelecom Ltd,1770.89,1797637354.6272457
+socks5,83.237.213.34,1080,Russia,RU,Moscow,elite,true,24.03,AS8359,ZAO MTU-Intel's Moscow Region Network,1983.08,1797637349.0421472
+http,212.41.0.183,58080,Russia,RU,Moscow,transparent,true,11.98,AS50340,JSC Selectel,319.5,1797637343.8247461
+http,80.87.193.111,12345,Russia,RU,Khimki,elite,false,10.38,AS29182,JSC IOT,1591.41,1797637342.4906895
+http,87.76.1.80,8080,Russia,RU,Ulyanovsk,transparent,false,13.18,AS50716,JSC Telecom.ru,9978.06,1797637342.4735708
