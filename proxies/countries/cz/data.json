@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "185.40.80.143",
-    "port": 4153,
+    "protocol": "http",
+    "ip": "77.240.102.149",
+    "port": 800,
     "country": "Czechia",
     "country_code": "CZ",
-    "city": "Klatovy",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 7.22,
-    "asn": "AS210712",
-    "isp": "Airweb",
-    "latency_ms": 7229.22,
-    "last_checked": 1797573842.774255
+    "city": "Prague",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 28.21,
+    "asn": "AS42189",
+    "isp": "Druzstvo EUROSIGNAL",
+    "latency_ms": 3117.9,
+    "last_checked": 1797574166.0607696
   },
   {
     "protocol": "http",
@@ -26,8 +26,53 @@
     "uptime_percent": 70.79,
     "asn": "AS24641",
     "isp": "FASTER CZ spol. s r.o.",
-    "latency_ms": 9350.48,
-    "last_checked": 1797573827.7421536
+    "latency_ms": 14422.03,
+    "last_checked": 1797574152.2461324
+  },
+  {
+    "protocol": "socks5",
+    "ip": "37.44.209.68",
+    "port": 1080,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Lázně Bělohrad",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 35.18,
+    "asn": "AS42306",
+    "isp": "Edera Group a.s.",
+    "latency_ms": 931.61,
+    "last_checked": 1797574141.999339
+  },
+  {
+    "protocol": "http",
+    "ip": "188.127.247.152",
+    "port": 3128,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Veselí nad Lužnicí",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 14.04,
+    "asn": "AS62212",
+    "isp": "SmartApe OU",
+    "latency_ms": 4929.53,
+    "last_checked": 1797574128.8447478
+  },
+  {
+    "protocol": "http",
+    "ip": "91.139.78.174",
+    "port": 3128,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Prague",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 12.83,
+    "asn": "AS13036",
+    "isp": "T-Mobile Czech Republic a.s.",
+    "latency_ms": 3629.24,
+    "last_checked": 1797574119.617562
   },
   {
     "protocol": "http",
@@ -37,11 +82,11 @@
     "country_code": "CZ",
     "city": "Kunovice",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 10.35,
     "asn": "AS42908",
     "isp": "O2 Czech Republic, a.s.",
-    "latency_ms": 8198.27,
-    "last_checked": 1797573818.641119
+    "latency_ms": 6805.71,
+    "last_checked": 1797574115.5207658
   }
 ]
