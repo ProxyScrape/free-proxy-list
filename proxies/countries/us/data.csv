@@ -1,291 +1,451 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-socks5,198.8.94.174,39078,United States,US,Seattle,elite,true,56.22,AS46562,Performive LLC,927.29,1797722208.713391
-socks5,174.75.211.222,4145,United States,US,Pensacola,elite,true,63.89,AS22773,Cox Communications Inc.,1086.49,1797722208.24429
-socks5,72.37.217.3,4145,United States,US,Syracuse,elite,true,52.08,AS46562,PacketExchange,985.65,1797722208.2156825
-socks5,184.178.172.3,4145,United States,US,Roanoke,elite,true,74.45,AS22773,Cox Communications Inc.,1072.66,1797722208.0176797
-socks5,216.105.143.146,4145,United States,US,Simpsonville,elite,true,99.04,AS20081,NET2ATLANTA.COM LLC,923.48,1797722207.3380005
-socks5,192.111.137.37,18762,United States,US,Atlanta,elite,true,56.29,AS46562,Performive LLC,896.76,1797722207.0588162
-http,204.13.153.61,443,United States,US,Santa Clarita,elite,false,51.49,AS35916,Multacom Corporation,327.61,1797722206.2909684
-socks5,98.191.0.37,4145,United States,US,Roanoke,elite,true,68.96,AS22773,Cox Communications,1082.96,1797722206.279312
-socks5,174.77.111.196,4145,United States,US,Pensacola,elite,true,69.4,AS22773,Cox Communications Inc.,1004.11,1797722205.5910707
-socks5,68.71.247.130,4145,United States,US,Los Angeles,elite,true,52.71,AS46562,Total Server Solutions L.L.C.,974.88,1797722204.502432
-socks5,199.66.183.251,4145,United States,US,Hampton,elite,true,99.55,AS20081,NET2ATLANTA.COM LLC,905.93,1797722204.2233758
-http,35.80.104.72,3128,United States,US,Boardman,transparent,true,100.0,AS16509,"Amazon.com, Inc.",1395.44,1797722203.903751
-socks5,184.182.240.12,4145,United States,US,Phoenix,elite,true,99.35,AS22773,Cox Communications Inc.,3779.25,1797722203.3702853
-socks5,184.170.249.65,4145,United States,US,Atlanta,elite,true,56.35,AS46562,Performive LLC,1003.52,1797722202.7562199
-socks5,199.66.182.243,4145,United States,US,Hampton,elite,true,99.52,AS20081,NET2ATLANTA.COM LLC,885.88,1797722202.7089746
-socks5,184.178.172.23,4145,United States,US,Roanoke,elite,true,74.36,AS22773,Cox Communications Inc.,2108.01,1797722202.7081144
-socks5,74.119.144.60,4145,United States,US,Atlanta,elite,true,56.33,AS46562,Total Server Solutions L.L.C.,1006.87,1797722202.5795817
-socks5,192.111.129.150,4145,United States,US,Atlanta,elite,true,56.29,AS46562,Performive LLC,961.64,1797722202.334336
-socks5,172.80.122.52,20023,United States,US,Los Angeles,elite,true,14.73,AS22552,eSited Solutions,1908.76,1797722202.128314
-socks5,184.181.217.213,4145,United States,US,Pensacola,elite,true,74.28,AS22773,Cox Communications Inc.,1092.2,1797722201.9195676
-socks5,216.105.128.144,4145,United States,US,Atlanta,elite,true,95.06,AS20081,NET2ATLANTA.COM LLC,913.92,1797722201.8021579
-socks5,172.80.122.55,20149,United States,US,Los Angeles,elite,true,17.16,AS22552,eSited Solutions,4130.56,1797722201.65913
-socks5,144.168.125.135,20058,United States,US,Los Angeles,elite,true,19.2,AS22552,eSited Solutions,960.95,1797722201.6420512
-socks5,24.249.199.12,4145,United States,US,San Diego,elite,true,63.32,AS22773,Cox Communications Inc.,4675.76,1797722201.451001
-socks5,104.222.242.142,20023,United States,US,Los Angeles,elite,true,15.69,AS22552,eSited Solutions,6876.05,1797722201.17695
-socks5,184.178.172.18,15280,United States,US,Roanoke,elite,true,74.49,AS22773,Cox Communications Inc.,1082.52,1797722201.0989027
-socks5,104.222.239.114,20147,United States,US,Los Angeles,elite,true,15.82,AS22552,eSited Solutions,1052.48,1797722200.9679582
-socks5,144.168.125.135,20173,United States,US,Los Angeles,elite,true,13.95,AS22552,eSited Solutions,2877.19,1797722200.836221
-socks5,69.87.200.101,20036,United States,US,Los Angeles,elite,true,44.39,AS22552,eSited Solutions,2320.31,1797722200.647704
-socks5,144.168.118.5,20004,United States,US,Los Angeles,elite,true,21.7,AS22552,eSited Solutions,8414.61,1797722200.589196
-socks5,97.68.153.2,1080,United States,US,Kissimmee,elite,true,29.85,AS33363,Charter Communications,750.88,1797722200.1864152
-socks5,104.222.239.122,20025,United States,US,Los Angeles,elite,true,14.23,AS22552,eSited Solutions,4489.29,1797722200.1602104
-socks5,69.87.202.5,20191,United States,US,Los Angeles,elite,true,18.76,AS22552,eSited Solutions,2199.75,1797722199.8760753
-http,165.154.162.73,8888,United States,US,Los Angeles,elite,false,88.6,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,2375.06,1797722199.816252
-socks5,144.168.125.131,20001,United States,US,Los Angeles,elite,true,18.75,AS22552,eSited Solutions,2267.3,1797722199.8041246
-socks5,98.170.57.241,4145,United States,US,Atlanta,elite,true,69.37,AS22773,Cox Communications Inc.,1439.45,1797722199.7976534
+http,20.98.234.24,8080,United States,US,Boydton,elite,true,97.95,AS8075,Microsoft Corporation,281.58,1797722686.6673596
+socks5,216.105.128.144,4145,United States,US,Atlanta,elite,true,95.06,AS20081,NET2ATLANTA.COM LLC,1309.03,1797722685.9235382
+socks5,142.54.226.214,4145,United States,US,Beverly Hills,elite,true,52.0,AS46562,Performive LLC,1409.26,1797722685.630225
+socks5,104.222.242.137,20127,United States,US,Los Angeles,elite,true,16.97,AS22552,eSited Solutions,2169.46,1797722685.6172717
+socks5,144.168.115.219,20183,United States,US,Los Angeles,elite,true,13.0,AS22552,eSited Solutions,2469.06,1797722684.1440065
+socks5,192.111.139.162,4145,United States,US,Atlanta,elite,true,56.43,AS46562,Performive LLC,1486.39,1797722683.615511
+socks5,174.77.111.198,49547,United States,US,Pensacola,elite,true,69.32,AS22773,Cox Communications Inc.,4416.32,1797722683.028329
+socks5,199.102.107.145,4145,United States,US,Beverly Hills,elite,true,52.25,AS46562,Performive LLC,1419.97,1797722682.3090916
+socks5,24.249.199.12,4145,United States,US,San Diego,elite,true,63.32,AS22773,Cox Communications Inc.,4454.47,1797722682.207193
+socks5,38.65.94.174,1080,United States,US,Los Angeles,elite,true,12.77,AS46783,Easy Link LLC,4247.29,1797722682.092057
+socks5,104.222.245.104,20202,United States,US,Los Angeles,elite,true,45.98,AS22552,eSited Solutions,2373.89,1797722681.6466124
+http,192.3.225.24,8080,United States,US,Buffalo,elite,true,8.45,AS36352,HostPapa,268.09,1797722681.392236
+http,64.188.29.191,8080,United States,US,Los Angeles,elite,false,99.84,AS36352,HostPapa,298.37,1797722681.3430822
+socks5,142.54.231.38,4145,United States,US,Los Angeles,elite,true,51.96,AS46562,Performive LLC,1389.9,1797722681.0703273
+http,148.72.173.18,30118,United States,US,St Louis,anonymous,true,5.79,AS30083,velia.net,3284.59,1797722681.0048892
+socks5,192.252.216.81,4145,United States,US,Atlanta,elite,true,56.37,AS46562,Performive LLC,1780.26,1797722679.8113062
+socks5,70.116.217.242,1080,United States,US,San Antonio,elite,true,29.96,AS11427,Charter Communications,1816.42,1797722679.7680743
+socks5,184.181.217.210,4145,United States,US,Pensacola,elite,true,74.37,AS22773,Cox Communications Inc.,3316.73,1797722679.4147215
+socks5,67.201.39.14,4145,United States,US,El Segundo,elite,true,53.92,AS46562,PacketExchange,1444.02,1797722678.821516
+socks5,68.1.210.189,4145,United States,US,San Diego,elite,true,63.83,AS22773,Cox Communications Inc.,4246.47,1797722678.6784527
+socks5,104.222.239.115,20191,United States,US,Los Angeles,elite,true,14.9,AS22552,eSited Solutions,5405.78,1797722678.6082864
+socks5,69.87.204.59,20173,United States,US,Los Angeles,elite,true,13.02,AS22552,eSited Solutions,2421.66,1797722677.796854
+socks5,184.178.172.23,4145,United States,US,Roanoke,elite,true,74.36,AS22773,Cox Communications Inc.,10155.16,1797722677.5176957
+socks5,192.111.137.35,4145,United States,US,Atlanta,elite,true,56.39,AS46562,Performive LLC,1287.76,1797722677.2784517
+socks5,98.191.0.47,4145,United States,US,Roanoke,elite,true,69.34,AS22773,Cox Communications,2512.98,1797722677.2490575
+socks5,184.181.217.220,4145,United States,US,Pensacola,elite,true,74.21,AS22773,Cox Communications Inc.,2864.66,1797722676.6970444
+socks5,208.102.51.6,58208,United States,US,Alexandria,elite,true,99.48,AS6181,Fuse Internet Access,2146.4,1797722676.4400558
+socks5,69.87.202.3,20184,United States,US,Los Angeles,elite,true,15.47,AS22552,eSited Solutions,9653.75,1797722676.228234
+socks5,69.87.202.3,20167,United States,US,Los Angeles,elite,true,17.88,AS22552,eSited Solutions,2321.75,1797722676.1561651
+socks5,144.168.125.131,20185,United States,US,Los Angeles,elite,true,13.71,AS22552,eSited Solutions,2141.14,1797722674.7364132
+socks5,98.178.72.21,10919,United States,US,Pensacola,elite,true,69.35,AS22773,Cox Communications Inc.,1976.97,1797722674.672722
+socks5,174.75.211.193,4145,United States,US,Pensacola,elite,true,63.9,AS22773,Cox Communications Inc.,2060.89,1797722674.5287018
+socks5,174.64.199.79,4145,United States,US,Pensacola,elite,true,63.86,AS22773,Cox Communications Inc.,6059.09,1797722674.4241529
+socks5,144.168.118.5,20191,United States,US,Los Angeles,elite,true,13.87,AS22552,eSited Solutions,2185.18,1797722674.3683822
+socks5,104.222.242.132,20055,United States,US,Los Angeles,elite,true,43.65,AS22552,eSited Solutions,2244.97,1797722674.2962766
+socks5,172.80.122.50,20155,United States,US,Los Angeles,elite,true,16.48,AS22552,eSited Solutions,9432.97,1797722674.1548073
+http,107.210.56.161,80,United States,US,Birmingham,elite,false,7.05,AS7018,"AT&T Enterprises, LLC",8071.41,1797722673.924159
+socks5,192.111.134.10,4145,United States,US,Los Angeles,elite,true,51.93,AS46562,Performive LLC,1132.76,1797722673.5115912
+socks5,184.170.249.65,4145,United States,US,Atlanta,elite,true,56.35,AS46562,Performive LLC,1072.15,1797722673.3608599
+socks5,104.222.245.104,20142,United States,US,Los Angeles,elite,true,19.19,AS22552,eSited Solutions,4186.19,1797722673.2481215
+socks5,216.105.130.131,4145,United States,US,Pelzer,elite,true,99.01,AS20081,NET2ATLANTA.COM LLC,1090.47,1797722672.6537986
+socks5,184.178.172.28,15294,United States,US,Roanoke,elite,true,74.3,AS22773,Cox Communications Inc.,4011.87,1797722672.6502564
+socks4,98.178.72.21,10919,United States,US,Pensacola,elite,true,44.99,AS22773,Cox Communications Inc.,2494.08,1797722672.0802255
+socks5,98.170.57.241,4145,United States,US,Atlanta,elite,true,69.37,AS22773,Cox Communications Inc.,1839.55,1797722670.9087934
+socks5,104.222.245.107,20129,United States,US,Los Angeles,elite,true,13.35,AS22552,eSited Solutions,4121.27,1797722670.7241662
+socks5,144.168.125.135,20058,United States,US,Los Angeles,elite,true,19.22,AS22552,eSited Solutions,5256.84,1797722670.6080441
+socks5,104.222.242.137,20191,United States,US,Los Angeles,elite,true,15.68,AS22552,eSited Solutions,5224.14,1797722670.2142472
+socks5,199.66.183.226,4145,United States,US,Hampton,elite,true,99.59,AS20081,NET2ATLANTA.COM LLC,931.75,1797722669.9484823
+socks5,66.42.224.229,41679,United States,US,Cincinnati,elite,true,99.55,AS6181,Cincinnati Bell Telephone Company LLC,2026.95,1797722669.9031503
+socks5,184.181.217.206,4145,United States,US,Pensacola,elite,true,74.4,AS22773,Cox Communications Inc.,7055.35,1797722669.8757083
+socks5,172.80.122.50,20074,United States,US,Los Angeles,elite,true,14.82,AS22552,eSited Solutions,4083.86,1797722669.5409033
+socks5,184.185.2.12,4145,United States,US,Pensacola,elite,true,99.62,AS22773,Cox Communications Inc.,6141.7,1797722668.6540396
+http,167.99.3.26,5867,United States,US,North Bergen,elite,false,1.99,AS14061,"DigitalOcean, LLC",1523.44,1797722668.5302591
+socks5,216.68.128.121,4145,United States,US,Cincinnati,elite,true,99.54,AS6181,Cincinnati Bell Telephone Company LLC,5094.43,1797722668.2395468
+socks5,68.1.210.163,4145,United States,US,San Diego,elite,true,63.82,AS22773,Cox Communications Inc.,4993.78,1797722668.0542212
+socks5,68.71.254.6,4145,United States,US,Beverly Hills,elite,true,52.08,AS46562,Total Server Solutions L.L.C.,1007.79,1797722668.044603
+socks5,144.168.125.131,20109,United States,US,Los Angeles,elite,true,17.1,AS22552,eSited Solutions,9158.22,1797722667.9602325
+socks5,159.89.177.19,1080,United States,US,Clifton,elite,true,43.43,AS14061,"DigitalOcean, LLC",525.98,1797722667.9415972
+socks5,69.87.202.5,20129,United States,US,Los Angeles,elite,true,13.7,AS22552,eSited Solutions,5001.85,1797722667.848154
+socks5,98.188.47.132,4145,United States,US,Pensacola,elite,true,69.31,AS22773,Cox Communications Inc.,1846.7,1797722667.7503986
+socks5,184.181.217.213,4145,United States,US,Pensacola,elite,true,74.29,AS22773,Cox Communications Inc.,3748.95,1797722667.7439454
+socks5,69.87.202.5,20123,United States,US,Los Angeles,elite,true,13.96,AS22552,eSited Solutions,2017.29,1797722667.6280246
+socks5,192.111.135.17,18302,United States,US,Atlanta,elite,true,56.28,AS46562,Performive LLC,908.42,1797722667.6079257
+socks5,144.168.125.135,20155,United States,US,Los Angeles,elite,true,16.3,AS22552,eSited Solutions,2005.71,1797722667.5108378
+socks5,72.195.34.58,4145,United States,US,Irvine,elite,true,63.76,AS22773,Cox Communications Inc.,1727.31,1797722667.486904
+http,67.43.112.129,8080,United States,US,Russellville,transparent,false,19.33,AS22926,"Wisper ISP, Inc.",4507.59,1797722667.4806988
+http,35.80.104.72,3128,United States,US,Boardman,transparent,true,100.0,AS16509,"Amazon.com, Inc.",2024.47,1797722667.0554028
+socks5,172.80.122.50,20073,United States,US,Los Angeles,elite,true,15.34,AS22552,eSited Solutions,3915.69,1797722667.0519383
+socks5,192.111.137.37,18762,United States,US,Atlanta,elite,true,56.29,AS46562,Performive LLC,1048.36,1797722666.95883
+socks5,184.178.172.18,15280,United States,US,Roanoke,elite,true,74.49,AS22773,Cox Communications Inc.,2009.38,1797722666.8238878
+socks5,98.188.47.150,4145,United States,US,Pensacola,elite,true,69.38,AS22773,Cox Communications Inc.,3239.41,1797722666.7919552
+socks5,184.182.240.211,4145,United States,US,Phoenix,elite,true,99.58,AS22773,Cox Communications Inc.,6172.4,1797722666.7067282
+http,199.21.78.35,3128,United States,US,Dallas,elite,true,42.79,AS32475,Internap Holding LLC,10377.32,1797722666.6069083
+socks5,198.252.108.20,9050,United States,US,Dallas,elite,true,23.78,AS20068,Hawk Host Inc.,16711.97,1797722666.0314343
+socks5,68.104.184.104,1080,United States,US,Phoenix,elite,true,28.58,AS22773,Cox Communications Inc.,4075.32,1797722665.8446507
+socks5,172.80.122.57,20024,United States,US,Los Angeles,elite,true,15.25,AS22552,eSited Solutions,4989.85,1797722665.8379233
+socks5,172.80.122.52,20079,United States,US,Los Angeles,elite,true,13.0,AS22552,eSited Solutions,4951.15,1797722665.481897
+socks5,192.252.220.92,17328,United States,US,Los Angeles,elite,true,51.9,AS46562,Performive LLC,998.15,1797722665.2759671
+socks5,216.105.143.146,4145,United States,US,Simpsonville,elite,true,99.04,AS20081,NET2ATLANTA.COM LLC,1016.2,1797722664.982827
+socks5,172.80.117.44,20144,United States,US,Los Angeles,elite,true,15.43,AS22552,eSited Solutions,2015.28,1797722664.8368273
+http,98.154.21.253,4228,United States,US,Whittier,transparent,true,11.87,AS20001,Charter Communications Inc,2702.94,1797722664.8287337
+socks5,69.87.200.104,20211,United States,US,Los Angeles,elite,true,15.51,AS22552,eSited Solutions,9057.36,1797722664.0466344
+socks5,47.85.9.228,10800,United States,US,Charlottesville,elite,true,75.66,AS45102,Alibaba.com LLC,12836.78,1797722663.8112764
+socks5,172.80.122.50,20058,United States,US,Los Angeles,elite,true,13.34,AS22552,eSited Solutions,3970.89,1797722663.5082858
+socks5,184.181.217.201,4145,United States,US,Pensacola,elite,true,73.79,AS22773,Cox Communications Inc.,1886.28,1797722663.2000484
+socks5,144.168.125.135,20084,United States,US,Los Angeles,elite,true,15.41,AS22552,eSited Solutions,3981.2,1797722662.8359563
+socks5,74.119.147.209,4145,United States,US,Atlanta,elite,true,56.95,AS46562,Total Server Solutions L.L.C.,1344.03,1797722662.795676
+socks5,172.80.122.50,20050,United States,US,Los Angeles,elite,true,12.89,AS22552,eSited Solutions,4023.77,1797722662.7898233
+socks5,104.221.130.90,20083,United States,US,Los Angeles,elite,true,14.45,AS22552,eSited Solutions,8989.29,1797722661.6639915
+socks5,69.87.200.104,20083,United States,US,Los Angeles,elite,true,15.32,AS22552,eSited Solutions,2327.41,1797722661.628463
+socks5,216.51.177.106,1080,United States,US,Boone,elite,true,29.35,AS5056,Aureon Network Services,8242.24,1797722661.6073987
+socks5,98.170.57.249,4145,United States,US,Atlanta,elite,true,69.41,AS22773,Cox Communications Inc.,2924.89,1797722661.5662653
+socks5,69.87.202.14,20209,United States,US,Los Angeles,elite,true,17.05,AS22552,eSited Solutions,2318.92,1797722661.5325654
+socks5,184.178.172.3,4145,United States,US,Roanoke,elite,true,74.45,AS22773,Cox Communications Inc.,3235.13,1797722661.2943833
+socks5,104.221.130.94,20034,United States,US,Los Angeles,elite,true,16.8,AS22552,eSited Solutions,8994.08,1797722661.2600377
+socks5,104.222.247.151,20081,United States,US,Los Angeles,elite,true,13.63,AS22552,eSited Solutions,7964.57,1797722661.2527
+socks4,167.99.3.26,6233,United States,US,North Bergen,elite,true,2.88,AS14061,"DigitalOcean, LLC",2448.11,1797722661.1875532
+socks5,104.222.247.147,20013,United States,US,Los Angeles,elite,true,17.67,AS22552,eSited Solutions,1922.02,1797722661.0570354
+socks5,144.168.118.5,20012,United States,US,Los Angeles,elite,true,14.32,AS22552,eSited Solutions,2128.83,1797722660.6403346
+socks5,72.195.34.42,4145,United States,US,Irvine,elite,true,63.02,AS22773,Cox Communications Inc.,2968.87,1797722660.1559532
+socks5,172.80.117.43,20001,United States,US,Los Angeles,elite,true,16.37,AS22552,eSited Solutions,3070.01,1797722660.0400488
+http,199.21.78.34,3128,United States,US,Dallas,elite,true,40.16,AS32475,Internap Holding LLC,11350.52,1797722659.8120806
+socks4,38.244.29.162,1080,United States,US,Los Angeles,elite,true,35.63,AS979,NetLab Global,3836.0,1797722659.7932985
+socks5,104.222.242.137,20081,United States,US,Los Angeles,elite,true,12.44,AS22552,eSited Solutions,11085.96,1797722659.6442156
+socks5,184.170.248.5,4145,United States,US,Atlanta,elite,true,56.29,AS46562,Performive LLC,955.32,1797722659.3493059
+socks5,69.87.202.3,20138,United States,US,Los Angeles,elite,true,15.46,AS22552,eSited Solutions,4127.2,1797722659.2206886
+socks5,104.222.242.137,20990,United States,US,Los Angeles,elite,true,18.26,AS22552,eSited Solutions,1488.77,1797722658.2206006
+socks5,72.195.34.41,4145,United States,US,Irvine,elite,true,63.21,AS22773,Cox Communications Inc.,9932.92,1797722658.0740335
+socks5,23.94.25.101,40001,United States,US,Santa Clara,elite,true,8.88,AS36352,HostPapa,3245.09,1797722657.661497
+socks5,98.175.31.195,4145,United States,US,Norfolk,elite,true,63.82,AS22773,Cox Communications Inc.,3069.27,1797722657.561237
+socks5,104.222.242.132,20001,United States,US,Los Angeles,elite,true,21.55,AS22552,eSited Solutions,4122.38,1797722657.288265
+socks5,69.87.202.4,20034,United States,US,Los Angeles,elite,true,14.78,AS22552,eSited Solutions,7963.67,1797722657.2821906
+socks5,104.222.239.115,20211,United States,US,Los Angeles,elite,true,15.55,AS22552,eSited Solutions,2045.95,1797722657.2420018
+socks5,199.66.182.232,4145,United States,US,Hampton,elite,true,99.22,AS20081,NET2ATLANTA.COM LLC,913.94,1797722656.9570694
+http,107.191.40.150,2011,United States,US,Piscataway,transparent,false,43.96,AS20473,The Constant Company,1197.34,1797722656.942912
+socks5,69.87.202.3,20111,United States,US,Los Angeles,elite,true,13.08,AS22552,eSited Solutions,2174.37,1797722656.900921
+http,104.168.142.243,3128,United States,US,Seattle,elite,false,22.75,AS54290,HostPapa,14409.39,1797722656.8962996
+socks5,72.195.34.59,4145,United States,US,Irvine,elite,true,63.67,AS22773,Cox Communications Inc.,1946.06,1797722656.599725
+socks5,204.8.189.118,1080,United States,US,Poplar Bluff,elite,true,27.94,AS27419,Big River Telephone,1783.63,1797722656.5568836
+socks5,104.222.245.105,20209,United States,US,Los Angeles,elite,true,13.96,AS22552,eSited Solutions,1077.95,1797722656.5361056
+socks5,104.222.242.130,20147,United States,US,Los Angeles,elite,true,13.83,AS22552,eSited Solutions,5037.04,1797722656.4217129
+socks5,69.87.200.101,20084,United States,US,Los Angeles,elite,true,17.4,AS22552,eSited Solutions,5101.55,1797722656.1807392
+socks5,69.87.204.51,20014,United States,US,Los Angeles,elite,true,14.14,AS22552,eSited Solutions,2030.76,1797722655.944052
+socks5,144.168.111.215,20001,United States,US,Los Angeles,elite,true,15.3,AS22552,eSited Solutions,9168.68,1797722655.8084705
+socks5,72.49.49.11,31034,United States,US,Fort Thomas,elite,true,99.59,AS6181,Fuse Internet Access,9657.33,1797722655.73249
+socks5,144.168.118.11,20142,United States,US,Los Angeles,elite,true,21.07,AS22552,eSited Solutions,8582.33,1797722655.7040315
+socks5,144.168.118.8,20191,United States,US,Los Angeles,elite,true,15.05,AS22552,eSited Solutions,8589.96,1797722655.5995946
+http,129.146.90.203,3128,United States,US,Phoenix,transparent,false,45.81,AS31898,Oracle Corporation,10666.5,1797722655.4441566
+socks5,184.181.178.33,4145,United States,US,Pensacola,elite,true,69.37,AS22773,Cox Communications Inc.,1984.17,1797722655.4434633
+socks5,144.168.125.135,20004,United States,US,Los Angeles,elite,true,14.23,AS22552,eSited Solutions,4984.5,1797722655.278686
+socks5,104.222.245.104,20207,United States,US,Los Angeles,elite,true,22.86,AS22552,eSited Solutions,12153.22,1797722654.5702415
+socks5,172.80.117.44,20184,United States,US,Los Angeles,elite,true,12.39,AS22552,eSited Solutions,2727.8,1797722654.0591168
+socks5,104.222.242.139,20167,United States,US,Los Angeles,elite,true,14.95,AS22552,eSited Solutions,9080.91,1797722653.7425635
+socks5,8.40.19.133,1080,United States,US,Chicago,elite,true,29.76,AS3356,"Level 3 Communications, Inc.",3814.49,1797722653.6409152
+socks5,199.66.183.251,4145,United States,US,Hampton,elite,true,99.55,AS20081,NET2ATLANTA.COM LLC,913.37,1797722653.4901547
+socks5,172.80.117.44,20013,United States,US,Los Angeles,elite,true,24.46,AS22552,eSited Solutions,9285.64,1797722653.4683225
+http,47.85.161.37,3128,United States,US,Charlottesville,elite,false,99.68,AS45102,Alibaba.com LLC,817.16,1797722653.015416
+http,104.168.132.246,3128,United States,US,Seattle,elite,false,37.98,AS54290,HostPapa,9403.19,1797722652.7809236
+socks5,144.168.118.8,20054,United States,US,Los Angeles,elite,true,15.48,AS22552,eSited Solutions,3111.32,1797722652.5634334
+socks5,144.168.118.5,20141,United States,US,Los Angeles,elite,true,16.35,AS22552,eSited Solutions,1050.12,1797722652.2757952
+socks5,184.181.217.194,4145,United States,US,Pensacola,elite,true,74.43,AS22773,Cox Communications Inc.,3789.4,1797722652.2353227
+socks5,68.71.249.153,48606,United States,US,Los Angeles,elite,true,52.05,AS46562,Performive LLC,1238.4,1797722652.2265494
+socks5,104.222.239.115,20136,United States,US,Los Angeles,elite,true,15.57,AS22552,eSited Solutions,2934.55,1797722652.0640392
+socks5,45.79.227.90,7000,United States,US,Fremont,elite,true,5.99,AS63949,"Akamai Technologies, Inc.",14792.26,1797722651.9485998
+socks5,172.80.117.44,20079,United States,US,Los Angeles,elite,true,18.31,AS22552,eSited Solutions,11072.66,1797722651.727944
+socks5,144.168.118.5,20157,United States,US,Los Angeles,elite,true,14.27,AS22552,eSited Solutions,2144.83,1797722651.6483123
+http,154.12.231.32,80,United States,US,St Louis,elite,true,50.92,AS40021,Contabo Inc,5837.85,1797722651.319676
+socks5,104.222.245.104,20149,United States,US,Los Angeles,elite,true,12.5,AS22552,eSited Solutions,4392.5,1797722651.176251
+socks5,104.222.245.104,20992,United States,US,Los Angeles,elite,true,20.15,AS22552,eSited Solutions,2475.68,1797722650.999933
+socks5,104.222.239.121,20014,United States,US,Los Angeles,elite,true,14.94,AS22552,eSited Solutions,1600.39,1797722650.9093683
+socks5,69.87.204.51,20187,United States,US,Los Angeles,elite,true,15.35,AS22552,eSited Solutions,1626.87,1797722650.8724093
+socks5,8.40.19.147,1080,United States,US,Chicago,elite,true,28.37,AS3356,"Level 3 Communications, Inc.",1694.16,1797722650.6923957
+socks5,69.87.200.101,20185,United States,US,Los Angeles,elite,true,19.38,AS22552,eSited Solutions,1626.23,1797722650.6761324
+socks5,104.222.239.115,20163,United States,US,Los Angeles,elite,true,15.78,AS22552,eSited Solutions,2291.13,1797722650.6671915
+socks5,104.222.245.107,20141,United States,US,Los Angeles,elite,true,14.38,AS22552,eSited Solutions,9087.37,1797722650.2923453
+socks5,104.200.152.30,4145,United States,US,Los Angeles,elite,true,51.92,AS46562,Performive LLC,985.46,1797722650.0292852
+socks5,98.191.0.37,4145,United States,US,Roanoke,elite,true,68.96,AS22773,Cox Communications,3081.72,1797722649.816467
+socks5,69.87.202.5,20058,United States,US,Los Angeles,elite,true,16.29,AS22552,eSited Solutions,2622.3,1797722649.7932851
+socks5,192.252.208.67,14287,United States,US,Atlanta,elite,true,56.55,AS46562,Performive LLC,885.14,1797722649.7716317
+socks5,104.222.245.104,20013,United States,US,Los Angeles,elite,true,23.28,AS22552,eSited Solutions,2584.74,1797722649.6217985
+socks5,69.87.202.3,20062,United States,US,Los Angeles,elite,true,19.89,AS22552,eSited Solutions,2538.28,1797722649.49085
+socks5,69.87.202.5,20001,United States,US,Los Angeles,elite,true,16.79,AS22552,eSited Solutions,2383.69,1797722649.4319978
+socks5,192.252.215.2,4145,United States,US,Atlanta,elite,true,55.3,AS46562,Performive LLC,882.4,1797722649.204047
+socks5,104.222.245.104,20080,United States,US,Los Angeles,elite,true,16.66,AS22552,eSited Solutions,4058.3,1797722649.1359587
+socks5,144.168.118.11,20098,United States,US,Los Angeles,elite,true,16.37,AS22552,eSited Solutions,4141.22,1797722648.9720874
+socks5,69.61.200.104,36181,United States,US,Cincinnati,elite,true,99.68,AS6181,Fuse Internet Access,2037.7,1797722648.9178517
+socks5,72.206.74.126,4145,United States,US,Reston,elite,true,68.69,AS22773,Cox Communications Inc.,11120.15,1797722648.825773
+socks5,172.80.117.43,20129,United States,US,Los Angeles,elite,true,14.47,AS22552,eSited Solutions,1943.55,1797722648.816058
+socks5,104.222.245.104,20038,United States,US,Los Angeles,elite,true,26.33,AS22552,eSited Solutions,1914.87,1797722648.7838697
+socks5,104.222.242.140,20180,United States,US,Los Angeles,elite,true,15.95,AS22552,eSited Solutions,3466.46,1797722648.7280169
+socks5,144.168.115.219,20058,United States,US,Los Angeles,elite,true,18.29,AS22552,eSited Solutions,15622.69,1797722648.567972
+socks5,144.168.118.8,20005,United States,US,Los Angeles,elite,true,21.15,AS22552,eSited Solutions,962.46,1797722648.5600247
+socks5,144.168.118.5,20171,United States,US,Los Angeles,elite,true,20.97,AS22552,eSited Solutions,11418.65,1797722648.389889
+socks5,104.222.239.118,20081,United States,US,Los Angeles,elite,true,12.26,AS22552,eSited Solutions,4428.29,1797722648.1079965
+socks5,104.222.239.115,20049,United States,US,Los Angeles,elite,true,18.18,AS22552,eSited Solutions,11143.2,1797722648.0801044
+socks4,167.99.3.26,5786,United States,US,North Bergen,elite,true,2.93,AS14061,"DigitalOcean, LLC",2140.22,1797722648.0642548
+socks5,72.194.42.131,4145,United States,US,Pensacola,elite,true,65.49,AS22773,Cox Communications Inc.,4723.02,1797722648.008472
+socks5,69.87.202.5,20095,United States,US,Los Angeles,elite,true,16.97,AS22552,eSited Solutions,4383.26,1797722647.992385
+socks5,144.168.115.219,20167,United States,US,Los Angeles,elite,true,19.06,AS22552,eSited Solutions,1925.41,1797722647.972117
+socks5,144.168.118.5,20990,United States,US,Los Angeles,elite,true,17.57,AS22552,eSited Solutions,11587.63,1797722647.912307
+socks5,144.168.111.216,20030,United States,US,Los Angeles,elite,true,15.52,AS22552,eSited Solutions,2017.87,1797722647.853055
+socks5,104.222.242.137,20098,United States,US,Los Angeles,elite,true,17.95,AS22552,eSited Solutions,4455.48,1797722647.6443722
+socks5,69.87.195.86,20049,United States,US,Los Angeles,elite,true,13.72,AS22552,eSited Solutions,4447.32,1797722647.5885756
+http,107.6.73.194,3128,United States,US,Santa Clara,elite,true,34.82,AS32475,Internap Holding LLC,22013.13,1797722647.3668401
+socks5,104.222.245.104,20063,United States,US,Los Angeles,elite,true,23.88,AS22552,eSited Solutions,6963.3,1797722647.1840632
+socks5,47.85.37.60,1080,United States,US,Charlottesville,elite,true,37.08,AS45102,Alibaba.com LLC,1110.24,1797722647.1301184
+socks5,104.222.245.104,20106,United States,US,Los Angeles,elite,true,47.34,AS22552,eSited Solutions,5758.4,1797722647.088114
+socks5,104.222.242.137,20080,United States,US,Los Angeles,elite,true,21.43,AS22552,eSited Solutions,4045.42,1797722646.7303696
+socks5,144.168.118.11,20183,United States,US,Los Angeles,elite,true,13.98,AS22552,eSited Solutions,3982.09,1797722646.6891234
+socks5,104.222.239.122,20129,United States,US,Los Angeles,elite,true,15.9,AS22552,eSited Solutions,5296.65,1797722646.3200135
+http,34.122.187.196,80,United States,US,Council Bluffs,elite,false,43.38,AS396982,Google LLC,4230.9,1797722646.042234
+socks5,104.222.245.101,20991,United States,US,Los Angeles,elite,true,18.41,AS22552,eSited Solutions,15469.3,1797722646.0196016
+socks5,98.175.31.222,4145,United States,US,Norfolk,elite,true,63.94,AS22773,Cox Communications Inc.,4087.37,1797722645.9212692
+socks5,144.168.118.5,20055,United States,US,Los Angeles,elite,true,14.18,AS22552,eSited Solutions,4113.71,1797722645.4417331
+http,167.99.3.26,6662,United States,US,North Bergen,elite,false,1.68,AS14061,"DigitalOcean, LLC",1136.39,1797722644.7056332
+socks5,184.178.172.17,4145,United States,US,Roanoke,elite,true,74.42,AS22773,Cox Communications Inc.,2979.16,1797722644.4752638
+socks5,192.252.214.20,15864,United States,US,Atlanta,elite,true,56.41,AS46562,Performive LLC,882.3,1797722644.4438963
+socks5,98.178.72.30,4145,United States,US,Pensacola,elite,true,69.45,AS22773,Cox Communications Inc.,4448.54,1797722644.423844
+http,152.70.156.142,3128,United States,US,Phoenix,elite,false,8.62,AS31898,Oracle Corporation,2142.05,1797722643.9432685
+socks5,69.87.200.104,20191,United States,US,Los Angeles,elite,true,11.09,AS22552,eSited Solutions,8932.6,1797722643.8000906
+socks5,144.168.111.215,20184,United States,US,Los Angeles,elite,true,12.16,AS22552,eSited Solutions,3180.71,1797722643.5941827
+socks5,199.66.182.243,4145,United States,US,Hampton,elite,true,99.52,AS20081,NET2ATLANTA.COM LLC,921.61,1797722643.456837
+http,143.198.135.176,80,United States,US,Santa Clara,elite,false,54.49,AS14061,"DigitalOcean, LLC",1789.27,1797722643.0586298
+socks5,174.75.211.222,4145,United States,US,Pensacola,elite,true,63.89,AS22773,Cox Communications Inc.,3887.74,1797722642.8223686
+socks5,45.61.188.134,44499,United States,US,Miami,elite,true,94.15,AS53667,FranTech Solutions,10096.7,1797722642.7631721
+socks5,104.222.239.117,20141,United States,US,Los Angeles,elite,true,17.97,AS22552,eSited Solutions,9799.83,1797722642.4782994
+socks5,192.252.209.155,14455,United States,US,Atlanta,elite,true,56.47,AS46562,Performive LLC,896.44,1797722642.4629102
+socks4,66.42.224.229,41679,United States,US,Cincinnati,elite,true,68.99,AS6181,Cincinnati Bell Telephone Company LLC,2022.81,1797722642.3992527
+socks5,72.207.109.5,4145,United States,US,Pensacola,elite,true,69.41,AS22773,Cox Communications Inc.,2428.64,1797722642.385266
+socks5,104.222.242.140,20187,United States,US,Los Angeles,elite,true,13.0,AS22552,eSited Solutions,7922.27,1797722642.300838
+socks5,184.178.172.13,15311,United States,US,Roanoke,elite,true,74.47,AS22773,Cox Communications Inc.,1041.97,1797722642.285624
+socks5,199.229.254.129,4145,United States,US,Atlanta,elite,true,56.32,AS46562,Performive LLC,904.07,1797722642.2778811
+socks5,144.168.125.135,20003,United States,US,Los Angeles,elite,true,16.17,AS22552,eSited Solutions,7989.11,1797722642.2721179
+socks5,184.178.172.11,4145,United States,US,Roanoke,elite,true,74.5,AS22773,Cox Communications Inc.,4145.07,1797722642.177939
+socks5,72.207.33.64,4145,United States,US,San Diego,elite,true,69.47,AS22773,Cox Communications Inc.,1207.69,1797722641.812495
+socks5,69.87.204.59,20056,United States,US,Los Angeles,elite,true,19.62,AS22552,eSited Solutions,1085.5,1797722641.6210291
+http,104.36.236.101,8080,United States,US,Kennewick,transparent,false,17.15,AS54755,Desert Winds Wireless,1922.88,1797722641.5461133
+socks5,184.182.240.12,4145,United States,US,Phoenix,elite,true,99.35,AS22773,Cox Communications Inc.,2550.03,1797722641.444985
+socks5,104.222.239.122,20206,United States,US,Los Angeles,elite,true,16.09,AS22552,eSited Solutions,4223.2,1797722641.3163354
+socks5,104.221.130.94,20184,United States,US,Los Angeles,elite,true,12.78,AS22552,eSited Solutions,3791.14,1797722641.046653
+socks5,69.87.200.101,20075,United States,US,Los Angeles,elite,true,32.42,AS22552,eSited Solutions,3668.47,1797722640.910911
+socks5,192.252.214.17,4145,United States,US,Atlanta,elite,true,56.37,AS46562,Performive LLC,888.71,1797722640.8575075
+socks5,184.178.172.5,15303,United States,US,Roanoke,elite,true,74.37,AS22773,Cox Communications Inc.,1015.07,1797722640.7443597
+socks5,172.80.122.52,20027,United States,US,Los Angeles,elite,true,17.3,AS22552,eSited Solutions,4760.39,1797722640.6669216
+socks5,104.222.245.104,20071,United States,US,Los Angeles,elite,true,20.34,AS22552,eSited Solutions,2635.98,1797722640.5583248
+socks5,162.253.68.97,4145,United States,US,Los Angeles,elite,true,52.17,AS46562,Performive LLC,984.8,1797722640.2345884
+socks5,104.222.245.104,20167,United States,US,Los Angeles,elite,true,49.8,AS22552,eSited Solutions,3396.2,1797722639.992052
+socks5,104.221.130.90,20075,United States,US,Los Angeles,elite,true,11.65,AS22552,eSited Solutions,2407.78,1797722639.6667006
+socks5,104.222.242.134,20124,United States,US,Los Angeles,elite,true,13.07,AS22552,eSited Solutions,3520.15,1797722639.5515954
+socks5,144.168.111.211,20024,United States,US,Los Angeles,elite,true,14.59,AS22552,eSited Solutions,2528.04,1797722639.4959836
+socks5,69.87.200.104,20109,United States,US,Los Angeles,elite,true,17.15,AS22552,eSited Solutions,3499.68,1797722639.2001636
+socks5,104.222.242.132,20025,United States,US,Los Angeles,elite,true,49.58,AS22552,eSited Solutions,3064.37,1797722638.9880583
+socks5,172.80.122.51,20126,United States,US,Los Angeles,elite,true,14.44,AS22552,eSited Solutions,6365.91,1797722638.8406315
+socks5,184.178.172.26,4145,United States,US,Roanoke,elite,true,73.82,AS22773,Cox Communications Inc.,1113.4,1797722638.8072183
+socks5,174.77.111.196,4145,United States,US,Pensacola,elite,true,69.4,AS22773,Cox Communications Inc.,1018.9,1797722638.6138706
+socks5,104.222.242.137,20100,United States,US,Los Angeles,elite,true,19.98,AS22552,eSited Solutions,2807.03,1797722638.5275147
+socks5,172.80.122.55,20004,United States,US,Los Angeles,elite,true,12.18,AS22552,eSited Solutions,10099.67,1797722638.4928124
+socks5,172.80.125.107,20118,United States,US,Los Angeles,elite,true,12.51,AS22552,eSited Solutions,2223.08,1797722638.4441123
+socks5,104.222.239.115,20024,United States,US,Los Angeles,elite,true,13.84,AS22552,eSited Solutions,4341.06,1797722638.3722534
+socks5,104.222.239.115,20207,United States,US,Los Angeles,elite,true,14.01,AS22552,eSited Solutions,3344.97,1797722638.3176723
+socks5,97.68.153.2,1080,United States,US,Kissimmee,elite,true,29.87,AS33363,Charter Communications,1885.78,1797722638.308051
+socks5,144.168.111.215,20160,United States,US,Los Angeles,elite,true,14.3,AS22552,eSited Solutions,7164.76,1797722638.252071
+socks5,69.87.200.101,20034,United States,US,Los Angeles,elite,true,14.85,AS22552,eSited Solutions,4389.27,1797722638.2460594
+socks5,69.87.200.108,20050,United States,US,Los Angeles,elite,true,16.4,AS22552,eSited Solutions,4499.26,1797722638.1881707
+socks5,72.195.34.35,27360,United States,US,Irvine,elite,true,63.45,AS22773,Cox Communications Inc.,3311.99,1797722638.177859
+socks5,158.101.1.100,42171,United States,US,Phoenix,elite,true,14.8,AS31898,Oracle Corporation,10408.53,1797722637.7262535
+socks5,184.178.172.25,15291,United States,US,Roanoke,elite,true,74.36,AS22773,Cox Communications Inc.,1024.53,1797722637.548844
+socks5,104.222.247.156,20049,United States,US,Los Angeles,elite,true,14.51,AS22552,eSited Solutions,4650.81,1797722637.0761726
+socks5,149.248.18.106,1081,United States,US,Los Angeles,elite,true,84.07,AS20473,The Constant Company,14504.36,1797722636.9918358
+socks5,104.222.242.132,20043,United States,US,Los Angeles,elite,true,34.59,AS22552,eSited Solutions,4460.52,1797722636.8678515
+socks5,184.178.172.14,4145,United States,US,Roanoke,elite,true,74.41,AS22773,Cox Communications Inc.,3214.58,1797722636.8519347
+socks5,142.54.232.6,4145,United States,US,Los Angeles,elite,true,52.11,AS46562,Performive LLC,994.2,1797722636.700887
+socks5,70.166.167.55,57745,United States,US,Pensacola,elite,true,68.91,AS22773,Cox Communications Inc.,1005.97,1797722636.476812
+socks5,149.248.18.106,1080,United States,US,Los Angeles,elite,true,81.9,AS20473,The Constant Company,14052.97,1797722636.3837497
+socks5,144.168.118.11,20003,United States,US,Los Angeles,elite,true,17.32,AS22552,eSited Solutions,1938.98,1797722636.3279417
+socks5,172.80.122.57,20021,United States,US,Los Angeles,elite,true,14.1,AS22552,eSited Solutions,9188.35,1797722636.208321
+socks5,104.222.245.109,20080,United States,US,Los Angeles,elite,true,17.36,AS22552,eSited Solutions,9359.07,1797722635.980055
+socks5,104.222.239.121,20152,United States,US,Los Angeles,elite,true,12.75,AS22552,eSited Solutions,1943.49,1797722635.812061
+socks5,104.222.242.137,20012,United States,US,Los Angeles,elite,true,14.65,AS22552,eSited Solutions,11199.17,1797722635.7349164
+socks5,104.222.239.114,20118,United States,US,Los Angeles,elite,true,14.4,AS22552,eSited Solutions,3115.02,1797722635.698088
+socks5,69.87.204.55,20083,United States,US,Los Angeles,elite,true,14.17,AS22552,eSited Solutions,6159.26,1797722635.5721335
+socks5,206.246.26.1,1080,United States,US,Claremore,elite,true,18.71,AS27258,KAMO Electric Cooperative,1723.86,1797722635.4595368
+socks5,104.222.242.132,20171,United States,US,Los Angeles,elite,true,36.83,AS22552,eSited Solutions,6328.88,1797722635.0882068
+socks5,172.80.122.50,20122,United States,US,Los Angeles,elite,true,15.84,AS22552,eSited Solutions,9973.02,1797722634.7892349
+socks5,104.222.245.104,20163,United States,US,Los Angeles,elite,true,27.41,AS22552,eSited Solutions,9781.26,1797722634.7562017
+socks5,144.168.115.219,20093,United States,US,Los Angeles,elite,true,18.95,AS22552,eSited Solutions,8033.97,1797722634.6895983
+socks5,144.168.111.215,20990,United States,US,Los Angeles,elite,true,14.59,AS22552,eSited Solutions,8021.3,1797722634.4681046
+socks5,144.168.115.219,20084,United States,US,Los Angeles,elite,true,16.79,AS22552,eSited Solutions,7538.12,1797722634.4161203
+socks5,104.222.245.104,20193,United States,US,Los Angeles,elite,true,29.99,AS22552,eSited Solutions,6196.09,1797722634.4017727
+socks5,104.222.245.104,20036,United States,US,Los Angeles,elite,true,48.72,AS22552,eSited Solutions,3981.62,1797722634.184707
+socks5,104.222.242.132,20155,United States,US,Los Angeles,elite,true,14.03,AS22552,eSited Solutions,3969.91,1797722633.8309958
+socks5,172.80.122.57,20136,United States,US,Los Angeles,elite,true,17.8,AS22552,eSited Solutions,9755.55,1797722633.670623
+socks5,69.87.200.108,20163,United States,US,Los Angeles,elite,true,11.83,AS22552,eSited Solutions,5146.75,1797722633.6645775
+socks5,69.87.202.14,20113,United States,US,Los Angeles,elite,true,23.21,AS22552,eSited Solutions,7964.83,1797722633.6226346
+socks5,172.80.122.61,20167,United States,US,Los Angeles,elite,true,13.01,AS22552,eSited Solutions,8439.77,1797722633.6209354
+socks5,69.87.202.3,20159,United States,US,Los Angeles,elite,true,20.07,AS22552,eSited Solutions,1102.48,1797722633.545108
+socks5,144.168.115.219,20128,United States,US,Los Angeles,elite,true,14.03,AS22552,eSited Solutions,12074.28,1797722633.3341522
+socks5,144.168.115.219,20074,United States,US,Los Angeles,elite,true,18.57,AS22552,eSited Solutions,8886.25,1797722633.296958
+socks5,47.89.159.212,93,United States,US,Charlottesville,elite,true,1.56,AS45102,Alibaba.com LLC,6182.19,1797722633.1969078
+socks5,104.222.242.137,20149,United States,US,Los Angeles,elite,true,14.59,AS22552,eSited Solutions,3946.77,1797722633.0560617
+socks5,104.222.239.114,20075,United States,US,Los Angeles,elite,true,13.58,AS22552,eSited Solutions,2425.34,1797722632.912569
+socks5,104.222.247.147,20036,United States,US,Los Angeles,elite,true,16.93,AS22552,eSited Solutions,9127.36,1797722632.8238053
+socks5,144.168.125.135,20038,United States,US,Los Angeles,elite,true,21.03,AS22552,eSited Solutions,8227.25,1797722632.7159307
+socks5,138.2.216.186,1080,United States,US,Ashburn,elite,true,37.06,AS31898,Oracle Corporation,1731.14,1797722632.5776153
+socks5,144.168.125.135,20200,United States,US,Los Angeles,elite,true,14.95,AS22552,eSited Solutions,4464.81,1797722632.4991987
+socks5,172.80.122.50,20133,United States,US,Los Angeles,elite,true,16.4,AS22552,eSited Solutions,9581.9,1797722632.4437876
+socks5,172.80.127.163,20126,United States,US,Los Angeles,elite,true,13.97,AS22552,eSited Solutions,3228.13,1797722632.3964686
+http,75.109.189.86,8080,United States,US,Nacogdoches,transparent,false,16.48,AS19108,Suddenlink Communications,7239.64,1797722631.9688988
+socks5,104.222.242.137,20119,United States,US,Los Angeles,elite,true,19.45,AS22552,eSited Solutions,10199.14,1797722631.7443771
+socks5,104.222.245.109,20191,United States,US,Los Angeles,elite,true,13.7,AS22552,eSited Solutions,2634.03,1797722631.7374792
+socks5,144.168.125.135,20211,United States,US,Los Angeles,elite,true,16.51,AS22552,eSited Solutions,6973.85,1797722631.5274763
+socks5,172.80.122.55,20202,United States,US,Los Angeles,elite,true,16.22,AS22552,eSited Solutions,10593.07,1797722631.322242
+socks5,172.80.122.50,20207,United States,US,Los Angeles,elite,true,18.08,AS22552,eSited Solutions,10321.66,1797722631.3089013
+socks5,69.87.200.104,20062,United States,US,Los Angeles,elite,true,17.88,AS22552,eSited Solutions,10641.89,1797722631.245307
+socks5,172.80.122.52,20013,United States,US,Los Angeles,elite,true,21.53,AS22552,eSited Solutions,10738.16,1797722631.1560493
+socks5,144.168.118.5,20018,United States,US,Los Angeles,elite,true,16.71,AS22552,eSited Solutions,3223.25,1797722631.1002545
+socks5,104.222.239.114,20173,United States,US,Los Angeles,elite,true,14.38,AS22552,eSited Solutions,15078.67,1797722631.0321126
+socks5,198.8.84.3,4145,United States,US,Los Angeles,elite,true,51.8,AS46562,Performive LLC,1050.63,1797722631.0111127
+socks5,172.80.122.55,20171,United States,US,Los Angeles,elite,true,14.22,AS22552,eSited Solutions,10647.75,1797722630.8497672
+socks5,144.168.125.135,20040,United States,US,Los Angeles,elite,true,14.35,AS22552,eSited Solutions,11559.16,1797722630.471512
+socks5,104.222.242.132,20127,United States,US,Los Angeles,elite,true,32.8,AS22552,eSited Solutions,11525.75,1797722630.3542325
+socks5,104.222.245.109,20189,United States,US,Los Angeles,elite,true,15.99,AS22552,eSited Solutions,9816.01,1797722630.263991
+socks5,144.168.118.5,20001,United States,US,Los Angeles,elite,true,18.06,AS22552,eSited Solutions,8065.89,1797722630.2465308
+socks5,104.221.130.94,20990,United States,US,Los Angeles,elite,true,17.09,AS22552,eSited Solutions,12502.2,1797722630.2424848
+socks5,104.222.245.107,20119,United States,US,Los Angeles,elite,true,15.85,AS22552,eSited Solutions,4048.05,1797722629.9075172
+socks5,144.168.118.5,20095,United States,US,Los Angeles,elite,true,17.93,AS22552,eSited Solutions,4476.32,1797722629.6851265
+socks5,172.80.122.52,20012,United States,US,Los Angeles,elite,true,17.2,AS22552,eSited Solutions,4460.44,1797722629.5782988
+socks5,69.87.200.104,20209,United States,US,Los Angeles,elite,true,14.26,AS22552,eSited Solutions,4673.79,1797722629.5242684
+socks5,104.222.247.147,20133,United States,US,Los Angeles,elite,true,17.5,AS22552,eSited Solutions,4697.6,1797722629.2893143
+http,167.99.3.26,5569,United States,US,North Bergen,elite,false,2.1,AS14061,"DigitalOcean, LLC",2402.19,1797722629.138531
+socks5,104.222.245.107,20057,United States,US,Los Angeles,elite,true,15.22,AS22552,eSited Solutions,4977.52,1797722629.0813448
+socks5,144.168.125.135,20152,United States,US,Los Angeles,elite,true,13.86,AS22552,eSited Solutions,9244.71,1797722629.0449035
+socks5,69.87.202.5,20022,United States,US,Los Angeles,elite,true,17.44,AS22552,eSited Solutions,5423.17,1797722628.9273496
+socks5,172.80.125.103,20000,United States,US,Los Angeles,elite,true,14.62,AS22552,eSited Solutions,6183.33,1797722628.7584162
+socks5,142.54.239.1,4145,United States,US,Los Angeles,elite,true,52.3,AS46562,Performive LLC,980.95,1797722628.5395434
+socks5,104.221.130.94,20209,United States,US,Los Angeles,elite,true,12.86,AS22552,eSited Solutions,7262.0,1797722628.3632789
+socks5,69.87.200.101,20155,United States,US,Los Angeles,elite,true,25.76,AS22552,eSited Solutions,5789.87,1797722628.340145
+socks5,144.168.118.5,20073,United States,US,Los Angeles,elite,true,15.3,AS22552,eSited Solutions,13943.03,1797722628.0859628
+socks5,104.222.242.132,20030,United States,US,Los Angeles,elite,true,16.03,AS22552,eSited Solutions,9176.54,1797722627.5242956
+socks5,104.222.242.132,20147,United States,US,Los Angeles,elite,true,41.52,AS22552,eSited Solutions,6690.99,1797722627.1594062
+socks5,69.87.200.104,20188,United States,US,Los Angeles,elite,true,19.99,AS22552,eSited Solutions,13888.32,1797722627.1467085
+socks5,144.168.118.8,20021,United States,US,Los Angeles,elite,true,13.3,AS22552,eSited Solutions,4970.9,1797722627.0840325
+socks5,104.222.242.132,20169,United States,US,Los Angeles,elite,true,18.45,AS22552,eSited Solutions,5556.85,1797722626.9822986
+socks5,24.240.201.212,1080,United States,US,Overland,elite,true,35.59,AS20115,Charter Communications LLC,1074.49,1797722626.6214354
+socks5,69.87.200.104,20087,United States,US,Los Angeles,elite,true,18.5,AS22552,eSited Solutions,11394.39,1797722626.2482548
+socks5,172.80.122.57,20001,United States,US,Los Angeles,elite,true,17.07,AS22552,eSited Solutions,9161.84,1797722625.2002172
+socks5,69.87.200.101,20187,United States,US,Los Angeles,elite,true,18.34,AS22552,eSited Solutions,12154.57,1797722624.8093066
+socks5,104.222.239.122,20171,United States,US,Los Angeles,elite,true,7.14,AS22552,eSited Solutions,9037.95,1797722624.760295
+socks5,104.222.242.134,20207,United States,US,Los Angeles,elite,true,14.75,AS22552,eSited Solutions,10358.71,1797722624.2561452
+socks5,104.222.242.134,20073,United States,US,Los Angeles,elite,true,15.79,AS22552,eSited Solutions,12834.49,1797722623.977114
+socks5,152.70.156.142,1080,United States,US,Phoenix,elite,true,21.16,AS31898,Oracle Corporation,3156.47,1797722623.6997554
+socks5,69.87.204.50,20127,United States,US,Los Angeles,elite,true,23.08,AS22552,eSited Solutions,1220.53,1797722623.34641
+socks5,174.77.111.197,4145,United States,US,Pensacola,elite,true,69.39,AS22773,Cox Communications Inc.,6929.49,1797722622.914259
+socks5,104.222.242.137,20173,United States,US,Los Angeles,elite,true,13.32,AS22552,eSited Solutions,953.18,1797722622.7484374
+socks5,144.168.118.5,20062,United States,US,Los Angeles,elite,true,18.16,AS22552,eSited Solutions,943.34,1797722622.5339408
+socks5,104.222.242.137,20004,United States,US,Los Angeles,elite,true,19.87,AS22552,eSited Solutions,958.33,1797722622.3046575
+socks5,144.168.115.219,20990,United States,US,Los Angeles,elite,true,20.79,AS22552,eSited Solutions,5040.89,1797722621.998962
+socks5,104.222.239.126,20099,United States,US,Los Angeles,elite,true,16.46,AS22552,eSited Solutions,11848.96,1797722621.9509
+socks5,104.222.242.134,20147,United States,US,Los Angeles,elite,true,12.92,AS22552,eSited Solutions,11880.08,1797722621.8754878
+http,138.68.235.51,80,United States,US,Santa Clara,elite,false,34.13,AS14061,"DigitalOcean, LLC",2493.0,1797722621.8020089
+http,216.49.115.7,8080,United States,US,Huntingburg,transparent,true,24.11,AS19008,"Perry-Spencer Communications, Inc.",6560.6,1797722621.3239596
+socks5,69.87.202.9,20025,United States,US,Los Angeles,elite,true,20.11,AS22552,eSited Solutions,1995.73,1797722621.1680555
+socks5,69.87.200.104,20126,United States,US,Los Angeles,elite,true,20.64,AS22552,eSited Solutions,12186.95,1797722621.130409
+socks5,144.168.118.5,20207,United States,US,Los Angeles,elite,true,18.84,AS22552,eSited Solutions,6468.14,1797722621.1221313
+socks5,104.222.245.109,20163,United States,US,Los Angeles,elite,true,17.72,AS22552,eSited Solutions,12774.81,1797722621.1033034
+socks5,104.222.245.104,20073,United States,US,Los Angeles,elite,true,23.48,AS22552,eSited Solutions,2052.76,1797722620.9256756
+socks5,172.80.117.43,20136,United States,US,Los Angeles,elite,true,13.1,AS22552,eSited Solutions,2019.77,1797722620.891101
+socks5,172.80.122.55,20055,United States,US,Los Angeles,elite,true,14.52,AS22552,eSited Solutions,12467.99,1797722620.4887333
+socks5,172.80.122.50,20200,United States,US,Los Angeles,elite,true,15.93,AS22552,eSited Solutions,8889.08,1797722620.3821392
+socks5,69.87.202.5,20152,United States,US,Los Angeles,elite,true,19.04,AS22552,eSited Solutions,2346.05,1797722620.159102
+socks5,72.195.114.184,4145,United States,US,Irvine,elite,true,63.83,AS22773,Cox Communications Inc.,3405.18,1797722619.8144999
+socks5,172.80.117.43,20000,United States,US,Los Angeles,elite,true,14.91,AS22552,eSited Solutions,3969.87,1797722619.5084105
+socks5,144.168.118.11,20119,United States,US,Los Angeles,elite,true,15.85,AS22552,eSited Solutions,3166.45,1797722619.140044
+socks5,104.222.245.104,20089,United States,US,Los Angeles,elite,true,29.02,AS22552,eSited Solutions,4342.59,1797722619.0695803
+socks5,172.80.117.44,20074,United States,US,Los Angeles,elite,true,15.22,AS22552,eSited Solutions,3439.62,1797722619.0560095
+socks5,64.62.182.172,1080,United States,US,Fremont,elite,true,29.81,AS6939,Hurricane Electric LLC,1916.58,1797722619.0226624
+socks5,104.222.242.137,20034,United States,US,Los Angeles,elite,true,14.67,AS22552,eSited Solutions,14427.86,1797722618.8874328
+socks5,144.168.118.11,20063,United States,US,Los Angeles,elite,true,16.94,AS22552,eSited Solutions,12789.38,1797722618.6210754
+socks5,172.80.117.43,20128,United States,US,Los Angeles,elite,true,17.97,AS22552,eSited Solutions,11830.46,1797722618.5819802
+socks5,104.222.242.131,20089,United States,US,Los Angeles,elite,true,14.95,AS22552,eSited Solutions,4784.11,1797722618.1455705
+http,104.168.154.121,3128,United States,US,Seattle,elite,false,21.3,AS54290,HostPapa,14863.79,1797722618.1010292
+socks5,69.87.200.104,20163,United States,US,Los Angeles,elite,true,13.05,AS22552,eSited Solutions,14019.99,1797722617.5766623
+socks5,144.168.125.135,20201,United States,US,Los Angeles,elite,true,21.23,AS22552,eSited Solutions,11328.53,1797722617.4284773
+socks5,69.87.200.104,20057,United States,US,Los Angeles,elite,true,19.03,AS22552,eSited Solutions,7003.26,1797722617.1409993
+socks5,104.222.245.107,20083,United States,US,Los Angeles,elite,true,15.15,AS22552,eSited Solutions,3522.6,1797722617.0201695
+http,138.2.217.100,8888,United States,US,Ashburn,elite,true,76.9,AS31898,Oracle Corporation,1214.35,1797722616.9813366
+socks5,144.168.118.8,20028,United States,US,Los Angeles,elite,true,16.02,AS22552,eSited Solutions,4485.36,1797722616.9800653
+socks5,144.168.115.219,20159,United States,US,Los Angeles,elite,true,16.2,AS22552,eSited Solutions,5645.38,1797722616.756748
+socks5,172.80.122.52,20123,United States,US,Los Angeles,elite,true,14.49,AS22552,eSited Solutions,4396.81,1797722616.6864054
+socks5,144.168.115.214,20174,United States,US,Los Angeles,elite,true,19.95,AS22552,eSited Solutions,5857.33,1797722616.4842508
+http,167.99.236.14,80,United States,US,North Bergen,elite,false,36.31,AS14061,"DigitalOcean, LLC",10395.6,1797722616.148852
+socks5,69.87.200.101,20036,United States,US,Los Angeles,elite,true,44.4,AS22552,eSited Solutions,7324.45,1797722615.9158826
+socks5,104.221.130.94,20038,United States,US,Los Angeles,elite,true,14.79,AS22552,eSited Solutions,7348.4,1797722615.7319045
+socks5,172.80.122.50,20083,United States,US,Los Angeles,elite,true,14.86,AS22552,eSited Solutions,6176.75,1797722615.7159848
+socks5,66.231.128.103,1080,United States,US,Gainesville,elite,true,27.1,AS10674,Gainesville Regional Utilities,8101.28,1797722615.0040092
+socks5,104.222.242.134,20183,United States,US,Los Angeles,elite,true,13.23,AS22552,eSited Solutions,18353.86,1797722614.9599962
+socks5,104.222.242.131,20049,United States,US,Los Angeles,elite,true,13.2,AS22552,eSited Solutions,19606.53,1797722614.760089
+socks5,104.222.242.132,20013,United States,US,Los Angeles,elite,true,13.61,AS22552,eSited Solutions,18686.54,1797722614.5865443
+socks5,144.168.125.131,20187,United States,US,Los Angeles,elite,true,14.82,AS22552,eSited Solutions,5606.65,1797722614.560123
+socks5,104.222.242.137,20183,United States,US,Los Angeles,elite,true,19.74,AS22552,eSited Solutions,12658.09,1797722614.299968
+socks5,104.222.245.101,20141,United States,US,Los Angeles,elite,true,15.49,AS22552,eSited Solutions,14083.55,1797722613.4040525
+http,66.210.33.34,8080,United States,US,Fort Walton Beach,transparent,false,8.69,AS22773,Cox Communications Inc.,1282.05,1797722613.369157
+socks5,172.80.117.43,20171,United States,US,Los Angeles,elite,true,20.11,AS22552,eSited Solutions,9332.54,1797722613.173783
+socks5,104.222.242.134,20204,United States,US,Los Angeles,elite,true,13.26,AS22552,eSited Solutions,9333.22,1797722612.9852693
+http,166.148.173.194,80,United States,US,Columbus,elite,false,53.32,AS6167,Verizon Business,6581.53,1797722612.7634864
+socks4,47.89.159.212,1337,United States,US,Charlottesville,elite,true,1.62,AS45102,Alibaba.com LLC,3201.71,1797722612.5849252
+socks5,104.222.242.132,20209,United States,US,Los Angeles,elite,true,20.05,AS22552,eSited Solutions,10420.98,1797722611.2467327
+http,159.65.230.46,8888,United States,US,North Bergen,elite,false,63.57,AS14061,"DigitalOcean, LLC",196.81,1797722610.946988
+socks5,104.222.245.104,20019,United States,US,Los Angeles,elite,true,28.75,AS22552,eSited Solutions,7501.04,1797722609.835265
+socks4,184.178.172.14,4145,United States,US,Roanoke,elite,true,54.41,AS22773,Cox Communications Inc.,925.48,1797722609.738886
+socks4,47.89.159.212,8060,United States,US,Charlottesville,elite,true,1.66,AS45102,Alibaba.com LLC,5301.92,1797722609.3781803
+http,97.76.251.138,8080,United States,US,Pinellas Park,transparent,false,8.8,AS33363,Spectrum,2014.56,1797722608.0650072
+socks4,47.89.159.212,8083,United States,US,Charlottesville,elite,true,1.63,AS45102,Alibaba.com LLC,6645.68,1797722607.8849537
+socks5,172.80.122.52,20014,United States,US,Los Angeles,elite,true,18.23,AS22552,eSited Solutions,9236.45,1797722606.8556309
+socks5,104.222.242.132,20040,United States,US,Los Angeles,elite,true,39.35,AS22552,eSited Solutions,17465.78,1797722606.6010861
+socks5,98.190.239.3,4145,United States,US,Tulsa,elite,true,69.54,AS22773,Cox Communications Inc.,8420.69,1797722606.2514915
+socks4,47.89.159.212,9000,United States,US,Charlottesville,elite,true,1.8,AS45102,Alibaba.com LLC,8894.21,1797722605.5741696
+socks5,47.89.159.212,8123,United States,US,Charlottesville,elite,true,1.58,AS45102,Alibaba.com LLC,12113.24,1797722605.5021222
+socks5,104.221.130.94,20202,United States,US,Los Angeles,elite,true,12.68,AS22552,eSited Solutions,5667.45,1797722605.2388847
+socks5,172.80.117.43,20184,United States,US,Los Angeles,elite,true,13.59,AS22552,eSited Solutions,11870.11,1797722604.2163904
+socks4,47.89.159.212,137,United States,US,Charlottesville,elite,true,1.62,AS45102,Alibaba.com LLC,11936.7,1797722602.7450035
+socks5,129.153.105.194,9050,United States,US,Phoenix,elite,true,15.0,AS31898,Oracle Corporation,21304.49,1797722602.3508997
+socks5,104.222.239.121,20129,United States,US,Los Angeles,elite,true,14.51,AS22552,eSited Solutions,2106.28,1797722602.1449578
+socks4,47.251.74.38,443,United States,US,Minkler,elite,true,1.6,AS45102,Alibaba Cloud LLC,9249.41,1797722601.669024
+socks5,104.222.242.137,20036,United States,US,Los Angeles,elite,true,16.91,AS22552,eSited Solutions,19438.72,1797722597.971971
+socks5,69.87.204.51,20200,United States,US,Los Angeles,elite,true,15.47,AS22552,eSited Solutions,39128.2,1797722597.2442186
+socks4,167.99.3.26,5430,United States,US,North Bergen,elite,true,2.47,AS14061,"DigitalOcean, LLC",1924.44,1797722597.2190688
+socks5,62.204.35.81,1080,United States,US,Atlanta,elite,true,78.26,AS62005,BlueVPS OU,4565.62,1797722593.7334385
+socks5,70.166.167.38,57728,United States,US,Pensacola,elite,true,69.28,AS22773,Cox Communications Inc.,2492.29,1797722592.7636542
+http,47.251.87.74,20125,United States,US,Minkler,elite,false,1.13,AS45102,Alibaba Cloud LLC,2298.99,1797722592.1387768
+socks4,47.251.87.74,4002,United States,US,Minkler,elite,true,1.52,AS45102,Alibaba Cloud LLC,3303.32,1797722591.3269086
+socks4,47.251.87.74,60000,United States,US,Minkler,elite,true,1.77,AS45102,Alibaba Cloud LLC,3389.05,1797722590.1411924
+http,47.251.87.74,80,United States,US,Minkler,elite,false,1.11,AS45102,Alibaba Cloud LLC,2815.83,1797722589.7251325
+socks4,47.251.87.74,8060,United States,US,Minkler,elite,true,1.5,AS45102,Alibaba Cloud LLC,8422.72,1797722585.1581182
+socks5,69.87.204.50,20128,United States,US,Los Angeles,elite,true,14.3,AS22552,eSited Solutions,10985.72,1797722584.7706268
+socks5,69.87.200.101,20043,United States,US,Los Angeles,elite,true,31.73,AS22552,eSited Solutions,9173.4,1797722583.5586874
+socks5,208.92.216.54,1080,United States,US,Bloomfield Hills,elite,true,27.67,AS53292,Route 256,1858.26,1797722581.0600734
+socks5,142.190.95.154,1080,United States,US,Gulfport,elite,true,26.36,AS13760,Uniti Fiber Holdings Inc.,8065.09,1797722577.2738416
+socks5,72.195.114.169,4145,United States,US,Irvine,elite,true,63.89,AS22773,Cox Communications Inc.,1464.12,1797722571.2535095
+socks5,69.87.204.55,20048,United States,US,Los Angeles,elite,true,16.52,AS22552,eSited Solutions,7238.69,1797722563.6397808
+socks5,144.168.118.11,20058,United States,US,Los Angeles,elite,true,14.42,AS22552,eSited Solutions,6951.03,1797722559.5399575
+http,204.186.254.106,8080,United States,US,Phillipsburg,transparent,false,14.41,AS3737,PenTeleData Inc,1902.91,1797722553.8165681
+http,40.160.36.112,999,United States,US,Reston,transparent,false,28.26,AS16276,OVH SAS,3087.15,1797722546.0731938
+http,63.151.67.7,8080,United States,US,Steamboat Springs,transparent,false,5.92,AS10835,CenturyLink Communications,3082.8,1797722545.0406458
+http,47.89.184.18,3128,United States,US,Charlottesville,elite,true,85.7,AS45102,Alibaba.com LLC,199.08,1797722543.969719
+socks4,167.99.3.26,5150,United States,US,North Bergen,elite,true,5.06,AS14061,"DigitalOcean, LLC",1031.46,1797722543.4398246
+http,47.251.87.199,9080,United States,US,Minkler,elite,false,1.22,AS45102,Alibaba Cloud LLC,11050.52,1797722535.7966583
+http,108.170.12.10,80,United States,US,Phoenix,elite,false,10.62,AS20454,Secured Servers LLC,348.56,1797722509.3408363
+socks4,167.99.3.26,5867,United States,US,North Bergen,elite,true,2.34,AS14061,"DigitalOcean, LLC",2155.94,1797722499.2505362
+socks4,72.195.34.41,4145,United States,US,Irvine,elite,true,59.29,AS22773,Cox Communications Inc.,1443.69,1797722498.5362365
+socks4,167.99.3.26,5620,United States,US,North Bergen,elite,true,2.47,AS14061,"DigitalOcean, LLC",3831.52,1797722426.2786956
+socks4,167.99.3.26,5743,United States,US,North Bergen,elite,true,2.69,AS14061,"DigitalOcean, LLC",2194.5,1797722360.2924895
+socks4,167.99.3.26,5716,United States,US,North Bergen,elite,true,2.67,AS14061,"DigitalOcean, LLC",6027.35,1797722358.1651163
+socks4,68.1.210.189,4145,United States,US,San Diego,elite,true,39.91,AS22773,Cox Communications Inc.,1097.09,1797722342.5729809
+socks4,43.153.84.220,9050,United States,US,Santa Clara,elite,true,25.51,AS132203,Shenzhen Tencent Computer Systems Company Limited,2971.93,1797722309.4700477
+socks4,24.249.199.12,4145,United States,US,San Diego,elite,true,39.98,AS22773,Cox Communications Inc.,1087.82,1797722308.1789868
+socks4,167.99.3.26,5472,United States,US,North Bergen,elite,true,2.73,AS14061,"DigitalOcean, LLC",2108.33,1797722296.2233057
+socks4,192.252.215.5,16137,United States,US,Atlanta,elite,true,36.12,AS46562,Performive LLC,749.65,1797722277.9738212
+socks4,47.251.87.199,2083,United States,US,Minkler,elite,true,1.54,AS45102,Alibaba Cloud LLC,3330.93,1797722246.3209617
+socks4,47.251.87.199,8080,United States,US,Minkler,elite,true,1.32,AS45102,Alibaba Cloud LLC,3301.4,1797722246.180929
+socks4,184.181.217.220,4145,United States,US,Pensacola,elite,true,56.33,AS22773,Cox Communications Inc.,986.98,1797722214.3419638
 socks4,174.64.199.79,4145,United States,US,Pensacola,elite,true,40.63,AS22773,Cox Communications Inc.,1056.91,1797722199.6102982
-socks5,69.87.202.3,20185,United States,US,Los Angeles,elite,true,14.57,AS22552,eSited Solutions,7813.6,1797722199.4933178
-socks5,184.170.248.5,4145,United States,US,Atlanta,elite,true,56.29,AS46562,Performive LLC,899.12,1797722199.4908104
-socks5,69.87.202.5,20122,United States,US,Los Angeles,elite,true,16.15,AS22552,eSited Solutions,7948.42,1797722199.4501302
-socks5,67.201.35.145,4145,United States,US,El Segundo,elite,true,53.61,AS46562,PacketExchange,980.27,1797722199.30714
-socks5,172.80.122.58,20185,United States,US,Los Angeles,elite,true,14.35,AS22552,eSited Solutions,2404.47,1797722199.2321408
-socks5,69.87.204.54,20155,United States,US,Los Angeles,elite,true,16.36,AS22552,eSited Solutions,5017.73,1797722199.1762354
-socks5,104.222.242.132,20060,United States,US,Los Angeles,elite,true,20.47,AS22552,eSited Solutions,4932.78,1797722199.0243516
-socks5,104.222.239.115,20079,United States,US,Los Angeles,elite,true,14.02,AS22552,eSited Solutions,4776.75,1797722198.9817479
-socks5,162.253.68.97,4145,United States,US,Los Angeles,elite,true,52.17,AS46562,Performive LLC,994.51,1797722198.7416782
-socks5,144.168.118.11,20047,United States,US,Los Angeles,elite,true,12.06,AS22552,eSited Solutions,7413.51,1797722198.5681443
-socks5,69.87.202.9,20045,United States,US,Los Angeles,elite,true,17.03,AS22552,eSited Solutions,3207.99,1797722198.5596435
-socks5,144.168.115.219,20014,United States,US,Los Angeles,elite,true,18.35,AS22552,eSited Solutions,4146.43,1797722198.54289
-socks5,144.168.115.219,20207,United States,US,Los Angeles,elite,true,18.79,AS22552,eSited Solutions,10484.68,1797722198.4797978
-socks5,104.222.245.104,20200,United States,US,Los Angeles,elite,true,47.19,AS22552,eSited Solutions,3316.82,1797722198.4773731
-socks5,98.175.31.222,4145,United States,US,Norfolk,elite,true,63.94,AS22773,Cox Communications Inc.,8578.77,1797722198.463266
-socks5,104.222.242.132,20111,United States,US,Los Angeles,elite,true,19.97,AS22552,eSited Solutions,2455.19,1797722198.450472
-socks5,72.195.114.169,4145,United States,US,Irvine,elite,true,63.89,AS22773,Cox Communications Inc.,2242.01,1797722198.3722937
-socks5,69.87.200.101,20991,United States,US,Los Angeles,elite,true,19.94,AS22552,eSited Solutions,3886.07,1797722198.183189
-socks5,172.80.122.55,20171,United States,US,Los Angeles,elite,true,13.94,AS22552,eSited Solutions,6107.26,1797722198.1438413
-socks5,172.80.122.52,20194,United States,US,Los Angeles,elite,true,15.7,AS22552,eSited Solutions,3653.77,1797722198.112386
-socks5,192.111.137.35,4145,United States,US,Atlanta,elite,true,56.39,AS46562,Performive LLC,888.53,1797722197.9678495
-socks5,69.87.202.5,20163,United States,US,Los Angeles,elite,true,13.95,AS22552,eSited Solutions,11882.64,1797722197.7404022
-socks5,98.188.47.150,4145,United States,US,Pensacola,elite,true,69.38,AS22773,Cox Communications Inc.,1013.45,1797722197.6365714
-socks5,184.178.172.28,15294,United States,US,Roanoke,elite,true,74.3,AS22773,Cox Communications Inc.,1024.54,1797722197.5572822
-socks5,172.80.122.53,20198,United States,US,Los Angeles,elite,true,18.67,AS22552,eSited Solutions,4391.26,1797722197.4718246
-socks5,68.71.245.206,4145,United States,US,Santa Ana,elite,true,52.03,AS46562,Total Server Solutions L.L.C.,1102.31,1797722196.8244805
-socks5,192.111.134.10,4145,United States,US,Los Angeles,elite,true,51.93,AS46562,Performive LLC,990.72,1797722196.7867844
-socks5,104.222.245.104,20119,United States,US,Los Angeles,elite,true,46.12,AS22552,eSited Solutions,5137.64,1797722196.620026
-http,157.230.219.85,8118,United States,US,North Bergen,elite,false,11.37,AS14061,"DigitalOcean, LLC",9335.81,1797722196.5889297
-socks5,104.222.247.147,20005,United States,US,Los Angeles,elite,true,21.88,AS22552,eSited Solutions,11369.78,1797722196.570972
-socks5,172.80.125.107,20122,United States,US,Los Angeles,elite,true,14.86,AS22552,eSited Solutions,2439.17,1797722196.5520377
-socks5,69.87.202.5,20002,United States,US,Los Angeles,elite,true,17.79,AS22552,eSited Solutions,12813.59,1797722196.5250788
-socks5,72.194.42.131,4145,United States,US,Pensacola,elite,true,65.49,AS22773,Cox Communications Inc.,3650.67,1797722196.2666187
-socks5,69.87.200.104,20087,United States,US,Los Angeles,elite,true,18.48,AS22552,eSited Solutions,5185.8,1797722196.2402987
-socks5,184.185.2.12,4145,United States,US,Pensacola,elite,true,99.62,AS22773,Cox Communications Inc.,5324.05,1797722195.9377887
-socks5,206.220.175.2,4145,United States,US,Los Angeles,elite,true,53.25,AS46562,Performive LLC,1003.76,1797722195.89307
-socks5,199.66.183.226,4145,United States,US,Hampton,elite,true,99.59,AS20081,NET2ATLANTA.COM LLC,906.26,1797722195.8905842
-socks5,144.168.111.211,20024,United States,US,Los Angeles,elite,true,14.34,AS22552,eSited Solutions,9060.71,1797722195.478295
-socks5,69.87.200.108,20163,United States,US,Los Angeles,elite,true,11.24,AS22552,eSited Solutions,4321.66,1797722195.3948488
-socks5,98.181.137.80,4145,United States,US,Henderson,elite,true,63.95,AS22773,Cox Communications Inc.,1366.82,1797722195.1799653
-socks5,144.168.111.216,20159,United States,US,Los Angeles,elite,true,17.48,AS22552,eSited Solutions,3844.61,1797722195.0058777
-socks5,104.221.130.90,20148,United States,US,Los Angeles,elite,true,15.16,AS22552,eSited Solutions,14660.73,1797722194.9780066
-socks5,104.222.242.130,20147,United States,US,Los Angeles,elite,true,13.79,AS22552,eSited Solutions,7185.03,1797722194.9241035
-socks5,69.87.202.9,20136,United States,US,Los Angeles,elite,true,13.52,AS22552,eSited Solutions,14975.43,1797722194.6534932
-socks5,69.87.202.5,20083,United States,US,Los Angeles,elite,true,14.32,AS22552,eSited Solutions,11743.01,1797722194.6204262
-socks5,144.168.111.215,20183,United States,US,Los Angeles,elite,true,13.09,AS22552,eSited Solutions,11937.1,1797722194.464808
-socks5,172.80.122.52,20081,United States,US,Los Angeles,elite,true,12.81,AS22552,eSited Solutions,5395.5,1797722194.389098
-socks5,104.222.239.114,20002,United States,US,Los Angeles,elite,true,14.29,AS22552,eSited Solutions,11429.49,1797722194.356378
-socks5,69.87.202.13,20155,United States,US,Los Angeles,elite,true,14.02,AS22552,eSited Solutions,5717.77,1797722194.0201569
-socks5,198.199.86.11,1080,United States,US,North Bergen,elite,true,49.72,AS14061,"DigitalOcean, LLC",348.99,1797722193.6536937
-socks5,104.221.130.90,20147,United States,US,Los Angeles,elite,true,16.39,AS22552,eSited Solutions,8313.09,1797722193.5201733
-socks5,142.54.231.38,4145,United States,US,Los Angeles,elite,true,51.96,AS46562,Performive LLC,995.87,1797722193.3826814
-socks5,69.87.202.4,20034,United States,US,Los Angeles,elite,true,14.76,AS22552,eSited Solutions,14719.37,1797722193.2761805
-socks5,62.204.35.81,1080,United States,US,Atlanta,elite,true,69.23,AS62005,BlueVPS OU,5667.49,1797722193.164118
-http,23.95.91.167,80,United States,US,Marietta,elite,false,74.3,AS36352,HostPapa,323.56,1797722193.069442
-socks5,104.222.245.104,20159,United States,US,Los Angeles,elite,true,25.49,AS22552,eSited Solutions,8261.53,1797722192.440699
-socks5,144.168.118.5,20191,United States,US,Los Angeles,elite,true,13.74,AS22552,eSited Solutions,13671.87,1797722192.37535
-socks5,144.168.118.5,20089,United States,US,Los Angeles,elite,true,19.16,AS22552,eSited Solutions,6382.68,1797722192.3444448
-socks5,144.168.111.215,20201,United States,US,Los Angeles,elite,true,15.58,AS22552,eSited Solutions,7040.56,1797722192.0161114
-socks5,172.80.122.52,20112,United States,US,Los Angeles,elite,true,18.45,AS22552,eSited Solutions,12183.66,1797722191.8560903
-socks5,172.80.117.43,20020,United States,US,Los Angeles,elite,true,15.6,AS22552,eSited Solutions,7228.13,1797722191.5842218
-socks5,144.168.118.8,20028,United States,US,Los Angeles,elite,true,15.94,AS22552,eSited Solutions,9575.22,1797722191.3047764
-socks5,104.222.242.139,20043,United States,US,Los Angeles,elite,true,19.46,AS22552,eSited Solutions,13787.19,1797722190.2200942
-socks5,98.170.57.231,4145,United States,US,Atlanta,elite,true,69.52,AS22773,Cox Communications Inc.,1360.61,1797722190.2174802
-socks5,144.168.111.211,20126,United States,US,Los Angeles,elite,true,16.86,AS22552,eSited Solutions,7395.26,1797722190.148154
-socks5,144.168.118.11,20180,United States,US,Los Angeles,elite,true,20.05,AS22552,eSited Solutions,8021.28,1797722189.568115
-socks5,144.168.125.135,20183,United States,US,Los Angeles,elite,true,18.18,AS22552,eSited Solutions,7284.45,1797722189.4920776
-socks5,98.170.57.249,4145,United States,US,Atlanta,elite,true,69.41,AS22773,Cox Communications Inc.,1103.96,1797722189.0330627
-http,64.188.29.191,8080,United States,US,Los Angeles,elite,false,99.84,AS36352,HostPapa,298.45,1797722189.0164273
-socks5,104.222.242.131,20048,United States,US,Los Angeles,elite,true,16.57,AS22552,eSited Solutions,10276.82,1797722188.4826622
-socks5,184.181.217.201,4145,United States,US,Pensacola,elite,true,73.79,AS22773,Cox Communications Inc.,2444.36,1797722188.2194386
-socks5,172.80.117.43,20024,United States,US,Los Angeles,elite,true,17.02,AS22552,eSited Solutions,10527.77,1797722188.1945405
-socks5,104.222.242.136,20180,United States,US,Los Angeles,elite,true,16.06,AS22552,eSited Solutions,10655.02,1797722188.0651984
-http,47.89.159.212,137,United States,US,Charlottesville,elite,false,1.22,AS45102,Alibaba.com LLC,5535.52,1797722187.9375505
-http,151.243.153.157,8118,United States,US,Seattle,elite,true,37.1,AS400506,Black Apple,646.41,1797722187.8109233
-socks5,192.252.211.197,14921,United States,US,Atlanta,elite,true,56.47,AS46562,Performive LLC,888.23,1797722187.5657384
-socks5,172.80.122.55,20193,United States,US,Los Angeles,elite,true,16.07,AS22552,eSited Solutions,10249.37,1797722187.412066
-socks5,104.222.242.132,20043,United States,US,Los Angeles,elite,true,34.59,AS22552,eSited Solutions,8687.27,1797722187.3440452
-socks5,144.168.111.215,20089,United States,US,Los Angeles,elite,true,17.0,AS22552,eSited Solutions,12576.41,1797722187.0838985
-socks5,199.66.182.232,4145,United States,US,Hampton,elite,true,99.22,AS20081,NET2ATLANTA.COM LLC,930.01,1797722186.8920314
-socks5,47.85.9.228,10800,United States,US,Charlottesville,elite,true,75.66,AS45102,Alibaba.com LLC,5511.25,1797722186.8828423
-socks5,72.205.0.93,4145,United States,US,Las Vegas,elite,true,63.85,AS22773,Cox Communications Inc.,2253.91,1797722186.829495
-http,138.2.217.100,8888,United States,US,Ashburn,elite,true,76.89,AS31898,Oracle Corporation,3254.6,1797722186.687127
-socks5,149.248.18.106,1080,United States,US,Los Angeles,elite,true,81.9,AS20473,The Constant Company,9504.41,1797722186.5605268
-http,23.185.192.66,8181,United States,US,Frankfort,transparent,false,24.43,AS53989,"Swayzee Telephone Company, Inc.",7592.54,1797722186.2967575
-socks5,104.222.242.137,20063,United States,US,Los Angeles,elite,true,15.28,AS22552,eSited Solutions,13018.24,1797722186.0404427
-socks5,144.168.118.11,20079,United States,US,Los Angeles,elite,true,15.99,AS22552,eSited Solutions,19205.12,1797722186.016493
-socks5,72.206.74.126,4145,United States,US,Reston,elite,true,68.69,AS22773,Cox Communications Inc.,2847.69,1797722185.7711644
-socks5,104.222.245.109,20043,United States,US,Los Angeles,elite,true,27.1,AS22552,eSited Solutions,13831.74,1797722185.6908498
-socks5,144.168.118.5,20090,United States,US,Los Angeles,elite,true,18.79,AS22552,eSited Solutions,6820.32,1797722185.6759179
-socks5,144.168.118.8,20193,United States,US,Los Angeles,elite,true,23.49,AS22552,eSited Solutions,10161.95,1797722185.617633
-http,47.89.159.212,3128,United States,US,Charlottesville,elite,false,1.2,AS45102,Alibaba.com LLC,7951.24,1797722185.5817828
-socks5,172.80.122.50,20049,United States,US,Los Angeles,elite,true,14.09,AS22552,eSited Solutions,11039.37,1797722184.7000875
-socks5,199.102.105.242,4145,United States,US,Beverly Hills,elite,true,52.0,AS46562,Performive LLC,997.15,1797722184.029259
-socks5,98.188.47.132,4145,United States,US,Pensacola,elite,true,69.31,AS22773,Cox Communications Inc.,1066.61,1797722183.5164113
-http,107.191.40.150,2011,United States,US,Piscataway,transparent,true,43.94,AS20473,The Constant Company,3203.87,1797722183.1655035
-socks5,72.195.34.60,27391,United States,US,Irvine,elite,true,63.88,AS22773,Cox Communications Inc.,4568.86,1797722182.9618776
-socks5,144.168.125.131,20184,United States,US,Los Angeles,elite,true,13.53,AS22552,eSited Solutions,12818.06,1797722182.5321848
-socks5,184.178.172.26,4145,United States,US,Roanoke,elite,true,73.82,AS22773,Cox Communications Inc.,2031.31,1797722182.4689498
 socks4,132.148.81.150,45605,United States,US,Tempe,elite,true,8.44,AS398101,"GoDaddy.com, LLC",777.96,1797722182.3929467
-http,47.89.159.212,8443,United States,US,Charlottesville,elite,false,1.23,AS45102,Alibaba.com LLC,12139.83,1797722181.3764071
-socks5,69.87.204.50,20000,United States,US,Los Angeles,elite,true,11.91,AS22552,eSited Solutions,13963.23,1797722180.5947158
-socks5,174.75.211.193,4145,United States,US,Pensacola,elite,true,63.9,AS22773,Cox Communications Inc.,2894.69,1797722180.576468
-http,20.98.234.24,8080,United States,US,Boydton,elite,true,97.95,AS8075,Microsoft Corporation,234.46,1797722180.4807854
-http,47.89.159.212,6379,United States,US,Charlottesville,elite,false,1.28,AS45102,Alibaba.com LLC,13387.36,1797722180.1171787
-socks5,69.87.200.104,20128,United States,US,Los Angeles,elite,true,13.53,AS22552,eSited Solutions,15791.1,1797722180.0880466
-socks5,172.80.122.52,20142,United States,US,Los Angeles,elite,true,15.88,AS22552,eSited Solutions,13373.69,1797722179.9718008
-socks5,172.80.122.52,20100,United States,US,Los Angeles,elite,true,14.37,AS22552,eSited Solutions,11338.34,1797722179.736076
-socks5,69.87.202.5,20067,United States,US,Los Angeles,elite,true,24.32,AS22552,eSited Solutions,11466.1,1797722179.660086
-socks5,199.116.112.6,4145,United States,US,Atlanta,elite,true,56.42,AS46562,Total Server Solutions L.L.C.,891.63,1797722179.6536214
-socks5,72.207.109.5,4145,United States,US,Pensacola,elite,true,69.41,AS22773,Cox Communications Inc.,2539.87,1797722178.967043
-socks5,141.148.65.110,1081,United States,US,Ashburn,elite,true,19.93,AS31898,Oracle Corporation,8814.13,1797722178.9163253
-socks5,67.204.153.223,1080,United States,US,Bend,elite,true,28.77,AS4181,TDS TELECOM,4457.56,1797722178.7761178
-socks5,104.222.242.134,20990,United States,US,Los Angeles,elite,true,16.21,AS22552,eSited Solutions,18526.13,1797722178.6982794
-socks5,184.181.217.194,4145,United States,US,Pensacola,elite,true,74.43,AS22773,Cox Communications Inc.,8376.17,1797722178.5589516
-socks5,72.195.34.42,4145,United States,US,Irvine,elite,true,63.02,AS22773,Cox Communications Inc.,1160.66,1797722178.3486457
-socks5,132.148.81.150,45605,United States,US,Tempe,elite,true,9.0,AS398101,"GoDaddy.com, LLC",965.34,1797722178.2492347
-socks5,184.181.217.220,4145,United States,US,Pensacola,elite,true,74.21,AS22773,Cox Communications Inc.,1127.13,1797722178.152012
-http,107.6.73.192,3128,United States,US,Santa Clara,elite,false,41.02,AS32475,Internap Holding LLC,14536.58,1797722177.9897063
-socks5,68.71.240.210,4145,United States,US,Beverly Hills,elite,true,52.06,AS46562,Total Server Solutions L.L.C.,1009.97,1797722177.833557
-http,199.21.78.35,3128,United States,US,Dallas,elite,true,42.76,AS32475,Internap Holding LLC,15340.54,1797722177.8242223
-http,66.210.33.34,8080,United States,US,Fort Walton Beach,transparent,false,8.69,AS22773,Cox Communications Inc.,5474.63,1797722177.7087746
-socks5,184.182.240.211,4145,United States,US,Phoenix,elite,true,99.58,AS22773,Cox Communications Inc.,10121.66,1797722177.33509
-socks5,172.80.122.52,20124,United States,US,Los Angeles,elite,true,18.64,AS22552,eSited Solutions,15948.15,1797722176.1656134
-socks5,72.195.34.58,4145,United States,US,Irvine,elite,true,63.76,AS22773,Cox Communications Inc.,2314.85,1797722174.9360735
-socks5,104.222.245.106,20127,United States,US,Los Angeles,elite,true,15.09,AS22552,eSited Solutions,17522.54,1797722174.8484313
-socks5,107.181.168.145,4145,United States,US,Los Angeles,elite,true,51.78,AS46562,Performive LLC,1010.1,1797722173.8280761
-socks4,167.99.3.26,5702,United States,US,North Bergen,elite,true,4.35,AS14061,"DigitalOcean, LLC",4051.86,1797722173.7904067
-socks5,72.207.33.64,4145,United States,US,San Diego,elite,true,69.47,AS22773,Cox Communications Inc.,1121.5,1797722173.3787029
-http,159.65.230.46,8888,United States,US,North Bergen,elite,false,63.57,AS14061,"DigitalOcean, LLC",189.95,1797722173.1379032
-socks5,72.195.101.99,4145,United States,US,Irvine,elite,true,63.89,AS22773,Cox Communications Inc.,2196.45,1797722172.5661185
-socks5,172.80.122.50,20201,United States,US,Los Angeles,elite,true,20.07,AS22552,eSited Solutions,26306.91,1797722172.5100458
-socks5,184.178.172.11,4145,United States,US,Roanoke,elite,true,74.5,AS22773,Cox Communications Inc.,1271.48,1797722171.6506844
-socks5,104.222.242.132,20193,United States,US,Los Angeles,elite,true,34.37,AS22552,eSited Solutions,11514.76,1797722171.0386512
-http,34.122.187.196,80,United States,US,Council Bluffs,elite,false,43.38,AS396982,Google LLC,2157.64,1797722170.2401254
-socks5,47.85.37.60,1080,United States,US,Charlottesville,elite,true,37.08,AS45102,Alibaba.com LLC,1455.15,1797722170.009627
-socks5,216.68.128.121,4145,United States,US,Cincinnati,elite,true,99.54,AS6181,Cincinnati Bell Telephone Company LLC,2750.36,1797722169.6124988
-http,40.113.234.46,8080,United States,US,Des Moines,transparent,false,6.07,AS8075,Microsoft Corporation,10612.13,1797722167.6886914
-socks5,192.111.129.145,16894,United States,US,Atlanta,elite,true,56.47,AS46562,Performive LLC,919.86,1797722166.0297432
-socks5,174.77.111.198,49547,United States,US,Pensacola,elite,true,69.32,AS22773,Cox Communications Inc.,1281.81,1797722164.133621
-socks5,69.87.200.101,20020,United States,US,Los Angeles,elite,true,20.23,AS22552,eSited Solutions,10976.32,1797722163.1711738
-socks5,45.61.188.134,44499,United States,US,Miami,elite,true,94.15,AS53667,FranTech Solutions,1376.9,1797722162.9990923
-http,47.89.184.18,3128,United States,US,Charlottesville,elite,true,85.7,AS45102,Alibaba.com LLC,206.17,1797722162.9564793
-socks5,184.178.172.17,4145,United States,US,Roanoke,elite,true,74.42,AS22773,Cox Communications Inc.,8670.01,1797722162.8092017
-socks5,72.194.42.156,4145,United States,US,Pensacola,elite,true,65.71,AS22773,Cox Communications Inc.,2744.22,1797722162.304323
 socks4,72.205.0.67,4145,United States,US,Las Vegas,elite,true,59.34,AS22773,Cox Communications Inc.,3321.75,1797722161.844317
-http,192.73.243.65,3128,United States,US,Miami,transparent,false,14.47,AS36236,"NetActuate, Inc",18907.84,1797722161.2800064
-socks5,184.178.172.5,15303,United States,US,Roanoke,elite,true,74.37,AS22773,Cox Communications Inc.,1030.13,1797722160.4431207
-socks5,66.42.224.229,41679,United States,US,Cincinnati,elite,true,99.55,AS6181,Cincinnati Bell Telephone Company LLC,8312.98,1797722159.8213468
-socks5,5.78.181.0,9052,United States,US,Hillsboro,elite,true,56.45,AS212317,Hetzner Online GmbH,12378.17,1797722159.1169949
-socks5,184.178.172.14,4145,United States,US,Roanoke,elite,true,74.41,AS22773,Cox Communications Inc.,8642.2,1797722157.5318305
-http,167.71.245.33,3128,United States,US,Clifton,elite,true,10.79,AS14061,"DigitalOcean, LLC",11560.52,1797722157.3345358
-socks5,72.49.49.11,31034,United States,US,Fort Thomas,elite,true,99.59,AS6181,Fuse Internet Access,2098.55,1797722156.9898376
-socks5,216.105.130.131,4145,United States,US,Pelzer,elite,true,99.01,AS20081,NET2ATLANTA.COM LLC,927.81,1797722156.896202
-socks5,184.178.172.13,15311,United States,US,Roanoke,elite,true,74.47,AS22773,Cox Communications Inc.,1227.92,1797722156.2921224
-socks5,70.166.167.38,57728,United States,US,Pensacola,elite,true,69.28,AS22773,Cox Communications Inc.,4007.98,1797722156.0937648
-socks5,184.181.217.206,4145,United States,US,Pensacola,elite,true,74.4,AS22773,Cox Communications Inc.,8413.1,1797722155.6560223
-socks5,98.191.0.47,4145,United States,US,Roanoke,elite,true,69.34,AS22773,Cox Communications,1228.24,1797722154.7039342
-socks5,142.54.226.214,4145,United States,US,Beverly Hills,elite,true,52.0,AS46562,Performive LLC,997.76,1797722154.356755
-socks5,192.111.138.29,4145,United States,US,Atlanta,elite,true,56.39,AS46562,Performive LLC,901.39,1797722153.9343886
-socks5,174.77.111.197,4145,United States,US,Pensacola,elite,true,69.38,AS22773,Cox Communications Inc.,1216.49,1797722153.754057
-socks5,208.102.51.6,58208,United States,US,Alexandria,elite,true,99.48,AS6181,Fuse Internet Access,1007.42,1797722153.5708435
-socks5,167.99.3.26,5202,United States,US,North Bergen,elite,true,2.39,AS14061,"DigitalOcean, LLC",2230.9,1797722153.2278671
-socks5,69.61.200.104,36181,United States,US,Cincinnati,elite,true,99.68,AS6181,Fuse Internet Access,2033.74,1797722151.6933894
-socks5,24.249.199.4,4145,United States,US,San Diego,elite,true,63.82,AS22773,Cox Communications Inc.,7922.4,1797722151.6005006
-socks5,72.195.114.184,4145,United States,US,Irvine,elite,true,63.83,AS22773,Cox Communications Inc.,1239.15,1797722151.414156
-socks5,98.178.72.21,10919,United States,US,Pensacola,elite,true,69.35,AS22773,Cox Communications Inc.,1172.02,1797722151.126881
-socks5,144.168.115.219,20201,United States,US,Los Angeles,elite,true,14.32,AS22552,eSited Solutions,13030.76,1797722150.3179731
-socks5,144.168.118.11,20021,United States,US,Los Angeles,elite,true,13.53,AS22552,eSited Solutions,19551.16,1797722148.7526217
-http,167.99.3.26,5666,United States,US,North Bergen,elite,false,1.98,AS14061,"DigitalOcean, LLC",5122.88,1797722147.9321234
-socks5,72.195.34.41,4145,United States,US,Irvine,elite,true,63.21,AS22773,Cox Communications Inc.,1289.97,1797722146.4817598
-socks5,192.252.216.81,4145,United States,US,Atlanta,elite,true,56.37,AS46562,Performive LLC,904.29,1797722144.9867852
-http,137.66.1.45,80,United States,US,Gunnison,transparent,false,98.12,AS40509,"Fly.io, Inc.",1256.54,1797722144.5030794
-socks5,104.222.245.104,20124,United States,US,Los Angeles,elite,true,40.39,AS22552,eSited Solutions,18092.43,1797722144.1680245
-socks5,184.178.172.25,15291,United States,US,Roanoke,elite,true,74.36,AS22773,Cox Communications Inc.,2097.06,1797722142.8338509
-socks5,72.195.34.59,4145,United States,US,Irvine,elite,true,63.67,AS22773,Cox Communications Inc.,1446.92,1797722142.7619765
-http,156.233.231.38,3128,United States,US,Los Angeles,transparent,false,18.08,AS401701,cognetcloud INC,9916.12,1797722141.4261992
-socks5,67.201.59.70,4145,United States,US,El Segundo,elite,true,51.82,AS46562,PacketExchange,992.1,1797722141.0020978
-socks5,98.178.72.30,4145,United States,US,Pensacola,elite,true,69.45,AS22773,Cox Communications Inc.,4374.19,1797722140.683132
-http,70.63.90.245,8080,United States,US,Wilmington,transparent,false,10.78,AS11426,Spectrum,5363.61,1797722140.6209629
-http,47.85.161.37,3128,United States,US,Charlottesville,elite,false,99.68,AS45102,Alibaba.com LLC,553.29,1797722140.271605
-socks4,167.99.3.26,5657,United States,US,North Bergen,elite,true,2.55,AS14061,"DigitalOcean, LLC",3285.55,1797722138.3549173
-socks5,68.1.210.163,4145,United States,US,San Diego,elite,true,63.82,AS22773,Cox Communications Inc.,4438.38,1797722136.5443535
-socks5,192.252.214.17,4145,United States,US,Atlanta,elite,true,56.37,AS46562,Performive LLC,892.76,1797722135.5363767
-socks4,167.99.3.26,5766,United States,US,North Bergen,elite,true,3.04,AS14061,"DigitalOcean, LLC",3215.66,1797722135.5327046
-socks5,69.87.202.3,20002,United States,US,Los Angeles,elite,true,14.53,AS22552,eSited Solutions,7364.2,1797722131.4571187
-http,138.68.235.51,80,United States,US,Santa Clara,elite,false,34.13,AS14061,"DigitalOcean, LLC",10120.43,1797722131.2919693
-socks5,69.87.202.5,20144,United States,US,Los Angeles,elite,true,17.82,AS22552,eSited Solutions,8935.0,1797722130.997549
 socks4,20.83.154.79,7070,United States,US,Boydton,elite,true,11.13,AS8075,Microsoft Corporation,472.7,1797722129.4768314
-socks5,144.168.125.131,20118,United States,US,Los Angeles,elite,true,15.59,AS22552,eSited Solutions,26637.78,1797722128.824151
-socks5,69.87.204.50,20038,United States,US,Los Angeles,elite,true,20.37,AS22552,eSited Solutions,4972.04,1797722128.4760275
-socks5,70.116.217.242,1080,United States,US,San Antonio,elite,true,29.95,AS11427,Charter Communications,2024.33,1797722125.3316836
-http,167.99.236.14,80,United States,US,North Bergen,elite,false,36.31,AS14061,"DigitalOcean, LLC",2596.52,1797722125.2823348
-http,199.21.78.38,3128,United States,US,Dallas,elite,true,42.39,AS32475,Internap Holding LLC,10007.82,1797722125.2462316
-socks5,199.229.254.129,4145,United States,US,Atlanta,elite,true,56.32,AS46562,Performive LLC,917.41,1797722124.974658
-socks5,144.168.111.215,20049,United States,US,Los Angeles,elite,true,11.94,AS22552,eSited Solutions,9043.85,1797722124.3652442
-socks5,47.251.87.74,55443,United States,US,Minkler,elite,true,1.45,AS45102,Alibaba Cloud LLC,6302.46,1797722124.1195202
-socks5,98.175.31.195,4145,United States,US,Norfolk,elite,true,63.82,AS22773,Cox Communications Inc.,8935.13,1797722122.9280841
-http,154.12.231.32,80,United States,US,St Louis,elite,true,50.92,AS40021,Contabo Inc,12271.41,1797722121.0840166
-socks5,144.168.125.135,20147,United States,US,Los Angeles,elite,true,18.9,AS22552,eSited Solutions,5976.7,1797722118.6002257
-http,204.13.153.61,8080,United States,US,Santa Clarita,elite,true,41.72,AS35916,Multacom Corporation,347.47,1797722117.1152556
-socks4,47.252.11.233,6379,United States,US,Charlottesville,elite,true,1.75,AS45102,Alibaba Cloud LLC,3208.25,1797722117.1040118
-socks5,69.87.200.101,20111,United States,US,Los Angeles,elite,true,20.25,AS22552,eSited Solutions,6339.77,1797722117.0743608
-socks5,144.168.115.215,20030,United States,US,Los Angeles,elite,true,16.07,AS22552,eSited Solutions,9316.35,1797722115.6127772
-socks4,47.251.73.54,8123,United States,US,Minkler,elite,true,2.05,AS45102,Alibaba Cloud LLC,3298.7,1797722115.1527274
-socks5,144.168.118.8,20005,United States,US,Los Angeles,elite,true,20.95,AS22552,eSited Solutions,9985.15,1797722114.1013913
-socks4,47.254.36.213,8000,United States,US,Minkler,elite,true,1.51,AS45102,Alibaba Cloud LLC,10720.07,1797722113.4133136
-http,162.243.85.209,3128,United States,US,Secaucus,elite,false,18.16,AS14061,"DigitalOcean, LLC",10915.18,1797722113.1509643
-socks5,149.248.18.106,1081,United States,US,Los Angeles,elite,true,84.07,AS20473,The Constant Company,14021.89,1797722113.022248
-socks5,104.222.239.115,20006,United States,US,Los Angeles,elite,true,17.8,AS22552,eSited Solutions,10561.43,1797722112.9962313
-socks5,47.251.87.74,8081,United States,US,Minkler,elite,true,1.47,AS45102,Alibaba Cloud LLC,6308.12,1797722112.4820406
-socks5,172.80.122.52,20193,United States,US,Los Angeles,elite,true,15.83,AS22552,eSited Solutions,9079.4,1797722111.5968459
-socks5,172.80.117.44,20062,United States,US,Los Angeles,elite,true,14.13,AS22552,eSited Solutions,3019.11,1797722110.2899492
-http,167.99.3.26,5786,United States,US,North Bergen,elite,false,2.39,AS14061,"DigitalOcean, LLC",2339.83,1797722109.6463087
-socks5,172.80.117.43,20167,United States,US,Los Angeles,elite,true,14.41,AS22552,eSited Solutions,3976.04,1797722109.3921812
-http,204.13.153.61,80,United States,US,Santa Clarita,elite,false,48.85,AS35916,Multacom Corporation,325.92,1797722109.3842044
-socks5,69.87.200.101,20189,United States,US,Los Angeles,elite,true,32.3,AS22552,eSited Solutions,15843.78,1797722108.8482397
-socks5,104.222.242.139,20014,United States,US,Los Angeles,elite,true,12.19,AS22552,eSited Solutions,13550.3,1797722106.680246
-socks5,104.222.239.115,20118,United States,US,Los Angeles,elite,true,14.77,AS22552,eSited Solutions,6929.0,1797722105.3710887
-socks5,104.222.245.104,20122,United States,US,Los Angeles,elite,true,29.16,AS22552,eSited Solutions,19625.1,1797722105.0440905
-socks5,172.80.122.54,20211,United States,US,Los Angeles,elite,true,12.08,AS22552,eSited Solutions,15106.53,1797722104.8845527
-http,97.76.251.138,8080,United States,US,Pinellas Park,transparent,false,8.8,AS33363,Spectrum,5753.16,1797722104.2739947
-socks5,144.168.125.131,20207,United States,US,Los Angeles,elite,true,12.92,AS22552,eSited Solutions,5043.02,1797722103.294903
-socks5,104.222.242.131,20083,United States,US,Los Angeles,elite,true,14.67,AS22552,eSited Solutions,2133.45,1797722103.079132
-socks5,104.222.239.121,20054,United States,US,Los Angeles,elite,true,14.43,AS22552,eSited Solutions,5174.64,1797722100.8389897
-socks5,144.168.125.131,20013,United States,US,Los Angeles,elite,true,14.0,AS22552,eSited Solutions,11286.64,1797722100.1923652
-socks5,69.87.202.3,20123,United States,US,Los Angeles,elite,true,15.4,AS22552,eSited Solutions,2855.4,1797722096.3442945
-socks5,172.80.122.55,20022,United States,US,Los Angeles,elite,true,14.72,AS22552,eSited Solutions,2719.93,1797722095.574444
-socks5,104.222.242.131,20081,United States,US,Los Angeles,elite,true,16.54,AS22552,eSited Solutions,4841.09,1797722093.454038
-http,40.160.36.112,999,United States,US,Reston,transparent,false,28.26,AS16276,OVH SAS,3533.74,1797722093.1863875
-socks5,67.210.146.50,11080,United States,US,Princeton,elite,true,40.22,AS17306,"JAB Wireless, INC.",918.3,1797722093.0160344
-socks5,144.168.118.5,20133,United States,US,Los Angeles,elite,true,20.28,AS22552,eSited Solutions,4926.46,1797722092.4277024
 socks4,167.99.3.26,5105,United States,US,North Bergen,elite,true,2.72,AS14061,"DigitalOcean, LLC",1073.17,1797722091.1417184
 socks4,167.99.3.26,5921,United States,US,North Bergen,elite,true,2.38,AS14061,"DigitalOcean, LLC",2201.49,1797722089.5369637
-socks5,144.168.115.219,20058,United States,US,Los Angeles,elite,true,16.87,AS22552,eSited Solutions,1614.03,1797722087.0943353
-socks5,104.222.239.121,20073,United States,US,Los Angeles,elite,true,26.67,AS22552,eSited Solutions,2840.04,1797722086.0841548
-socks5,172.80.122.50,20097,United States,US,Los Angeles,elite,true,20.45,AS22552,eSited Solutions,6915.27,1797722085.4165084
-http,75.109.189.86,8080,United States,US,Nacogdoches,transparent,true,16.48,AS19108,Suddenlink Communications,10475.55,1797722084.051607
-socks5,104.222.245.104,20056,United States,US,Los Angeles,elite,true,15.28,AS22552,eSited Solutions,5816.47,1797722081.2946205
-socks5,144.168.118.11,20098,United States,US,Los Angeles,elite,true,16.34,AS22552,eSited Solutions,14149.08,1797722081.1960335
-http,167.172.250.185,999,United States,US,Clifton,transparent,false,26.07,AS14061,"DigitalOcean, LLC",8257.39,1797722080.7927442
-socks5,104.221.130.94,20155,United States,US,Los Angeles,elite,true,14.56,AS22552,eSited Solutions,10881.13,1797722080.522514
-socks5,104.222.239.115,20047,United States,US,Los Angeles,elite,true,18.78,AS22552,eSited Solutions,7873.85,1797722077.684281
-socks5,104.222.247.152,20119,United States,US,Los Angeles,elite,true,13.12,AS22552,eSited Solutions,9354.32,1797722077.1904473
-socks5,69.87.200.104,20152,United States,US,Los Angeles,elite,true,14.2,AS22552,eSited Solutions,9482.89,1797722077.0801396
-socks5,104.222.239.115,20141,United States,US,Los Angeles,elite,true,14.98,AS22552,eSited Solutions,20274.09,1797722076.1810274
-socks5,69.87.204.55,20021,United States,US,Los Angeles,elite,true,25.21,AS22552,eSited Solutions,11562.86,1797722073.392311
-socks5,144.168.118.5,20167,United States,US,Los Angeles,elite,true,17.45,AS22552,eSited Solutions,13635.76,1797722072.020619
-http,143.198.135.176,80,United States,US,Santa Clara,elite,false,54.49,AS14061,"DigitalOcean, LLC",9713.38,1797722071.669926
-http,67.43.112.129,8080,United States,US,Russellville,transparent,false,19.32,AS22926,"Wisper ISP, Inc.",2443.61,1797722070.1077251
 socks4,72.195.101.99,4145,United States,US,Irvine,elite,true,38.74,AS22773,Cox Communications Inc.,1185.51,1797722065.4788568
 socks4,34.215.163.194,10802,United States,US,Boardman,elite,true,20.0,AS16509,"Amazon.com, Inc.",1605.28,1797722052.2892666
 socks4,47.85.37.60,1080,United States,US,Charlottesville,elite,true,41.63,AS45102,Alibaba.com LLC,4320.95,1797722042.6216998
@@ -293,79 +453,53 @@ socks4,74.119.147.209,4145,United States,US,Atlanta,elite,true,36.97,AS46562,Tot
 socks4,167.99.3.26,5928,United States,US,North Bergen,elite,true,2.59,AS14061,"DigitalOcean, LLC",2412.85,1797722034.3151906
 socks4,98.188.47.132,4145,United States,US,Pensacola,elite,true,44.45,AS22773,Cox Communications Inc.,1053.62,1797722016.6375031
 socks4,72.207.109.5,4145,United States,US,Pensacola,elite,true,65.28,AS22773,Cox Communications Inc.,1230.92,1797721992.9418395
-socks4,167.99.3.26,6972,United States,US,North Bergen,elite,true,2.28,AS14061,"DigitalOcean, LLC",1629.08,1797721976.1303434
 socks4,167.99.3.26,6465,United States,US,North Bergen,elite,true,2.27,AS14061,"DigitalOcean, LLC",2568.34,1797721971.009664
 socks4,167.99.3.26,6096,United States,US,North Bergen,elite,true,2.18,AS14061,"DigitalOcean, LLC",2333.23,1797721964.6036334
-socks4,167.99.3.26,5600,United States,US,North Bergen,elite,true,2.41,AS14061,"DigitalOcean, LLC",2096.39,1797721957.919671
 socks4,167.99.3.26,5015,United States,US,North Bergen,elite,true,2.44,AS14061,"DigitalOcean, LLC",1983.16,1797721920.8489923
 socks4,72.195.114.184,4145,United States,US,Irvine,elite,true,41.85,AS22773,Cox Communications Inc.,1352.73,1797721917.0872843
 socks4,167.99.3.26,5011,United States,US,North Bergen,elite,true,3.03,AS14061,"DigitalOcean, LLC",1966.12,1797721915.430755
-socks4,167.99.3.26,5831,United States,US,North Bergen,elite,true,2.81,AS14061,"DigitalOcean, LLC",2331.14,1797721895.7098308
 socks4,167.99.3.26,5566,United States,US,North Bergen,elite,true,2.31,AS14061,"DigitalOcean, LLC",2552.37,1797721840.0720105
 socks4,72.207.33.64,4145,United States,US,San Diego,elite,true,65.31,AS22773,Cox Communications Inc.,1538.35,1797721838.259053
 socks4,167.99.3.26,5697,United States,US,North Bergen,elite,true,2.69,AS14061,"DigitalOcean, LLC",2395.36,1797721794.4858024
 socks4,167.99.3.26,6281,United States,US,North Bergen,elite,true,2.32,AS14061,"DigitalOcean, LLC",1375.16,1797721785.1507354
-socks4,167.99.3.26,6607,United States,US,North Bergen,elite,true,3.14,AS14061,"DigitalOcean, LLC",3390.66,1797721742.8933465
 socks4,184.181.217.194,4145,United States,US,Pensacola,elite,true,55.14,AS22773,Cox Communications Inc.,1091.35,1797721719.8251114
 socks4,72.195.34.59,4145,United States,US,Irvine,elite,true,59.32,AS22773,Cox Communications Inc.,2783.9,1797721678.9198644
-socks4,167.99.3.26,5867,United States,US,North Bergen,elite,true,2.34,AS14061,"DigitalOcean, LLC",3737.21,1797721670.3548696
 socks4,152.70.156.142,1080,United States,US,Phoenix,elite,true,22.83,AS31898,Oracle Corporation,2365.11,1797721651.716434
-socks4,167.99.3.26,5301,United States,US,North Bergen,elite,true,2.94,AS14061,"DigitalOcean, LLC",1820.6,1797721629.2711196
 socks4,184.181.217.201,4145,United States,US,Pensacola,elite,true,58.14,AS22773,Cox Communications Inc.,3594.11,1797721623.153915
-socks4,167.99.3.26,5740,United States,US,North Bergen,elite,true,3.04,AS14061,"DigitalOcean, LLC",3630.93,1797721619.1198328
 socks4,5.78.181.0,9052,United States,US,Hillsboro,elite,true,39.57,AS212317,Hetzner Online GmbH,1775.19,1797721529.5851116
 socks4,167.99.3.26,5666,United States,US,North Bergen,elite,true,2.42,AS14061,"DigitalOcean, LLC",3202.07,1797721517.8783062
 socks4,98.188.47.150,4145,United States,US,Pensacola,elite,true,46.52,AS22773,Cox Communications Inc.,1004.49,1797721516.6411064
 socks4,167.99.3.26,5880,United States,US,North Bergen,elite,true,2.63,AS14061,"DigitalOcean, LLC",3410.84,1797721506.6921887
-socks4,47.251.87.199,1234,United States,US,Minkler,elite,true,1.52,AS45102,Alibaba Cloud LLC,8035.24,1797721459.5238473
 socks4,167.99.3.26,6205,United States,US,North Bergen,elite,true,2.51,AS14061,"DigitalOcean, LLC",1320.76,1797721390.0321336
 socks4,167.99.3.26,6060,United States,US,North Bergen,elite,true,3.13,AS14061,"DigitalOcean, LLC",2212.89,1797721389.9823468
-socks4,184.174.96.202,40000,United States,US,Wilmington,elite,true,21.44,AS16276,OVH SAS,3778.58,1797721369.4314485
 socks4,47.254.36.213,5000,United States,US,Minkler,elite,true,1.72,AS45102,Alibaba Cloud LLC,4184.75,1797721339.6878827
 socks4,47.254.36.213,9999,United States,US,Minkler,elite,true,2.32,AS45102,Alibaba Cloud LLC,8554.5,1797721335.240896
 socks4,167.99.3.26,6227,United States,US,North Bergen,elite,true,2.65,AS14061,"DigitalOcean, LLC",1123.54,1797721334.6271784
-socks4,162.255.108.254,5678,United States,US,Richland,elite,true,17.94,AS54755,Desert Winds Wireless,2455.5,1797721298.9571352
 socks4,167.99.3.26,5249,United States,US,North Bergen,elite,true,3.0,AS14061,"DigitalOcean, LLC",1528.26,1797721233.9920511
 socks4,98.190.239.3,4145,United States,US,Tulsa,elite,true,65.38,AS22773,Cox Communications Inc.,2165.22,1797721225.1689594
 socks4,167.99.3.26,6520,United States,US,North Bergen,elite,true,2.39,AS14061,"DigitalOcean, LLC",2071.28,1797721221.5652332
-socks4,167.99.3.26,6446,United States,US,North Bergen,elite,true,2.79,AS14061,"DigitalOcean, LLC",2420.34,1797721178.1524854
-socks4,167.99.3.26,6240,United States,US,North Bergen,elite,true,2.6,AS14061,"DigitalOcean, LLC",892.67,1797721104.4323156
-socks4,96.36.50.99,39593,United States,US,Bay City,elite,true,29.41,AS20115,Spectrum,595.15,1797721094.2219381
 socks4,24.249.199.4,4145,United States,US,San Diego,elite,true,39.37,AS22773,Cox Communications Inc.,1162.83,1797721088.613599
-socks4,167.99.3.26,5498,United States,US,North Bergen,elite,true,2.13,AS14061,"DigitalOcean, LLC",1189.23,1797721069.8206706
 socks4,47.251.74.38,1080,United States,US,Minkler,elite,true,1.61,AS45102,Alibaba Cloud LLC,10497.26,1797721041.7168837
-socks4,129.153.105.194,9050,United States,US,Phoenix,elite,true,9.7,AS31898,Oracle Corporation,12098.75,1797721011.3520253
 socks4,72.194.42.131,4145,United States,US,Pensacola,elite,true,70.63,AS22773,Cox Communications Inc.,1363.57,1797720863.321104
-socks4,66.42.224.229,41679,United States,US,Cincinnati,elite,true,68.99,AS6181,Cincinnati Bell Telephone Company LLC,6458.76,1797720861.0813897
 socks4,167.99.3.26,5437,United States,US,North Bergen,elite,true,2.74,AS14061,"DigitalOcean, LLC",1428.0,1797720853.1949522
-socks4,167.99.3.26,5934,United States,US,North Bergen,elite,true,7.39,AS14061,"DigitalOcean, LLC",2357.04,1797720734.6360927
 socks4,72.49.49.11,31034,United States,US,Fort Thomas,elite,true,68.26,AS6181,Fuse Internet Access,1813.81,1797720701.2904766
 socks4,167.99.3.26,5253,United States,US,North Bergen,elite,true,2.48,AS14061,"DigitalOcean, LLC",1197.01,1797720684.3655777
-socks4,38.244.29.162,1080,United States,US,Los Angeles,elite,true,35.62,AS979,NetLab Global,10105.88,1797720612.5210166
 socks4,167.99.3.26,5193,United States,US,North Bergen,elite,true,2.29,AS14061,"DigitalOcean, LLC",1610.69,1797720540.7777479
 socks4,167.99.3.26,5059,United States,US,North Bergen,elite,true,2.78,AS14061,"DigitalOcean, LLC",1910.32,1797720540.531626
 socks4,167.99.3.26,6554,United States,US,North Bergen,elite,true,2.23,AS14061,"DigitalOcean, LLC",2059.92,1797720535.1406546
-socks4,167.99.3.26,5701,United States,US,North Bergen,elite,true,2.44,AS14061,"DigitalOcean, LLC",2482.75,1797720520.1455228
-socks4,98.178.72.21,10919,United States,US,Pensacola,elite,true,44.99,AS22773,Cox Communications Inc.,1113.13,1797720481.6430604
 socks4,70.166.167.55,57745,United States,US,Pensacola,elite,true,45.36,AS22773,Cox Communications Inc.,2150.94,1797720411.9310644
 socks4,167.99.3.26,6102,United States,US,North Bergen,elite,true,2.11,AS14061,"DigitalOcean, LLC",2293.94,1797720336.7114072
 socks4,43.130.38.45,51029,United States,US,Santa Clara,elite,true,43.81,AS132203,Shenzhen Tencent Computer Systems Company Limited,6370.44,1797720330.9281867
-socks4,68.1.210.189,4145,United States,US,San Diego,elite,true,39.91,AS22773,Cox Communications Inc.,2799.03,1797720327.1617327
 socks4,216.68.128.121,4145,United States,US,Cincinnati,elite,true,99.57,AS6181,Cincinnati Bell Telephone Company LLC,8216.36,1797720306.0881257
-socks4,24.249.199.12,4145,United States,US,San Diego,elite,true,39.98,AS22773,Cox Communications Inc.,2522.51,1797720304.373492
 socks4,141.148.65.110,1081,United States,US,Ashburn,elite,true,16.96,AS31898,Oracle Corporation,3665.78,1797720299.1207736
 socks4,184.178.172.25,15291,United States,US,Roanoke,elite,true,53.6,AS22773,Cox Communications Inc.,4747.57,1797720167.7814994
 socks4,167.99.3.26,6059,United States,US,North Bergen,elite,true,2.33,AS14061,"DigitalOcean, LLC",2259.05,1797720080.5881398
-socks4,47.90.149.238,1241,United States,US,Charlottesville,elite,true,2.38,AS45102,Alibaba.com LLC,12214.39,1797719921.8008125
 socks4,174.64.199.82,4145,United States,US,Pensacola,elite,true,40.69,AS22773,Cox Communications Inc.,1509.78,1797719889.8523448
 socks4,167.99.3.26,6173,United States,US,North Bergen,elite,true,2.33,AS14061,"DigitalOcean, LLC",1543.73,1797719880.0781856
 socks4,167.99.3.26,7081,United States,US,North Bergen,elite,true,2.44,AS14061,"DigitalOcean, LLC",1888.29,1797719872.6286004
 socks4,167.99.3.26,5690,United States,US,North Bergen,elite,true,3.79,AS14061,"DigitalOcean, LLC",3166.54,1797719866.7064834
 socks4,72.194.42.156,4145,United States,US,Pensacola,elite,true,71.03,AS22773,Cox Communications Inc.,4340.58,1797719742.2612536
-socks4,192.252.215.5,16137,United States,US,Atlanta,elite,true,36.12,AS46562,Performive LLC,777.12,1797719707.4589796
 socks4,98.191.0.47,4145,United States,US,Roanoke,elite,true,65.37,AS22773,Cox Communications,3988.61,1797719598.681717
-socks4,72.195.34.41,4145,United States,US,Irvine,elite,true,59.29,AS22773,Cox Communications Inc.,1499.51,1797719524.1775532
 socks4,184.170.251.30,11288,United States,US,Atlanta,elite,true,54.67,AS46562,Performive LLC,1285.59,1797719520.2509418
-socks4,184.178.172.14,4145,United States,US,Roanoke,elite,true,54.41,AS22773,Cox Communications Inc.,5347.7,1797719498.815273
 socks4,98.170.57.249,4145,United States,US,Atlanta,elite,true,42.71,AS22773,Cox Communications Inc.,1476.79,1797719473.9328005
 socks4,72.207.113.97,4145,United States,US,Pensacola,elite,true,59.36,AS22773,Cox Communications Inc.,1453.71,1797719421.9799104
