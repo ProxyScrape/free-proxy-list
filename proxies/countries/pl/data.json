@@ -1,6 +1,36 @@
 [
   {
     "protocol": "socks5",
+    "ip": "194.177.28.66",
+    "port": 10808,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Ustroń",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 11.64,
+    "asn": "AS48790",
+    "isp": "(USTRONET ) INVICOM Sp. z o.o",
+    "latency_ms": 4814.6,
+    "last_checked": 1797676103.112054
+  },
+  {
+    "protocol": "http",
+    "ip": "185.32.4.210",
+    "port": 8090,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Szczecin",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 14.5,
+    "asn": "AS60645",
+    "isp": "AS Consulting Sp. z o. o.",
+    "latency_ms": 15327.36,
+    "last_checked": 1797676097.2277896
+  },
+  {
+    "protocol": "socks5",
     "ip": "89.230.243.11",
     "port": 1080,
     "country": "Poland",
@@ -8,26 +38,41 @@
     "city": "Myślachowice",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 54.04,
+    "uptime_percent": 54.14,
     "asn": "AS21021",
     "isp": "Multimedia Polska S.A.",
-    "latency_ms": 2011.02,
-    "last_checked": 1797675696.3857749
+    "latency_ms": 2085.11,
+    "last_checked": 1797676096.294593
   },
   {
     "protocol": "socks5",
-    "ip": "57.128.249.250",
-    "port": 9052,
+    "ip": "95.215.234.228",
+    "port": 1080,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Warsaw",
+    "city": "Bolesławiec",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 52.07,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 248.56,
-    "last_checked": 1797675685.9447415
+    "uptime_percent": 34.24,
+    "asn": "AS199846",
+    "isp": "Comnet Multimedia sp. z o.o.",
+    "latency_ms": 1880.15,
+    "last_checked": 1797676056.4981015
+  },
+  {
+    "protocol": "socks4",
+    "ip": "94.40.127.166",
+    "port": 4145,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Torun",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 5.8,
+    "asn": "AS20960",
+    "isp": "TK Telekom sp. z o.o.",
+    "latency_ms": 106.84,
+    "last_checked": 1797676030.268661
   },
   {
     "protocol": "http",
@@ -37,12 +82,27 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 64.14,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 18170.6,
-    "last_checked": 1797675655.6865866
+    "latency_ms": 12569.32,
+    "last_checked": 1797676004.7852302
+  },
+  {
+    "protocol": "socks4",
+    "ip": "82.160.138.58",
+    "port": 1080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Koźmin Wielkopolski",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 54.55,
+    "asn": "AS204086",
+    "isp": "Jaroslaw Wszol PHU Jaranet",
+    "latency_ms": 1622.44,
+    "last_checked": 1797675991.5534234
   },
   {
     "protocol": "socks4",
@@ -103,20 +163,5 @@
     "isp": "Provector Sp. z o.o",
     "latency_ms": 3187.75,
     "last_checked": 1797674303.229639
-  },
-  {
-    "protocol": "socks4",
-    "ip": "82.160.138.58",
-    "port": 1080,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Koźmin Wielkopolski",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 54.54,
-    "asn": "AS204086",
-    "isp": "Jaroslaw Wszol PHU Jaranet",
-    "latency_ms": 3709.39,
-    "last_checked": 1797673400.4130142
   }
 ]
