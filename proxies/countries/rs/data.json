@@ -1,5 +1,35 @@
 [
   {
+    "protocol": "socks4",
+    "ip": "109.245.110.145",
+    "port": 4145,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 42.87,
+    "asn": "AS15958",
+    "isp": "CETIN Ltd. Belgrade",
+    "latency_ms": 1620.42,
+    "last_checked": 1797687261.0669792
+  },
+  {
+    "protocol": "http",
+    "ip": "212.200.223.89",
+    "port": 8080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Novi Sad",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 40.7,
+    "asn": "AS8400",
+    "isp": "TELEKOM SRBIJA a.d.",
+    "latency_ms": 3459.17,
+    "last_checked": 1797687225.60308
+  },
+  {
     "protocol": "http",
     "ip": "195.178.56.35",
     "port": 8080,
@@ -11,23 +41,38 @@
     "uptime_percent": 2.36,
     "asn": "AS8400",
     "isp": "TELEKOM SRBIJA a.d.",
-    "latency_ms": 10710.35,
-    "last_checked": 1797686798.0928931
+    "latency_ms": 3367.42,
+    "last_checked": 1797687180.0069957
   },
   {
-    "protocol": "http",
-    "ip": "212.200.223.89",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "217.169.223.18",
+    "port": 1080,
     "country": "Serbia",
     "country_code": "RS",
-    "city": "Novi Sad",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 40.7,
-    "asn": "AS8400",
-    "isp": "TELEKOM SRBIJA a.d.",
-    "latency_ms": 2701.82,
-    "last_checked": 1797686711.5942245
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 11.61,
+    "asn": "AS9125",
+    "isp": "Orion Telekom Client Network",
+    "latency_ms": 1743.38,
+    "last_checked": 1797687099.8792615
+  },
+  {
+    "protocol": "socks4",
+    "ip": "95.140.118.34",
+    "port": 1080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.36,
+    "asn": "AS9125",
+    "isp": "Orion Telekom Network",
+    "latency_ms": 788.51,
+    "last_checked": 1797687014.1480422
   },
   {
     "protocol": "socks4",
@@ -43,20 +88,5 @@
     "isp": "CETIN Ltd. Belgrade",
     "latency_ms": 7452.54,
     "last_checked": 1797686012.556296
-  },
-  {
-    "protocol": "socks4",
-    "ip": "95.140.118.34",
-    "port": 1080,
-    "country": "Serbia",
-    "country_code": "RS",
-    "city": "Belgrade",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 40.36,
-    "asn": "AS9125",
-    "isp": "Orion Telekom Network",
-    "latency_ms": 445.76,
-    "last_checked": 1797684864.5790973
   }
 ]
