@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "178.183.91.132",
+    "protocol": "socks4",
+    "ip": "31.128.14.126",
     "port": 1080,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Leszno",
+    "city": "Jarosław",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 28.8,
-    "asn": "AS12912",
-    "isp": "T-Mobile Polska S.A.",
-    "latency_ms": 1612.18,
-    "last_checked": 1797714361.0375218
+    "uptime_percent": 12.04,
+    "asn": "AS56515",
+    "isp": "OXYNET",
+    "latency_ms": 306.79,
+    "last_checked": 1797714853.0290391
+  },
+  {
+    "protocol": "socks5",
+    "ip": "57.128.249.250",
+    "port": 9052,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Warsaw",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 52.12,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 13626.77,
+    "last_checked": 1797714836.1926408
   },
   {
     "protocol": "http",
@@ -22,12 +37,12 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 64.11,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 3249.75,
-    "last_checked": 1797714347.4733143
+    "latency_ms": 3207.29,
+    "last_checked": 1797714784.0117052
   },
   {
     "protocol": "socks4",
@@ -76,21 +91,6 @@
   },
   {
     "protocol": "socks4",
-    "ip": "185.149.202.10",
-    "port": 1080,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Zakopane",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 28.69,
-    "asn": "AS62201",
-    "isp": "Krzysztof Trzop trading as KTM Telekom",
-    "latency_ms": 132.12,
-    "last_checked": 1797713737.0102828
-  },
-  {
-    "protocol": "socks4",
     "ip": "94.40.127.166",
     "port": 4145,
     "country": "Poland",
@@ -103,20 +103,5 @@
     "isp": "TK Telekom sp. z o.o.",
     "latency_ms": 307.58,
     "last_checked": 1797713186.6374955
-  },
-  {
-    "protocol": "socks4",
-    "ip": "82.160.138.58",
-    "port": 1080,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Koźmin Wielkopolski",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 54.63,
-    "asn": "AS204086",
-    "isp": "Jaroslaw Wszol PHU Jaranet",
-    "latency_ms": 3577.1,
-    "last_checked": 1797712710.4860747
   }
 ]
