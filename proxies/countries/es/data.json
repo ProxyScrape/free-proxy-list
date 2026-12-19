@@ -1,33 +1,33 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "83.56.15.57",
-    "port": 5678,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Madrid",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 40.53,
-    "asn": "AS3352",
-    "isp": "Telefonica de Espana SAU",
-    "latency_ms": 453.92,
-    "last_checked": 1797644218.8915174
-  },
-  {
-    "protocol": "socks4",
-    "ip": "31.14.207.2",
+    "protocol": "socks5",
+    "ip": "85.117.248.36",
     "port": 1080,
     "country": "Spain",
     "country_code": "ES",
-    "city": "l'Alfàs del Pi",
+    "city": "Olot",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 51.41,
-    "asn": "AS200845",
-    "isp": "Wikiker",
-    "latency_ms": 445.42,
-    "last_checked": 1797644218.726456
+    "uptime_percent": 29.59,
+    "asn": "AS210086",
+    "isp": "Connecta 1876 SLU",
+    "latency_ms": 1387.21,
+    "last_checked": 1797644636.1200054
+  },
+  {
+    "protocol": "http",
+    "ip": "81.34.115.5",
+    "port": 3128,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Tarancón",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 22.36,
+    "asn": "AS3352",
+    "isp": "Telefonica de Espana SAU",
+    "latency_ms": 4760.14,
+    "last_checked": 1797644608.004643
   },
   {
     "protocol": "http",
@@ -41,8 +41,8 @@
     "uptime_percent": 72.79,
     "asn": "AS57286",
     "isp": "Gigas Hosting SL",
-    "latency_ms": 282.57,
-    "last_checked": 1797644213.9249938
+    "latency_ms": 112.89,
+    "last_checked": 1797644595.8634775
   },
   {
     "protocol": "http",
@@ -52,27 +52,12 @@
     "country_code": "ES",
     "city": "Madrid",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 9.32,
     "asn": "AS206276",
     "isp": "Citelia s.a.",
-    "latency_ms": 256.82,
-    "last_checked": 1797644204.5368054
-  },
-  {
-    "protocol": "http",
-    "ip": "37.59.138.176",
-    "port": 8080,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Madrid",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 26.01,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 3230.71,
-    "last_checked": 1797644202.8617773
+    "latency_ms": 6642.81,
+    "last_checked": 1797644576.7261772
   },
   {
     "protocol": "http",
@@ -82,42 +67,12 @@
     "country_code": "ES",
     "city": "Pineda de Mar",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 10.43,
     "asn": "AS12479",
     "isp": "UNI2-ABI",
-    "latency_ms": 604.82,
-    "last_checked": 1797644183.5260136
-  },
-  {
-    "protocol": "http",
-    "ip": "185.44.232.30",
-    "port": 53281,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Fuengirola",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 5.61,
-    "asn": "AS200845",
-    "isp": "AVATEL TELECOM, SA",
-    "latency_ms": 1184.09,
-    "last_checked": 1797644177.6046298
-  },
-  {
-    "protocol": "http",
-    "ip": "185.202.165.1",
-    "port": 53281,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Fuengirola",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 5.76,
-    "asn": "AS200845",
-    "isp": "AVATEL TELECOM, SA",
-    "latency_ms": 13802.95,
-    "last_checked": 1797644149.8680544
+    "latency_ms": 2572.23,
+    "last_checked": 1797644572.100988
   },
   {
     "protocol": "http",
@@ -131,7 +86,37 @@
     "uptime_percent": 31.17,
     "asn": "AS3352",
     "isp": "RIMA (Red IP Multi Acceso)",
-    "latency_ms": 4784.73,
-    "last_checked": 1797644138.674947
+    "latency_ms": 10097.77,
+    "last_checked": 1797644569.232908
+  },
+  {
+    "protocol": "http",
+    "ip": "90.161.220.67",
+    "port": 3128,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Conil de la Frontera",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 27.12,
+    "asn": "AS12479",
+    "isp": "UNI2-ABI",
+    "latency_ms": 858.5,
+    "last_checked": 1797644501.8477478
+  },
+  {
+    "protocol": "http",
+    "ip": "37.59.138.176",
+    "port": 8080,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 26.01,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 3202.03,
+    "last_checked": 1797644493.2141094
   }
 ]
