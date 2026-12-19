@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "154.113.18.189",
-    "port": 9779,
+    "protocol": "socks5",
+    "ip": "102.207.252.20",
+    "port": 1080,
     "country": "Nigeria",
     "country_code": "NG",
     "city": "Lagos",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 7.33,
+    "ssl": true,
+    "uptime_percent": 26.14,
+    "asn": "AS329487",
+    "isp": "Fibernet Broadband Ltd",
+    "latency_ms": 8128.34,
+    "last_checked": 1797676456.9087842
+  },
+  {
+    "protocol": "socks4",
+    "ip": "154.113.175.161",
+    "port": 5678,
+    "country": "Nigeria",
+    "country_code": "NG",
+    "city": "Lagos",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 13.84,
     "asn": "AS37282",
     "isp": "Main one Cable Company Nigeria Limited",
-    "latency_ms": 1454.32,
-    "last_checked": 1797676034.5959296
+    "latency_ms": 7870.2,
+    "last_checked": 1797676437.3093207
   },
   {
     "protocol": "socks4",
@@ -31,21 +46,6 @@
   },
   {
     "protocol": "socks4",
-    "ip": "154.113.201.145",
-    "port": 5678,
-    "country": "Nigeria",
-    "country_code": "NG",
-    "city": "Alimosho",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 3.62,
-    "asn": "AS37282",
-    "isp": "Main one Cable Company Nigeria Limited",
-    "latency_ms": 7688.45,
-    "last_checked": 1797675659.1741514
-  },
-  {
-    "protocol": "socks4",
     "ip": "41.75.84.86",
     "port": 4153,
     "country": "Nigeria",
@@ -58,20 +58,5 @@
     "isp": "Main one Cable Company Nigeria Limited",
     "latency_ms": 3644.19,
     "last_checked": 1797675513.0284002
-  },
-  {
-    "protocol": "socks4",
-    "ip": "154.113.195.161",
-    "port": 5678,
-    "country": "Nigeria",
-    "country_code": "NG",
-    "city": "Kosofe",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 4.48,
-    "asn": "AS37282",
-    "isp": "Main one Cable Company Nigeria Limited",
-    "latency_ms": 3606.31,
-    "last_checked": 1797673728.1265924
   }
 ]
