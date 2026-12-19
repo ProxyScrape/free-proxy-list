@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "109.245.67.55",
-    "port": 1080,
+    "protocol": "http",
+    "ip": "195.178.56.35",
+    "port": 8080,
     "country": "Serbia",
     "country_code": "RS",
     "city": "Belgrade",
-    "anonymity": "elite",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 2.36,
+    "asn": "AS8400",
+    "isp": "TELEKOM SRBIJA a.d.",
+    "latency_ms": 2940.45,
+    "last_checked": 1797717082.3903282
+  },
+  {
+    "protocol": "http",
+    "ip": "195.178.56.32",
+    "port": 8080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 33.71,
-    "asn": "AS15958",
-    "isp": "CETIN Ltd. Belgrade",
-    "latency_ms": 3137.24,
-    "last_checked": 1797716814.5367954
+    "uptime_percent": 2.38,
+    "asn": "AS8400",
+    "isp": "TELEKOM SRBIJA a.d.",
+    "latency_ms": 4741.42,
+    "last_checked": 1797717067.019875
   },
   {
     "protocol": "http",
@@ -26,8 +41,38 @@
     "uptime_percent": 25.83,
     "asn": "AS9125",
     "isp": "Orion Telekom Network",
-    "latency_ms": 8898.62,
-    "last_checked": 1797716756.5724707
+    "latency_ms": 1598.63,
+    "last_checked": 1797717058.4327757
+  },
+  {
+    "protocol": "socks4",
+    "ip": "217.169.223.18",
+    "port": 1080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 11.62,
+    "asn": "AS9125",
+    "isp": "Orion Telekom Client Network",
+    "latency_ms": 3712.32,
+    "last_checked": 1797717057.4429827
+  },
+  {
+    "protocol": "socks4",
+    "ip": "109.245.67.55",
+    "port": 1080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 33.71,
+    "asn": "AS15958",
+    "isp": "CETIN Ltd. Belgrade",
+    "latency_ms": 3137.24,
+    "last_checked": 1797716814.5367954
   },
   {
     "protocol": "socks4",
