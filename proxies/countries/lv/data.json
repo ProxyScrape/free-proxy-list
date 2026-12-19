@@ -1,33 +1,63 @@
 [
   {
-    "protocol": "http",
-    "ip": "31.58.171.182",
-    "port": 3128,
+    "protocol": "socks4",
+    "ip": "195.13.182.212",
+    "port": 443,
     "country": "Latvia",
     "country_code": "LV",
     "city": "Riga",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 21.16,
-    "asn": "AS56971",
-    "isp": "CGI GLOBAL LIMITED",
-    "latency_ms": 13987.35,
-    "last_checked": 1797684833.5687687
+    "ssl": true,
+    "uptime_percent": 17.76,
+    "asn": "AS12578",
+    "isp": "SIA Tet",
+    "latency_ms": 6852.5,
+    "last_checked": 1797685484.140932
+  },
+  {
+    "protocol": "socks5",
+    "ip": "195.13.182.211",
+    "port": 8080,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 55.64,
+    "asn": "AS12578",
+    "isp": "SIA Tet",
+    "latency_ms": 1662.5,
+    "last_checked": 1797685446.2775981
+  },
+  {
+    "protocol": "socks5",
+    "ip": "195.13.182.212",
+    "port": 8080,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 29.36,
+    "asn": "AS12578",
+    "isp": "SIA Tet",
+    "latency_ms": 1132.82,
+    "last_checked": 1797685439.5344718
   },
   {
     "protocol": "socks4",
-    "ip": "31.170.18.1",
+    "ip": "31.170.18.129",
     "port": 4153,
     "country": "Latvia",
     "country_code": "LV",
     "city": "Saldus",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 11.63,
+    "uptime_percent": 11.55,
     "asn": "AS43513",
     "isp": "Sia Nano IT",
-    "latency_ms": 7389.43,
-    "last_checked": 1797684761.8716006
+    "latency_ms": 3216.81,
+    "last_checked": 1797685206.6679869
   },
   {
     "protocol": "socks4",
@@ -58,20 +88,5 @@
     "isp": "SIA \"BITE Latvija\"",
     "latency_ms": 1175.56,
     "last_checked": 1797683952.8439171
-  },
-  {
-    "protocol": "socks4",
-    "ip": "195.13.182.211",
-    "port": 443,
-    "country": "Latvia",
-    "country_code": "LV",
-    "city": "Riga",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 6.56,
-    "asn": "AS12578",
-    "isp": "SIA Tet",
-    "latency_ms": 753.11,
-    "last_checked": 1797683850.766116
   }
 ]
