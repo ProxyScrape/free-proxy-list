@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "83.143.29.225",
-    "port": 80,
+    "protocol": "socks4",
+    "ip": "129.205.201.80",
+    "port": 1080,
     "country": "Botswana",
     "country_code": "BW",
     "city": "Gaborone",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 20.8,
-    "asn": "AS328459",
-    "isp": "VBN Services",
-    "latency_ms": 5849.44,
-    "last_checked": 1797685460.3567123
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 34.3,
+    "asn": "AS37678",
+    "isp": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
+    "latency_ms": 1059.81,
+    "last_checked": 1797685639.4076154
+  },
+  {
+    "protocol": "socks4",
+    "ip": "129.205.202.30",
+    "port": 1080,
+    "country": "Botswana",
+    "country_code": "BW",
+    "city": "Gaborone",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 35.55,
+    "asn": "AS37678",
+    "isp": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
+    "latency_ms": 4270.06,
+    "last_checked": 1797685635.1698582
   },
   {
     "protocol": "socks4",
@@ -28,20 +43,5 @@
     "isp": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
     "latency_ms": 2073.77,
     "last_checked": 1797685364.7329845
-  },
-  {
-    "protocol": "socks4",
-    "ip": "129.205.201.80",
-    "port": 1080,
-    "country": "Botswana",
-    "country_code": "BW",
-    "city": "Gaborone",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 34.3,
-    "asn": "AS37678",
-    "isp": "BOTSWANA FIBRE NETWORKS (Proprietary) Limited",
-    "latency_ms": 2031.91,
-    "last_checked": 1797685075.7208915
   }
 ]
