@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "http",
-    "ip": "85.117.56.28",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "85.117.32.166",
+    "port": 4153,
     "country": "Georgia",
     "country_code": "GE",
     "city": "Tbilisi",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 27.0,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 43.07,
     "asn": "AS20771",
     "isp": "Caucasus Online Ltd.",
-    "latency_ms": 3878.42,
-    "last_checked": 1797683703.0255656
+    "latency_ms": 274.12,
+    "last_checked": 1797684179.8295386
   },
   {
     "protocol": "http",
@@ -26,8 +26,23 @@
     "uptime_percent": 19.78,
     "asn": "AS16010",
     "isp": "Corporate",
-    "latency_ms": 5806.67,
-    "last_checked": 1797683692.3659825
+    "latency_ms": 1258.53,
+    "last_checked": 1797684150.0209107
+  },
+  {
+    "protocol": "socks4",
+    "ip": "149.3.104.46",
+    "port": 1080,
+    "country": "Georgia",
+    "country_code": "GE",
+    "city": "Tbilisi",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 50.19,
+    "asn": "AS35805",
+    "isp": "JSC \"Silknet\"",
+    "latency_ms": 1354.51,
+    "last_checked": 1797683849.4790914
   },
   {
     "protocol": "socks4",
@@ -58,20 +73,5 @@
     "isp": "LLC Ordunet",
     "latency_ms": 1364.07,
     "last_checked": 1797683187.3810148
-  },
-  {
-    "protocol": "socks4",
-    "ip": "85.117.32.166",
-    "port": 4153,
-    "country": "Georgia",
-    "country_code": "GE",
-    "city": "Tbilisi",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 43.07,
-    "asn": "AS20771",
-    "isp": "Caucasus Online Ltd.",
-    "latency_ms": 927.93,
-    "last_checked": 1797681883.500883
   }
 ]
