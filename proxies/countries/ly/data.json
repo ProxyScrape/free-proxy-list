@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "165.16.99.209",
-    "port": 1080,
-    "country": "Libya",
-    "country_code": "LY",
-    "city": "Tripoli",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 33.34,
-    "asn": "AS37284",
-    "isp": "Aljeel Aljadeed For Technology",
-    "latency_ms": 1205.24,
-    "last_checked": 1797774579.0751421
-  },
-  {
-    "protocol": "http",
-    "ip": "165.16.27.43",
-    "port": 1981,
-    "country": "Libya",
-    "country_code": "LY",
-    "city": "Darnah",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 11.09,
-    "asn": "AS37284",
-    "isp": "Aljeel Aljadeed For Technology",
-    "latency_ms": 5266.73,
-    "last_checked": 1797774551.2019546
-  },
-  {
     "protocol": "http",
     "ip": "102.38.29.36",
     "port": 8080,
@@ -37,11 +7,41 @@
     "country_code": "LY",
     "city": "Tripoli",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 11.75,
     "asn": "AS328539",
     "isp": "GZA",
-    "latency_ms": 8374.3,
-    "last_checked": 1797774542.4328554
+    "latency_ms": 3344.5,
+    "last_checked": 1797774949.1266265
+  },
+  {
+    "protocol": "http",
+    "ip": "102.38.30.24",
+    "port": 8080,
+    "country": "Libya",
+    "country_code": "LY",
+    "city": "Tripoli",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 24.03,
+    "asn": "AS328539",
+    "isp": "Giga for Telecommunication and Technology Limited",
+    "latency_ms": 3685.37,
+    "last_checked": 1797774944.488784
+  },
+  {
+    "protocol": "socks5",
+    "ip": "38.252.48.153",
+    "port": 1080,
+    "country": "Libya",
+    "country_code": "LY",
+    "city": "Zliten",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 13.91,
+    "asn": "AS328539",
+    "isp": "Cogent Communications",
+    "latency_ms": 3526.07,
+    "last_checked": 1797774933.1374793
   }
 ]
