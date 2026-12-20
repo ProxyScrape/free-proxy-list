@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "146.59.14.197",
-    "port": 8118,
+    "protocol": "socks4",
+    "ip": "82.160.138.58",
+    "port": 1080,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Warsaw",
+    "city": "Koźmin Wielkopolski",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 8.82,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 597.04,
-    "last_checked": 1797745011.268352
+    "ssl": true,
+    "uptime_percent": 54.68,
+    "asn": "AS204086",
+    "isp": "Jaroslaw Wszol PHU Jaranet",
+    "latency_ms": 7893.18,
+    "last_checked": 1797745461.437225
+  },
+  {
+    "protocol": "socks5",
+    "ip": "185.149.202.97",
+    "port": 1080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Zakopane",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 45.53,
+    "asn": "AS62201",
+    "isp": "Krzysztof Trzop trading as KTM Telekom",
+    "latency_ms": 1919.74,
+    "last_checked": 1797745449.5201135
   },
   {
     "protocol": "socks5",
@@ -26,23 +41,38 @@
     "uptime_percent": 52.15,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 1095.35,
-    "last_checked": 1797744998.3271089
+    "latency_ms": 21252.19,
+    "last_checked": 1797745420.507554
   },
   {
     "protocol": "http",
-    "ip": "51.38.129.42",
-    "port": 3169,
+    "ip": "185.32.4.210",
+    "port": 8090,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Wroclaw",
+    "city": "Szczecin",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 14.63,
+    "asn": "AS60645",
+    "isp": "AS Consulting Sp. z o. o.",
+    "latency_ms": 890.46,
+    "last_checked": 1797745406.3992217
+  },
+  {
+    "protocol": "socks4",
+    "ip": "185.149.202.10",
+    "port": 1080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Zakopane",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 64.13,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 10171.75,
-    "last_checked": 1797744987.4835925
+    "uptime_percent": 28.6,
+    "asn": "AS62201",
+    "isp": "Krzysztof Trzop trading as KTM Telekom",
+    "latency_ms": 3322.17,
+    "last_checked": 1797745172.2255821
   },
   {
     "protocol": "socks4",
@@ -88,20 +118,5 @@
     "isp": "P4 Sp. z o.o.",
     "latency_ms": 3244.58,
     "last_checked": 1797744338.7793343
-  },
-  {
-    "protocol": "socks4",
-    "ip": "82.160.138.58",
-    "port": 1080,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Koźmin Wielkopolski",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 54.72,
-    "asn": "AS204086",
-    "isp": "Jaroslaw Wszol PHU Jaranet",
-    "latency_ms": 224.06,
-    "last_checked": 1797742018.1783144
   }
 ]
