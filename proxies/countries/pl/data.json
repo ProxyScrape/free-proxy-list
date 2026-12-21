@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "57.128.249.250",
-    "port": 9052,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Warsaw",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 52.13,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 273.04,
-    "last_checked": 1797881792.0289052
-  },
-  {
     "protocol": "socks4",
     "ip": "31.179.154.43",
     "port": 4153,
@@ -23,26 +8,11 @@
     "city": "Warsaw",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 44.47,
+    "uptime_percent": 44.5,
     "asn": "AS9141",
     "isp": "P4 Sp. z o.o.",
-    "latency_ms": 1207.67,
-    "last_checked": 1797881784.2049835
-  },
-  {
-    "protocol": "http",
-    "ip": "51.38.129.42",
-    "port": 3169,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Wroclaw",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 64.03,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 6180.21,
-    "last_checked": 1797881746.0059586
+    "latency_ms": 270.2,
+    "last_checked": 1797882181.8909924
   },
   {
     "protocol": "http",
@@ -52,11 +22,26 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 16.0,
     "asn": "AS12741",
     "isp": "Netia SA",
-    "latency_ms": 6472.06,
-    "last_checked": 1797881725.1334512
+    "latency_ms": 3414.31,
+    "last_checked": 1797882135.9034393
+  },
+  {
+    "protocol": "http",
+    "ip": "51.38.129.42",
+    "port": 3169,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Wroclaw",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 64.02,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 13951.26,
+    "last_checked": 1797882125.5048282
   }
 ]
