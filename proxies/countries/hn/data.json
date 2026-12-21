@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "45.190.184.105",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "45.190.13.12",
+    "port": 1080,
     "country": "Honduras",
     "country_code": "HN",
-    "city": "Tegucigalpa",
-    "anonymity": "transparent",
+    "city": "Puerto Cortés",
+    "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 25.25,
-    "asn": "AS52468",
-    "isp": "Ufinet Panama S.A.",
-    "latency_ms": 1841.03,
-    "last_checked": 1797869571.919648
+    "uptime_percent": 33.69,
+    "asn": "AS269934",
+    "isp": "AIR NETWORK S. DE R. L. DE C.V.",
+    "latency_ms": 7849.16,
+    "last_checked": 1797870194.798592
+  },
+  {
+    "protocol": "http",
+    "ip": "45.190.13.17",
+    "port": 999,
+    "country": "Honduras",
+    "country_code": "HN",
+    "city": "Puerto Cortés",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 23.16,
+    "asn": "AS269934",
+    "isp": "AIR NETWORK S. DE R. L. DE C.V.",
+    "latency_ms": 5469.06,
+    "last_checked": 1797870171.0188723
   },
   {
     "protocol": "http",
@@ -22,11 +37,11 @@
     "country_code": "HN",
     "city": "Yorito",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 28.11,
     "asn": "AS52468",
     "isp": "Ufinet Panama S.A.",
-    "latency_ms": 13086.26,
-    "last_checked": 1797869535.679168
+    "latency_ms": 7563.25,
+    "last_checked": 1797870170.3119178
   }
 ]
