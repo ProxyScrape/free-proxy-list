@@ -1,6 +1,21 @@
 [
   {
     "protocol": "socks4",
+    "ip": "109.245.67.55",
+    "port": 1080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 27.04,
+    "asn": "AS15958",
+    "isp": "CETIN Ltd. Belgrade",
+    "latency_ms": 1302.27,
+    "last_checked": 1797818371.9848537
+  },
+  {
+    "protocol": "socks4",
     "ip": "109.245.110.145",
     "port": 4145,
     "country": "Serbia",
@@ -11,8 +26,23 @@
     "uptime_percent": 42.84,
     "asn": "AS15958",
     "isp": "CETIN Ltd. Belgrade",
-    "latency_ms": 1189.96,
-    "last_checked": 1797817726.6368253
+    "latency_ms": 148.0,
+    "last_checked": 1797818370.7743618
+  },
+  {
+    "protocol": "http",
+    "ip": "95.140.113.74",
+    "port": 6666,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 25.87,
+    "asn": "AS9125",
+    "isp": "Orion Telekom Network",
+    "latency_ms": 3842.11,
+    "last_checked": 1797818309.727943
   },
   {
     "protocol": "http",
@@ -22,41 +52,11 @@
     "country_code": "RS",
     "city": "Novi Sad",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 40.69,
     "asn": "AS8400",
     "isp": "TELEKOM SRBIJA a.d.",
-    "latency_ms": 7933.06,
-    "last_checked": 1797817718.8568656
-  },
-  {
-    "protocol": "socks4",
-    "ip": "109.245.67.55",
-    "port": 1080,
-    "country": "Serbia",
-    "country_code": "RS",
-    "city": "Belgrade",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 27.05,
-    "asn": "AS15958",
-    "isp": "CETIN Ltd. Belgrade",
-    "latency_ms": 114.28,
-    "last_checked": 1797817705.1853979
-  },
-  {
-    "protocol": "socks4",
-    "ip": "95.140.118.34",
-    "port": 1080,
-    "country": "Serbia",
-    "country_code": "RS",
-    "city": "Belgrade",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 40.31,
-    "asn": "AS9125",
-    "isp": "Orion Telekom Network",
-    "latency_ms": 1334.88,
-    "last_checked": 1797817692.9699984
+    "latency_ms": 772.75,
+    "last_checked": 1797818245.3607724
   }
 ]
