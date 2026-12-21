@@ -1,5 +1,20 @@
 [
   {
+    "protocol": "socks4",
+    "ip": "46.151.118.108",
+    "port": 5678,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Lipsko",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 41.78,
+    "asn": "AS197418",
+    "isp": "KONTAKT",
+    "latency_ms": 1340.84,
+    "last_checked": 1797891279.3366468
+  },
+  {
     "protocol": "socks5",
     "ip": "57.128.249.250",
     "port": 9052,
@@ -8,11 +23,11 @@
     "city": "Warsaw",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 52.13,
+    "uptime_percent": 52.14,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 673.52,
-    "last_checked": 1797890823.0672722
+    "latency_ms": 390.59,
+    "last_checked": 1797891272.7273762
   },
   {
     "protocol": "socks4",
@@ -23,41 +38,11 @@
     "city": "Warsaw",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 44.77,
+    "uptime_percent": 44.8,
     "asn": "AS9141",
     "isp": "P4 Sp. z o.o.",
-    "latency_ms": 188.59,
-    "last_checked": 1797890819.721185
-  },
-  {
-    "protocol": "socks5",
-    "ip": "89.230.243.11",
-    "port": 1080,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Myślachowice",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 57.11,
-    "asn": "AS21021",
-    "isp": "Multimedia Polska S.A.",
-    "latency_ms": 3282.77,
-    "last_checked": 1797890813.6867244
-  },
-  {
-    "protocol": "socks4",
-    "ip": "94.40.127.166",
-    "port": 4145,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Torun",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 5.82,
-    "asn": "AS20960",
-    "isp": "TK Telekom sp. z o.o.",
-    "latency_ms": 3128.31,
-    "last_checked": 1797890769.9949596
+    "latency_ms": 3220.15,
+    "last_checked": 1797891261.322722
   },
   {
     "protocol": "http",
@@ -67,11 +52,56 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 64.02,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 16910.98,
-    "last_checked": 1797890707.465754
+    "latency_ms": 16258.8,
+    "last_checked": 1797891235.5979905
+  },
+  {
+    "protocol": "http",
+    "ip": "78.9.234.55",
+    "port": 8080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Wroclaw",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 16.01,
+    "asn": "AS12741",
+    "isp": "Netia SA",
+    "latency_ms": 5365.6,
+    "last_checked": 1797891208.43678
+  },
+  {
+    "protocol": "http",
+    "ip": "185.32.4.210",
+    "port": 8070,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Szczecin",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 28.02,
+    "asn": "AS60645",
+    "isp": "AS Consulting Sp. z o. o.",
+    "latency_ms": 4620.36,
+    "last_checked": 1797891207.8644373
+  },
+  {
+    "protocol": "http",
+    "ip": "80.51.61.1",
+    "port": 8080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Bukowina Tatrzańska",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 15.46,
+    "asn": "AS5617",
+    "isp": "Orange Polska Spolka Akcyjna",
+    "latency_ms": 5936.17,
+    "last_checked": 1797891135.4047587
   }
 ]
