@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "83.56.15.57",
-    "port": 5678,
+    "protocol": "http",
+    "ip": "90.161.186.147",
+    "port": 3128,
     "country": "Spain",
     "country_code": "ES",
-    "city": "Madrid",
+    "city": "Pineda de Mar",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 10.51,
+    "asn": "AS12479",
+    "isp": "UNI2-ABI",
+    "latency_ms": 13815.7,
+    "last_checked": 1797987228.6521256
+  },
+  {
+    "protocol": "socks4",
+    "ip": "31.14.207.2",
+    "port": 1080,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "l'Alfàs del Pi",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 40.56,
-    "asn": "AS3352",
-    "isp": "Telefonica de Espana SAU",
-    "latency_ms": 182.96,
-    "last_checked": 1797986916.8358092
+    "uptime_percent": 45.94,
+    "asn": "AS200845",
+    "isp": "Wikiker",
+    "latency_ms": 212.51,
+    "last_checked": 1797987217.7008219
   },
   {
     "protocol": "http",
@@ -22,12 +37,12 @@
     "country_code": "ES",
     "city": "Madrid",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 26.04,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 3113.76,
-    "last_checked": 1797986915.5733252
+    "latency_ms": 4335.9,
+    "last_checked": 1797987205.265392
   },
   {
     "protocol": "http",
@@ -41,52 +56,7 @@
     "uptime_percent": 72.95,
     "asn": "AS57286",
     "isp": "Gigas Hosting SL",
-    "latency_ms": 961.12,
-    "last_checked": 1797986894.131392
-  },
-  {
-    "protocol": "socks5",
-    "ip": "85.117.248.36",
-    "port": 1080,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Olot",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 29.74,
-    "asn": "AS210086",
-    "isp": "Connecta 1876 SLU",
-    "latency_ms": 7818.18,
-    "last_checked": 1797986886.6361153
-  },
-  {
-    "protocol": "http",
-    "ip": "90.161.220.67",
-    "port": 3128,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Conil de la Frontera",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 27.2,
-    "asn": "AS12479",
-    "isp": "UNI2-ABI",
-    "latency_ms": 2541.26,
-    "last_checked": 1797986882.7590804
-  },
-  {
-    "protocol": "http",
-    "ip": "90.161.186.147",
-    "port": 3128,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Pineda de Mar",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 10.51,
-    "asn": "AS12479",
-    "isp": "UNI2-ABI",
-    "latency_ms": 13413.44,
-    "last_checked": 1797986882.585584
+    "latency_ms": 1256.44,
+    "last_checked": 1797987168.2607436
   }
 ]
