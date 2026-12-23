@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "114.34.205.21",
-    "port": 1080,
-    "country": "Taiwan",
-    "country_code": "TW",
-    "city": "New Taipei City",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 99.27,
-    "asn": "AS3462",
-    "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 1425.61,
-    "last_checked": 1798032423.7950456
-  },
-  {
     "protocol": "http",
     "ip": "114.34.145.135",
     "port": 8080,
@@ -22,12 +7,12 @@
     "country_code": "TW",
     "city": "Taoyuan",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 24.55,
+    "ssl": true,
+    "uptime_percent": 24.56,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 5459.16,
-    "last_checked": 1798032405.7601867
+    "latency_ms": 655.64,
+    "last_checked": 1798032677.6978147
   },
   {
     "protocol": "http",
@@ -41,22 +26,37 @@
     "uptime_percent": 47.57,
     "asn": "AS396982",
     "isp": "Google LLC",
-    "latency_ms": 4191.33,
-    "last_checked": 1798032396.3472822
+    "latency_ms": 849.69,
+    "last_checked": 1798032663.2298045
   },
   {
-    "protocol": "socks4",
-    "ip": "211.22.151.163",
-    "port": 60909,
+    "protocol": "socks5",
+    "ip": "114.34.205.21",
+    "port": 1080,
     "country": "Taiwan",
     "country_code": "TW",
-    "city": "Taichung",
+    "city": "New Taipei City",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 41.22,
+    "uptime_percent": 99.27,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 993.14,
-    "last_checked": 1798032395.0828187
+    "latency_ms": 1436.63,
+    "last_checked": 1798032659.5380049
+  },
+  {
+    "protocol": "http",
+    "ip": "210.61.216.63",
+    "port": 60808,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taipei",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 6.64,
+    "asn": "AS3462",
+    "isp": "Chunghwa Telecom Co., Ltd.",
+    "latency_ms": 9744.06,
+    "last_checked": 1798032523.8452418
   }
 ]
