@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "211.22.151.163",
-    "port": 60909,
-    "country": "Taiwan",
-    "country_code": "TW",
-    "city": "Taichung",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 41.23,
-    "asn": "AS3462",
-    "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 1006.61,
-    "last_checked": 1798033270.0245984
-  },
-  {
     "protocol": "http",
     "ip": "34.81.160.132",
     "port": 80,
@@ -26,8 +11,8 @@
     "uptime_percent": 47.57,
     "asn": "AS396982",
     "isp": "Google LLC",
-    "latency_ms": 722.85,
-    "last_checked": 1798033256.0883048
+    "latency_ms": 2607.66,
+    "last_checked": 1798033600.858028
   },
   {
     "protocol": "socks5",
@@ -41,8 +26,23 @@
     "uptime_percent": 99.28,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 1460.44,
-    "last_checked": 1798033256.0050921
+    "latency_ms": 1429.33,
+    "last_checked": 1798033596.4384892
+  },
+  {
+    "protocol": "socks4",
+    "ip": "211.22.151.163",
+    "port": 60909,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taichung",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 41.23,
+    "asn": "AS3462",
+    "isp": "Chunghwa Telecom Co., Ltd.",
+    "latency_ms": 1053.7,
+    "last_checked": 1798033579.8654892
   },
   {
     "protocol": "http",
@@ -52,11 +52,26 @@
     "country_code": "TW",
     "city": "Taipei",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 6.64,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 11632.33,
-    "last_checked": 1798033243.7168558
+    "latency_ms": 4854.12,
+    "last_checked": 1798033578.4207447
+  },
+  {
+    "protocol": "http",
+    "ip": "114.34.145.135",
+    "port": 8080,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taoyuan",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 24.58,
+    "asn": "AS3462",
+    "isp": "Chunghwa Telecom Co., Ltd.",
+    "latency_ms": 12854.26,
+    "last_checked": 1798033562.2357132
   }
 ]
