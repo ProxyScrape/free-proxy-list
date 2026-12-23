@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "http",
-    "ip": "220.128.223.136",
-    "port": 8083,
+    "protocol": "socks4",
+    "ip": "211.22.151.163",
+    "port": 60909,
     "country": "Taiwan",
     "country_code": "TW",
-    "city": "Taipei",
-    "anonymity": "anonymous",
-    "ssl": false,
-    "uptime_percent": 13.01,
+    "city": "Taichung",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 41.29,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 2542.16,
-    "last_checked": 1798066723.2577586
+    "latency_ms": 4033.96,
+    "last_checked": 1798066998.5988793
   },
   {
     "protocol": "socks5",
@@ -26,8 +26,23 @@
     "uptime_percent": 99.21,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 1426.8,
-    "last_checked": 1798066720.561557
+    "latency_ms": 1756.91,
+    "last_checked": 1798066989.4099553
+  },
+  {
+    "protocol": "http",
+    "ip": "61.216.156.222",
+    "port": 60808,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taipei",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 5.25,
+    "asn": "AS3462",
+    "isp": "Chunghwa Telecom Co., Ltd.",
+    "latency_ms": 1286.12,
+    "last_checked": 1798066970.302698
   },
   {
     "protocol": "http",
@@ -41,23 +56,8 @@
     "uptime_percent": 47.59,
     "asn": "AS396982",
     "isp": "Google LLC",
-    "latency_ms": 9619.12,
-    "last_checked": 1798066671.6888027
-  },
-  {
-    "protocol": "socks4",
-    "ip": "211.22.151.163",
-    "port": 60909,
-    "country": "Taiwan",
-    "country_code": "TW",
-    "city": "Taichung",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 41.29,
-    "asn": "AS3462",
-    "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 4052.66,
-    "last_checked": 1798066670.1687624
+    "latency_ms": 3466.58,
+    "last_checked": 1798066961.4055326
   },
   {
     "protocol": "http",
@@ -67,11 +67,26 @@
     "country_code": "TW",
     "city": "Taoyuan",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 24.67,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 9874.48,
-    "last_checked": 1798066599.1927612
+    "latency_ms": 625.82,
+    "last_checked": 1798066864.08438
+  },
+  {
+    "protocol": "http",
+    "ip": "210.201.86.72",
+    "port": 8080,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Banqiao",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 6.96,
+    "asn": "AS7482",
+    "isp": "Far EasTone Telecommunication",
+    "latency_ms": 1894.82,
+    "last_checked": 1798066862.7310896
   }
 ]
