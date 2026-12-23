@@ -1,5 +1,35 @@
 [
   {
+    "protocol": "http",
+    "ip": "95.129.101.73",
+    "port": 80,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Brno",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 70.89,
+    "asn": "AS24641",
+    "isp": "FASTER CZ spol. s r.o.",
+    "latency_ms": 4464.28,
+    "last_checked": 1798019172.75032
+  },
+  {
+    "protocol": "socks5",
+    "ip": "213.29.3.173",
+    "port": 1080,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Trutnov",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 49.08,
+    "asn": "AS13036",
+    "isp": "T-Mobile Czech Republic a.s.",
+    "latency_ms": 3240.49,
+    "last_checked": 1798019165.6150668
+  },
+  {
     "protocol": "socks4",
     "ip": "91.237.237.201",
     "port": 1080,
@@ -8,41 +38,11 @@
     "city": "Nové Město nad Metují",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 45.46,
+    "uptime_percent": 45.47,
     "asn": "AS56624",
     "isp": "Rtyne.net s.r.o.",
-    "latency_ms": 172.78,
-    "last_checked": 1798018850.7591033
-  },
-  {
-    "protocol": "socks5",
-    "ip": "89.239.8.172",
-    "port": 1080,
-    "country": "Czechia",
-    "country_code": "CZ",
-    "city": "Jablonec nad Nisou",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 48.01,
-    "asn": "AS44489",
-    "isp": "smerovani Grepnet",
-    "latency_ms": 3952.91,
-    "last_checked": 1798018844.7209022
-  },
-  {
-    "protocol": "socks5",
-    "ip": "176.62.237.51",
-    "port": 1080,
-    "country": "Czechia",
-    "country_code": "CZ",
-    "city": "Příbram",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 33.41,
-    "asn": "AS49985",
-    "isp": "IP4ISP z.s.p.o",
-    "latency_ms": 3244.88,
-    "last_checked": 1798018838.378132
+    "latency_ms": 1161.66,
+    "last_checked": 1798019164.633215
   },
   {
     "protocol": "http",
@@ -52,11 +52,11 @@
     "country_code": "CZ",
     "city": "Prague",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 28.43,
     "asn": "AS42189",
     "isp": "Druzstvo EUROSIGNAL",
-    "latency_ms": 4773.51,
-    "last_checked": 1798018768.879308
+    "latency_ms": 3734.77,
+    "last_checked": 1798019148.401876
   }
 ]
