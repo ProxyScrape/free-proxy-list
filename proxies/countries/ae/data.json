@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "47.91.121.127",
-    "port": 1234,
+    "protocol": "socks4",
+    "ip": "47.91.110.148",
+    "port": 1266,
     "country": "United Arab Emirates",
     "country_code": "AE",
     "city": "Dubai",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 5.94,
+    "ssl": true,
+    "uptime_percent": 1.53,
     "asn": "AS45102",
     "isp": "Alibaba Cloud LLC",
-    "latency_ms": 2257.59,
-    "last_checked": 1798021470.8792722
+    "latency_ms": 4606.0,
+    "last_checked": 1798021819.9913735
+  },
+  {
+    "protocol": "socks4",
+    "ip": "47.91.110.148",
+    "port": 8888,
+    "country": "United Arab Emirates",
+    "country_code": "AE",
+    "city": "Dubai",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 1.56,
+    "asn": "AS45102",
+    "isp": "Alibaba Cloud LLC",
+    "latency_ms": 10449.33,
+    "last_checked": 1798021816.8949368
   },
   {
     "protocol": "socks5",
@@ -26,7 +41,22 @@
     "uptime_percent": 58.17,
     "asn": "AS15802",
     "isp": "Emirates Integrated Telecommunications Company PJSC",
-    "latency_ms": 29976.76,
-    "last_checked": 1798021452.7820423
+    "latency_ms": 29280.55,
+    "last_checked": 1798021812.7347343
+  },
+  {
+    "protocol": "http",
+    "ip": "84.235.244.198",
+    "port": 3128,
+    "country": "United Arab Emirates",
+    "country_code": "AE",
+    "city": "Dubai",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 12.96,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 15125.95,
+    "last_checked": 1798021799.5992787
   }
 ]
