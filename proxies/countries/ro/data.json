@@ -1,6 +1,21 @@
 [
   {
     "protocol": "socks5",
+    "ip": "89.121.205.186",
+    "port": 1080,
+    "country": "Romania",
+    "country_code": "RO",
+    "city": "Adjud",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 55.9,
+    "asn": "AS9050",
+    "isp": "Orange Romania S.A.",
+    "latency_ms": 1231.25,
+    "last_checked": 1797995144.1066406
+  },
+  {
+    "protocol": "socks4",
     "ip": "82.152.132.48",
     "port": 40000,
     "country": "Romania",
@@ -8,11 +23,11 @@
     "city": "Bucharest",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 80.69,
+    "uptime_percent": 64.44,
     "asn": "AS60982",
     "isp": "ECLIPSE-6NMC2KN1AX7MI3DZ",
-    "latency_ms": 1452.52,
-    "last_checked": 1797994856.074207
+    "latency_ms": 7615.68,
+    "last_checked": 1797995122.7592883
   },
   {
     "protocol": "socks5",
@@ -23,55 +38,40 @@
     "city": "Radauti",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 61.57,
+    "uptime_percent": 61.59,
     "asn": "AS48161",
     "isp": "SC NextGen Communications SRL",
-    "latency_ms": 3286.42,
-    "last_checked": 1797994847.454086
+    "latency_ms": 244.74,
+    "last_checked": 1797995073.065222
   },
   {
-    "protocol": "socks4",
-    "ip": "93.115.174.1",
-    "port": 1080,
-    "country": "Romania",
-    "country_code": "RO",
-    "city": "Covasna",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 27.89,
-    "asn": "AS39531",
-    "isp": "Alter-NET SRL",
-    "latency_ms": 7271.18,
-    "last_checked": 1797994821.7788177
-  },
-  {
-    "protocol": "socks4",
-    "ip": "82.152.132.48",
-    "port": 40000,
-    "country": "Romania",
-    "country_code": "RO",
-    "city": "Bucharest",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 64.5,
-    "asn": "AS60982",
-    "isp": "ECLIPSE-6NMC2KN1AX7MI3DZ",
-    "latency_ms": 1187.71,
-    "last_checked": 1797994815.6971645
-  },
-  {
-    "protocol": "socks5",
+    "protocol": "http",
     "ip": "85.122.120.46",
-    "port": 30000,
+    "port": 20000,
     "country": "Romania",
     "country_code": "RO",
     "city": "Năvodari",
     "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 12.79,
+    "ssl": false,
+    "uptime_percent": 9.23,
     "asn": "AS39347",
     "isp": "STYLISH BY A&L SRL",
-    "latency_ms": 11153.67,
-    "last_checked": 1797994764.2029588
+    "latency_ms": 195.92,
+    "last_checked": 1797995059.0561275
+  },
+  {
+    "protocol": "http",
+    "ip": "92.86.207.198",
+    "port": 8080,
+    "country": "Romania",
+    "country_code": "RO",
+    "city": "Giroc",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 16.42,
+    "asn": "AS9050",
+    "isp": "Romtelecom",
+    "latency_ms": 5411.5,
+    "last_checked": 1797995058.2715082
   }
 ]
