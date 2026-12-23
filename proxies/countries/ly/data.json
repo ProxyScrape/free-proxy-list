@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "102.38.24.77",
-    "port": 1080,
+    "protocol": "http",
+    "ip": "102.38.29.36",
+    "port": 8080,
     "country": "Libya",
     "country_code": "LY",
     "city": "Tripoli",
-    "anonymity": "elite",
+    "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 28.24,
+    "uptime_percent": 11.82,
     "asn": "AS328539",
-    "isp": "Giga for Telecommunication and Technology Limited",
-    "latency_ms": 3790.9,
-    "last_checked": 1798055812.2297547
+    "isp": "GZA",
+    "latency_ms": 2017.05,
+    "last_checked": 1798056102.3461757
   },
   {
     "protocol": "http",
@@ -26,8 +26,23 @@
     "uptime_percent": 11.14,
     "asn": "AS37284",
     "isp": "Aljeel Aljadeed For Technology",
-    "latency_ms": 12382.59,
-    "last_checked": 1798055759.1607687
+    "latency_ms": 9390.61,
+    "last_checked": 1798056089.632792
+  },
+  {
+    "protocol": "socks5",
+    "ip": "102.38.29.36",
+    "port": 1080,
+    "country": "Libya",
+    "country_code": "LY",
+    "city": "Tripoli",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 34.97,
+    "asn": "AS328539",
+    "isp": "GZA",
+    "latency_ms": 7382.87,
+    "last_checked": 1798056085.588539
   },
   {
     "protocol": "http",
@@ -37,11 +52,41 @@
     "country_code": "LY",
     "city": "Tripoli",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 17.36,
     "asn": "AS328539",
     "isp": "Giga for Telecommunication and Technology Limited",
-    "latency_ms": 4658.75,
-    "last_checked": 1798055617.743017
+    "latency_ms": 3657.19,
+    "last_checked": 1798056063.309835
+  },
+  {
+    "protocol": "http",
+    "ip": "165.16.27.42",
+    "port": 1981,
+    "country": "Libya",
+    "country_code": "LY",
+    "city": "Darnah",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 10.07,
+    "asn": "AS37284",
+    "isp": "Aljeel Aljadeed For Technology",
+    "latency_ms": 10838.94,
+    "last_checked": 1798056029.8642604
+  },
+  {
+    "protocol": "http",
+    "ip": "102.209.0.138",
+    "port": 8080,
+    "country": "Libya",
+    "country_code": "LY",
+    "city": "Benghazi",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 23.88,
+    "asn": "AS329435",
+    "isp": "Aljuman Aljadeed Limited Liability company",
+    "latency_ms": 9980.96,
+    "last_checked": 1798056007.187935
   }
 ]
