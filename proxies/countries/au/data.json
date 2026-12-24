@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "103.248.47.230",
-    "port": 1080,
-    "country": "Australia",
-    "country_code": "AU",
-    "city": "Sydney",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 30.24,
-    "asn": "AS133417",
-    "isp": "Dicker Data Ltd",
-    "latency_ms": 8529.67,
-    "last_checked": 1798072768.3107884
-  },
-  {
     "protocol": "http",
     "ip": "180.181.215.232",
     "port": 3128,
@@ -22,11 +7,26 @@
     "country_code": "AU",
     "city": "Brisbane",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 28.88,
     "asn": "AS4764",
     "isp": "Aussie Fibre Pty Ltd",
-    "latency_ms": 6323.39,
-    "last_checked": 1798072705.5316293
+    "latency_ms": 1097.03,
+    "last_checked": 1798073027.6607957
+  },
+  {
+    "protocol": "http",
+    "ip": "114.111.151.41",
+    "port": 80,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 75.51,
+    "asn": "AS45577",
+    "isp": "Intervolve Pty Ltd",
+    "latency_ms": 10706.07,
+    "last_checked": 1798072995.0561814
   }
 ]

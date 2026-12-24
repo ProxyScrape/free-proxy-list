@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "http",
-    "ip": "88.119.139.237",
-    "port": 53281,
-    "country": "Lithuania",
-    "country_code": "LT",
-    "city": "Klaipėda",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 9.88,
-    "asn": "AS8764",
-    "isp": "Telia Lietuva",
-    "latency_ms": 3341.86,
-    "last_checked": 1798072774.3806539
-  },
-  {
     "protocol": "socks4",
     "ip": "93.93.61.153",
     "port": 1080,
@@ -26,8 +11,23 @@
     "uptime_percent": 54.17,
     "asn": "AS44613",
     "isp": "AB \"Ogmios Centras\"",
-    "latency_ms": 423.59,
-    "last_checked": 1798072768.054033
+    "latency_ms": 159.51,
+    "last_checked": 1798073040.6657705
+  },
+  {
+    "protocol": "socks4",
+    "ip": "81.7.112.174",
+    "port": 4145,
+    "country": "Lithuania",
+    "country_code": "LT",
+    "city": "Elektrėnai",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 35.5,
+    "asn": "AS49602",
+    "isp": "Private Limited Liability Company \"KRENA\"",
+    "latency_ms": 1163.07,
+    "last_checked": 1798073037.826376
   },
   {
     "protocol": "socks5",
@@ -41,7 +41,22 @@
     "uptime_percent": 28.78,
     "asn": "AS62282",
     "isp": "UAB Delska Lithuania",
-    "latency_ms": 14871.95,
-    "last_checked": 1798072741.9349823
+    "latency_ms": 12329.66,
+    "last_checked": 1798073007.4284897
+  },
+  {
+    "protocol": "http",
+    "ip": "88.119.139.237",
+    "port": 53281,
+    "country": "Lithuania",
+    "country_code": "LT",
+    "city": "Klaipėda",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 9.88,
+    "asn": "AS8764",
+    "isp": "Telia Lietuva",
+    "latency_ms": 9672.73,
+    "last_checked": 1798072908.5965033
   }
 ]
