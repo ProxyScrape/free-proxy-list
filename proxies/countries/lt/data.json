@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "88.119.139.237",
-    "port": 53281,
+    "protocol": "socks4",
+    "ip": "81.7.112.174",
+    "port": 4145,
     "country": "Lithuania",
     "country_code": "LT",
-    "city": "Klaipėda",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 9.9,
-    "asn": "AS8764",
-    "isp": "Telia Lietuva",
-    "latency_ms": 5478.52,
-    "last_checked": 1798139430.7407749
+    "city": "Elektrėnai",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 35.45,
+    "asn": "AS49602",
+    "isp": "Private Limited Liability Company \"KRENA\"",
+    "latency_ms": 3169.87,
+    "last_checked": 1798139724.0464976
+  },
+  {
+    "protocol": "socks5",
+    "ip": "185.193.25.206",
+    "port": 9050,
+    "country": "Lithuania",
+    "country_code": "LT",
+    "city": "Vilnius",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 21.82,
+    "asn": "AS62282",
+    "isp": "UAB Delska Lithuania",
+    "latency_ms": 20266.44,
+    "last_checked": 1798139720.7886782
   },
   {
     "protocol": "socks4",
@@ -26,7 +41,37 @@
     "uptime_percent": 54.16,
     "asn": "AS44613",
     "isp": "AB \"Ogmios Centras\"",
-    "latency_ms": 326.45,
-    "last_checked": 1798139416.1776745
+    "latency_ms": 1203.39,
+    "last_checked": 1798139708.4106057
+  },
+  {
+    "protocol": "socks5",
+    "ip": "46.36.74.66",
+    "port": 1080,
+    "country": "Lithuania",
+    "country_code": "LT",
+    "city": "Plungė",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 10.11,
+    "asn": "AS43627",
+    "isp": "KLI",
+    "latency_ms": 1214.88,
+    "last_checked": 1798139703.6482573
+  },
+  {
+    "protocol": "http",
+    "ip": "88.119.139.237",
+    "port": 53281,
+    "country": "Lithuania",
+    "country_code": "LT",
+    "city": "Klaipėda",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 9.9,
+    "asn": "AS8764",
+    "isp": "Telia Lietuva",
+    "latency_ms": 10368.67,
+    "last_checked": 1798139620.8247182
   }
 ]
