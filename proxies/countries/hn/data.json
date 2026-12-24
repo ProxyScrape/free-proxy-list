@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "181.115.75.102",
-    "port": 5678,
+    "protocol": "http",
+    "ip": "200.52.148.212",
+    "port": 999,
     "country": "Honduras",
     "country_code": "HN",
     "city": "San Pedro Sula",
-    "anonymity": "elite",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 29.02,
+    "asn": "AS27932",
+    "isp": "Redes y Telecomunicaciones",
+    "latency_ms": 3726.08,
+    "last_checked": 1798072762.2015965
+  },
+  {
+    "protocol": "http",
+    "ip": "45.190.184.105",
+    "port": 8080,
+    "country": "Honduras",
+    "country_code": "HN",
+    "city": "Tegucigalpa",
+    "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 25.83,
-    "asn": "AS14754",
-    "isp": "TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",
-    "latency_ms": 1763.06,
-    "last_checked": 1798072409.2463818
+    "uptime_percent": 25.23,
+    "asn": "AS52468",
+    "isp": "Ufinet Panama S.A.",
+    "latency_ms": 8038.42,
+    "last_checked": 1798072760.4276972
   },
   {
     "protocol": "socks4",
@@ -26,8 +41,8 @@
     "uptime_percent": 33.73,
     "asn": "AS269934",
     "isp": "AIR NETWORK S. DE R. L. DE C.V.",
-    "latency_ms": 692.47,
-    "last_checked": 1798072398.6192858
+    "latency_ms": 1752.7,
+    "last_checked": 1798072753.1099422
   },
   {
     "protocol": "http",
@@ -37,26 +52,41 @@
     "country_code": "HN",
     "city": "San Pedro Sula",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 9.19,
     "asn": "AS14754",
     "isp": "TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",
-    "latency_ms": 6410.27,
-    "last_checked": 1798072384.0670877
+    "latency_ms": 17278.87,
+    "last_checked": 1798072730.0207865
   },
   {
     "protocol": "http",
-    "ip": "190.61.37.138",
+    "ip": "190.61.37.139",
     "port": 999,
     "country": "Honduras",
     "country_code": "HN",
     "city": "La Entrada",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 8.95,
+    "uptime_percent": 9.81,
     "asn": "AS52468",
     "isp": "Ufinet Panama S.A.",
-    "latency_ms": 3278.67,
-    "last_checked": 1798072280.572662
+    "latency_ms": 11012.92,
+    "last_checked": 1798072707.0436401
+  },
+  {
+    "protocol": "http",
+    "ip": "181.119.190.196",
+    "port": 999,
+    "country": "Honduras",
+    "country_code": "HN",
+    "city": "Las Trojes",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 25.94,
+    "asn": "AS52468",
+    "isp": "Ufinet Panama S.A.",
+    "latency_ms": 4792.25,
+    "last_checked": 1798072688.9289722
   }
 ]
