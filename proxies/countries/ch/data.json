@@ -1,5 +1,20 @@
 [
   {
+    "protocol": "socks5",
+    "ip": "91.92.155.207",
+    "port": 1080,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Zurich",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 25.65,
+    "asn": "AS61098",
+    "isp": "Akenes SA",
+    "latency_ms": 853.77,
+    "last_checked": 1798150842.6794374
+  },
+  {
     "protocol": "http",
     "ip": "193.148.250.155",
     "port": 8090,
@@ -7,11 +22,26 @@
     "country_code": "CH",
     "city": "Zurich",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 84.17,
+    "ssl": true,
+    "uptime_percent": 84.01,
     "asn": "AS34927",
     "isp": "iFog GmbH",
-    "latency_ms": 10593.84,
-    "last_checked": 1798150502.9745731
+    "latency_ms": 20651.18,
+    "last_checked": 1798150807.6978974
+  },
+  {
+    "protocol": "http",
+    "ip": "74.242.169.16",
+    "port": 3128,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Zurich",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 20.8,
+    "asn": "AS8075",
+    "isp": "Microsoft Corporation",
+    "latency_ms": 11887.17,
+    "last_checked": 1798150805.1487281
   }
 ]
