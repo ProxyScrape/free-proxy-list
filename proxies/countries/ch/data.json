@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "91.92.155.207",
-    "port": 1080,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Zurich",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 25.41,
-    "asn": "AS61098",
-    "isp": "Akenes SA",
-    "latency_ms": 2541.81,
-    "last_checked": 1798078815.4661143
-  },
-  {
-    "protocol": "http",
-    "ip": "34.65.99.32",
-    "port": 3128,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Zurich",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 26.41,
-    "asn": "AS396982",
-    "isp": "Google LLC",
-    "latency_ms": 241.85,
-    "last_checked": 1798078812.0908363
-  },
-  {
     "protocol": "http",
     "ip": "62.220.129.81",
     "port": 8080,
@@ -41,8 +11,8 @@
     "uptime_percent": 29.62,
     "asn": "AS6893",
     "isp": "Saitis Network, N.Desir",
-    "latency_ms": 7391.8,
-    "last_checked": 1798078763.4070654
+    "latency_ms": 8243.91,
+    "last_checked": 1798079111.0476966
   },
   {
     "protocol": "http",
@@ -52,11 +22,41 @@
     "country_code": "CH",
     "city": "Zurich",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 96.58,
+    "ssl": true,
+    "uptime_percent": 96.73,
     "asn": "AS34927",
     "isp": "iFog GmbH",
-    "latency_ms": 6229.91,
-    "last_checked": 1798078749.1528418
+    "latency_ms": 7369.24,
+    "last_checked": 1798079101.7312093
+  },
+  {
+    "protocol": "http",
+    "ip": "34.65.99.32",
+    "port": 3128,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Zurich",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 26.42,
+    "asn": "AS396982",
+    "isp": "Google LLC",
+    "latency_ms": 223.71,
+    "last_checked": 1798079096.1239676
+  },
+  {
+    "protocol": "socks5",
+    "ip": "91.92.155.207",
+    "port": 1080,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Zurich",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 25.41,
+    "asn": "AS61098",
+    "isp": "Akenes SA",
+    "latency_ms": 3706.68,
+    "last_checked": 1798079085.4409075
   }
 ]
