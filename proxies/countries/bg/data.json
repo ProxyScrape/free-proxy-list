@@ -1,18 +1,33 @@
 [
   {
     "protocol": "socks5",
-    "ip": "212.233.147.252",
+    "ip": "176.241.182.72",
     "port": 1080,
     "country": "Bulgaria",
     "country_code": "BG",
-    "city": "Pleven",
+    "city": "Sofia",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 51.88,
-    "asn": "AS29582",
-    "isp": "OPTISPRINT3",
-    "latency_ms": 3225.92,
-    "last_checked": 1798118301.9025922
+    "uptime_percent": 55.55,
+    "asn": "AS48584",
+    "isp": "Sarnica-Net LTD",
+    "latency_ms": 215.44,
+    "last_checked": 1798118562.8515697
+  },
+  {
+    "protocol": "http",
+    "ip": "213.169.33.12",
+    "port": 8001,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 26.54,
+    "asn": "AS8717",
+    "isp": "A1 Bulgaria EAD",
+    "latency_ms": 12533.33,
+    "last_checked": 1798118541.6659791
   },
   {
     "protocol": "http",
@@ -22,42 +37,12 @@
     "country_code": "BG",
     "city": "Sofia",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 18.91,
     "asn": "AS8717",
     "isp": "A1 Bulgaria EAD",
-    "latency_ms": 1546.01,
-    "last_checked": 1798118283.429255
-  },
-  {
-    "protocol": "socks5",
-    "ip": "212.233.229.133",
-    "port": 1080,
-    "country": "Bulgaria",
-    "country_code": "BG",
-    "city": "Pleven",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 51.72,
-    "asn": "AS29582",
-    "isp": "internet pools",
-    "latency_ms": 1232.18,
-    "last_checked": 1798118263.4433
-  },
-  {
-    "protocol": "http",
-    "ip": "213.169.33.7",
-    "port": 8001,
-    "country": "Bulgaria",
-    "country_code": "BG",
-    "city": "Sofia",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 14.54,
-    "asn": "AS8717",
-    "isp": "A1 Bulgaria EAD",
-    "latency_ms": 16052.3,
-    "last_checked": 1798118240.5725112
+    "latency_ms": 2341.12,
+    "last_checked": 1798118528.41034
   },
   {
     "protocol": "http",
@@ -67,11 +52,26 @@
     "country_code": "BG",
     "city": "Dryanovo",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 29.55,
     "asn": "AS8866",
     "isp": "Telnet Limited",
-    "latency_ms": 7630.07,
-    "last_checked": 1798118234.29624
+    "latency_ms": 7489.14,
+    "last_checked": 1798118508.488751
+  },
+  {
+    "protocol": "http",
+    "ip": "213.169.33.10",
+    "port": 8001,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 18.96,
+    "asn": "AS8717",
+    "isp": "A1 Bulgaria EAD",
+    "latency_ms": 2971.33,
+    "last_checked": 1798118424.888708
   }
 ]
