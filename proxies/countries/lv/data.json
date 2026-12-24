@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "socks5",
+    "protocol": "http",
     "ip": "195.13.182.211",
-    "port": 443,
+    "port": 20612,
     "country": "Latvia",
     "country_code": "LV",
     "city": "Riga",
     "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 16.67,
+    "ssl": false,
+    "uptime_percent": 34.09,
     "asn": "AS12578",
     "isp": "SIA Tet",
-    "latency_ms": 1227.82,
-    "last_checked": 1798094787.9845092
+    "latency_ms": 3863.04,
+    "last_checked": 1798095059.1866589
+  },
+  {
+    "protocol": "socks4",
+    "ip": "31.170.17.141",
+    "port": 4153,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Saldus",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 9.14,
+    "asn": "AS43513",
+    "isp": "Sia Nano IT",
+    "latency_ms": 8225.89,
+    "last_checked": 1798095057.659299
   },
   {
     "protocol": "socks5",
@@ -26,38 +41,8 @@
     "uptime_percent": 55.61,
     "asn": "AS12578",
     "isp": "SIA Tet",
-    "latency_ms": 1396.15,
-    "last_checked": 1798094786.4051802
-  },
-  {
-    "protocol": "socks4",
-    "ip": "159.148.146.65",
-    "port": 5678,
-    "country": "Latvia",
-    "country_code": "LV",
-    "city": "Riga",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 47.08,
-    "asn": "AS2588",
-    "isp": "SIA \"BITE Latvija\"",
-    "latency_ms": 1201.88,
-    "last_checked": 1798094769.9075272
-  },
-  {
-    "protocol": "http",
-    "ip": "31.58.171.182",
-    "port": 8081,
-    "country": "Latvia",
-    "country_code": "LV",
-    "city": "Riga",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 29.03,
-    "asn": "AS56971",
-    "isp": "CGI GLOBAL LIMITED",
-    "latency_ms": 9340.29,
-    "last_checked": 1798094768.9593935
+    "latency_ms": 2498.95,
+    "last_checked": 1798095057.0705643
   },
   {
     "protocol": "http",
@@ -68,10 +53,10 @@
     "city": "Riga",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 27.89,
+    "uptime_percent": 27.91,
     "asn": "AS56971",
     "isp": "CGI GLOBAL LIMITED",
-    "latency_ms": 5517.23,
-    "last_checked": 1798094688.4249296
+    "latency_ms": 16176.62,
+    "last_checked": 1798094996.4295907
   }
 ]
