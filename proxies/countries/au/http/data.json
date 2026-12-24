@@ -1,33 +1,33 @@
 [
   {
     "protocol": "http",
-    "ip": "114.111.151.41",
-    "port": 80,
-    "country": "Australia",
-    "country_code": "AU",
-    "city": "Melbourne",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 75.53,
-    "asn": "AS45577",
-    "isp": "Intervolve Pty Ltd",
-    "latency_ms": 11270.84,
-    "last_checked": 1798134022.667845
-  },
-  {
-    "protocol": "http",
     "ip": "159.196.182.72",
     "port": 8080,
     "country": "Australia",
     "country_code": "AU",
     "city": "St Helena",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 24.67,
     "asn": "AS4764",
     "isp": "Aussie Fibre Pty Ltd",
-    "latency_ms": 11010.17,
-    "last_checked": 1798134005.5045023
+    "latency_ms": 3187.75,
+    "last_checked": 1798134344.5655217
+  },
+  {
+    "protocol": "http",
+    "ip": "61.29.96.146",
+    "port": 8000,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "anonymous",
+    "ssl": true,
+    "uptime_percent": 11.88,
+    "asn": "AS2764",
+    "isp": "AAPT Limited",
+    "latency_ms": 14844.24,
+    "last_checked": 1798134311.5548952
   },
   {
     "protocol": "http",
@@ -41,8 +41,8 @@
     "uptime_percent": 28.95,
     "asn": "AS4764",
     "isp": "Aussie Fibre Pty Ltd",
-    "latency_ms": 3968.12,
-    "last_checked": 1798133999.5727408
+    "latency_ms": 11801.36,
+    "last_checked": 1798134275.5408216
   },
   {
     "protocol": "http",
@@ -52,11 +52,26 @@
     "country_code": "AU",
     "city": "Sydney",
     "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 85.03,
+    "ssl": false,
+    "uptime_percent": 85.04,
     "asn": "AS16509",
     "isp": "Amazon Technologies Inc.",
-    "latency_ms": 2594.06,
-    "last_checked": 1798133971.9727445
+    "latency_ms": 11381.75,
+    "last_checked": 1798134269.3969257
+  },
+  {
+    "protocol": "http",
+    "ip": "114.111.151.41",
+    "port": 80,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 75.53,
+    "asn": "AS45577",
+    "isp": "Intervolve Pty Ltd",
+    "latency_ms": 9777.82,
+    "last_checked": 1798134252.5037003
   }
 ]
