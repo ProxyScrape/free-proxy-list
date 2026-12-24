@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "31.170.17.141",
-    "port": 4153,
-    "country": "Latvia",
-    "country_code": "LV",
-    "city": "Saldus",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 9.15,
-    "asn": "AS43513",
-    "isp": "Sia Nano IT",
-    "latency_ms": 146.1,
-    "last_checked": 1798130185.9852383
-  },
-  {
     "protocol": "socks5",
     "ip": "195.13.182.211",
     "port": 8080,
@@ -26,8 +11,23 @@
     "uptime_percent": 55.65,
     "asn": "AS12578",
     "isp": "SIA Tet",
-    "latency_ms": 9176.96,
-    "last_checked": 1798130176.5205655
+    "latency_ms": 1696.22,
+    "last_checked": 1798130433.6525712
+  },
+  {
+    "protocol": "socks4",
+    "ip": "195.13.182.212",
+    "port": 443,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 18.12,
+    "asn": "AS12578",
+    "isp": "SIA Tet",
+    "latency_ms": 1656.44,
+    "last_checked": 1798130426.6391253
   },
   {
     "protocol": "socks5",
@@ -41,22 +41,52 @@
     "uptime_percent": 22.75,
     "asn": "AS12578",
     "isp": "SIA Tet",
-    "latency_ms": 2199.43,
-    "last_checked": 1798130141.897756
+    "latency_ms": 5443.49,
+    "last_checked": 1798130421.8428435
   },
   {
-    "protocol": "socks4",
-    "ip": "31.170.18.129",
-    "port": 4153,
+    "protocol": "http",
+    "ip": "31.58.171.182",
+    "port": 3128,
     "country": "Latvia",
     "country_code": "LV",
-    "city": "Saldus",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 28.07,
+    "asn": "AS56971",
+    "isp": "CGI GLOBAL LIMITED",
+    "latency_ms": 8363.22,
+    "last_checked": 1798130417.6453247
+  },
+  {
+    "protocol": "http",
+    "ip": "31.58.171.182",
+    "port": 8081,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 11.66,
-    "asn": "AS43513",
-    "isp": "Sia Nano IT",
-    "latency_ms": 3246.58,
-    "last_checked": 1798130137.7939088
+    "uptime_percent": 29.38,
+    "asn": "AS56971",
+    "isp": "CGI GLOBAL LIMITED",
+    "latency_ms": 17471.64,
+    "last_checked": 1798130402.08481
+  },
+  {
+    "protocol": "http",
+    "ip": "195.13.182.211",
+    "port": 20612,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 34.12,
+    "asn": "AS12578",
+    "isp": "SIA Tet",
+    "latency_ms": 471.41,
+    "last_checked": 1798130366.034154
   }
 ]

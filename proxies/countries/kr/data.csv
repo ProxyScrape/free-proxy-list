@@ -1,35 +1,59 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-socks5,121.169.46.116,1090,South Korea,KR,Suwon,elite,true,86.68,AS4766,Korea Telecom,2713.18,1798130180.935067
-socks4,8.213.134.213,3128,South Korea,KR,Seoul,elite,true,1.34,AS45102,"Alibaba (US) Technology Co., Ltd.",3474.05,1798130175.516565
-socks4,8.213.134.213,31433,South Korea,KR,Seoul,elite,true,1.53,AS45102,"Alibaba (US) Technology Co., Ltd.",3527.51,1798130174.2311234
-socks4,8.213.134.213,41,South Korea,KR,Seoul,elite,true,1.55,AS45102,"Alibaba (US) Technology Co., Ltd.",10545.8,1798130169.0157282
-socks4,8.213.134.213,8090,South Korea,KR,Seoul,elite,true,1.53,AS45102,"Alibaba (US) Technology Co., Ltd.",10719.76,1798130168.8020601
-socks4,121.139.218.165,43295,South Korea,KR,Ongjin-gun,elite,true,34.0,AS4766,Korea Telecom,1313.94,1798130167.25501
-socks4,8.213.134.213,8083,South Korea,KR,Seoul,elite,true,1.57,AS45102,"Alibaba (US) Technology Co., Ltd.",10801.37,1798130166.9928553
-socks4,144.24.72.155,20204,South Korea,KR,Chuncheon,elite,true,11.18,AS31898,Oracle Corporation,18099.67,1798130158.3481357
-socks5,152.70.237.238,3128,South Korea,KR,Seoul,elite,true,45.16,AS31898,Oracle Corporation,4404.68,1798130156.196052
-socks5,183.106.215.208,1080,South Korea,KR,Yeongyang-gun,elite,true,92.79,AS4766,Korea Telecom,1536.65,1798130155.4607131
-socks5,111.92.189.158,1080,South Korea,KR,Seongnam-si,elite,true,46.31,AS4766,INAMES,1503.46,1798130154.3707063
-socks4,144.24.72.155,20209,South Korea,KR,Chuncheon,elite,true,32.87,AS31898,Oracle Corporation,14734.57,1798130148.6371768
-socks4,144.24.72.155,20349,South Korea,KR,Chuncheon,elite,true,16.86,AS31898,Oracle Corporation,15113.78,1798130148.5960562
-socks4,183.106.215.208,1080,South Korea,KR,Yeongyang-gun,elite,true,83.85,AS4766,Korea Telecom,1311.4,1798130147.871816
-socks4,43.108.34.208,1080,South Korea,KR,Seoul,elite,true,20.36,AS45102,"Alibaba (US) Technology Co., Ltd.",5302.87,1798130139.587007
-socks5,43.155.215.149,20000,South Korea,KR,Seoul,elite,true,18.11,AS132203,Shenzhen Tencent Computer Systems Company Limited,1602.44,1798130128.2928014
-socks5,43.108.34.208,1080,South Korea,KR,Seoul,elite,true,28.81,AS45102,"Alibaba (US) Technology Co., Ltd.",5741.19,1798130126.9660897
-socks5,144.24.72.155,20312,South Korea,KR,Chuncheon,elite,true,59.61,AS31898,Oracle Corporation,17148.94,1798130123.48233
-socks4,168.110.106.228,20396,South Korea,KR,Chuncheon,elite,true,35.34,AS31898,Oracle Corporation,19723.02,1798130116.9082406
-socks5,144.24.72.155,20231,South Korea,KR,Chuncheon,elite,true,58.91,AS31898,Oracle Corporation,28652.04,1798130111.7475019
-http,8.213.151.128,3128,South Korea,KR,Seoul,elite,true,94.21,AS45102,"Alibaba (US) Technology Co., Ltd.",668.35,1798130108.2244234
-http,221.167.189.46,8080,South Korea,KR,Ulsan,elite,true,49.19,AS4766,Korea Telecom,1184.66,1798130104.056076
-socks5,144.24.72.155,20308,South Korea,KR,Chuncheon,elite,true,57.81,AS31898,Oracle Corporation,24306.26,1798130101.4828439
-socks5,168.110.106.228,20233,South Korea,KR,Chuncheon,elite,true,54.55,AS31898,Oracle Corporation,27812.65,1798130100.6858008
-socks5,144.24.72.155,20230,South Korea,KR,Chuncheon,elite,true,59.81,AS31898,Oracle Corporation,20694.11,1798130082.3360786
-http,8.213.156.191,194,South Korea,KR,Seoul,elite,false,1.16,AS45102,"Alibaba (US) Technology Co., Ltd.",3657.35,1798130078.2341747
-socks5,8.213.156.191,20,South Korea,KR,Seoul,elite,true,1.36,AS45102,"Alibaba (US) Technology Co., Ltd.",9422.7,1798130076.416094
-http,8.213.156.191,888,South Korea,KR,Seoul,elite,false,1.94,AS45102,"Alibaba (US) Technology Co., Ltd.",5900.65,1798130076.0010629
-socks5,8.213.156.191,808,South Korea,KR,Seoul,elite,true,1.28,AS45102,"Alibaba (US) Technology Co., Ltd.",10351.04,1798130075.5540972
-socks5,8.213.156.191,8444,South Korea,KR,Seoul,elite,true,1.36,AS45102,"Alibaba (US) Technology Co., Ltd.",11759.59,1798130074.1539023
-socks5,8.213.156.191,194,South Korea,KR,Seoul,elite,true,1.33,AS45102,"Alibaba (US) Technology Co., Ltd.",11991.0,1798130073.9317808
-http,140.245.66.105,8081,South Korea,KR,Chuncheon,transparent,false,15.44,AS31898,Oracle Corporation,4709.64,1798130073.1211495
-socks5,8.213.156.191,13,South Korea,KR,Seoul,elite,true,1.27,AS45102,"Alibaba (US) Technology Co., Ltd.",13832.89,1798130072.0782273
-http,8.213.156.191,443,South Korea,KR,Seoul,elite,false,1.04,AS45102,"Alibaba (US) Technology Co., Ltd.",11596.89,1798130070.2148867
+socks4,152.70.237.238,3128,South Korea,KR,Seoul,elite,true,45.12,AS31898,Oracle Corporation,1001.22,1798130458.2875354
+socks5,183.106.215.208,1080,South Korea,KR,Yeongyang-gun,elite,true,92.8,AS4766,Korea Telecom,1611.38,1798130455.033491
+socks4,183.106.215.208,1080,South Korea,KR,Yeongyang-gun,elite,true,83.85,AS4766,Korea Telecom,1365.55,1798130450.3574436
+socks4,144.24.72.155,20204,South Korea,KR,Chuncheon,elite,true,11.2,AS31898,Oracle Corporation,10315.45,1798130447.736928
+socks4,168.110.106.228,20211,South Korea,KR,Chuncheon,elite,true,38.53,AS31898,Oracle Corporation,11143.07,1798130445.7755332
+socks5,144.24.72.155,20204,South Korea,KR,Chuncheon,elite,true,19.57,AS31898,Oracle Corporation,12556.6,1798130445.511955
+socks4,168.110.106.228,20310,South Korea,KR,Chuncheon,elite,true,39.94,AS31898,Oracle Corporation,11637.03,1798130445.4102035
+socks4,168.110.106.228,20200,South Korea,KR,Chuncheon,elite,true,4.81,AS31898,Oracle Corporation,10327.29,1798130445.34121
+socks4,168.110.106.228,20396,South Korea,KR,Chuncheon,elite,true,35.35,AS31898,Oracle Corporation,11835.89,1798130445.0902936
+http,8.213.151.128,3128,South Korea,KR,Seoul,elite,true,94.21,AS45102,"Alibaba (US) Technology Co., Ltd.",674.28,1798130442.2746673
+socks4,43.108.34.208,1080,South Korea,KR,Seoul,elite,true,20.37,AS45102,"Alibaba (US) Technology Co., Ltd.",7493.61,1798130440.2615137
+socks5,144.24.72.155,20231,South Korea,KR,Chuncheon,elite,true,58.92,AS31898,Oracle Corporation,14154.32,1798130439.822415
+socks5,144.24.72.155,20254,South Korea,KR,Chuncheon,elite,true,55.02,AS31898,Oracle Corporation,16622.13,1798130438.5884595
+socks4,114.108.177.104,60984,South Korea,KR,Daejeon,elite,true,34.75,AS3786,LG DACOM KIDC,1180.21,1798130438.2091415
+socks4,144.24.72.155,20200,South Korea,KR,Chuncheon,elite,true,4.73,AS31898,Oracle Corporation,12433.06,1798130437.9184613
+socks4,144.24.72.155,20396,South Korea,KR,Chuncheon,elite,true,36.4,AS31898,Oracle Corporation,6957.76,1798130437.505097
+socks4,144.24.72.155,20211,South Korea,KR,Chuncheon,elite,true,36.21,AS31898,Oracle Corporation,12264.58,1798130436.7448194
+socks5,144.24.72.155,20380,South Korea,KR,Chuncheon,elite,true,58.78,AS31898,Oracle Corporation,16443.49,1798130436.1216452
+socks5,168.110.106.228,20209,South Korea,KR,Chuncheon,elite,true,52.97,AS31898,Oracle Corporation,16480.52,1798130436.0830994
+socks5,144.24.72.155,20209,South Korea,KR,Chuncheon,elite,true,51.71,AS31898,Oracle Corporation,16407.18,1798130436.0830507
+socks5,144.24.72.155,20211,South Korea,KR,Chuncheon,elite,true,59.44,AS31898,Oracle Corporation,13164.53,1798130435.867897
+socks4,144.24.72.155,20233,South Korea,KR,Chuncheon,elite,true,32.61,AS31898,Oracle Corporation,11883.75,1798130434.667919
+socks5,43.108.34.208,1080,South Korea,KR,Seoul,elite,true,28.82,AS45102,"Alibaba (US) Technology Co., Ltd.",1695.5,1798130434.6239934
+socks5,144.24.72.155,20312,South Korea,KR,Chuncheon,elite,true,59.62,AS31898,Oracle Corporation,14928.54,1798130434.3603694
+socks4,144.24.72.155,20326,South Korea,KR,Chuncheon,elite,true,39.95,AS31898,Oracle Corporation,9983.79,1798130434.1207356
+socks4,144.24.72.155,20254,South Korea,KR,Chuncheon,elite,true,35.01,AS31898,Oracle Corporation,10263.58,1798130433.5926003
+http,221.167.189.46,8080,South Korea,KR,Ulsan,elite,true,49.25,AS4766,Korea Telecom,1432.62,1798130432.1547422
+socks4,144.24.72.155,20312,South Korea,KR,Chuncheon,elite,true,39.36,AS31898,Oracle Corporation,17646.62,1798130431.4058237
+socks4,168.110.106.228,20326,South Korea,KR,Chuncheon,elite,true,38.76,AS31898,Oracle Corporation,11633.09,1798130431.1410081
+socks4,144.24.72.155,20380,South Korea,KR,Chuncheon,elite,true,37.3,AS31898,Oracle Corporation,12624.57,1798130429.8173063
+socks4,144.24.72.155,20349,South Korea,KR,Chuncheon,elite,true,16.86,AS31898,Oracle Corporation,13209.18,1798130429.477111
+http,140.245.66.105,8081,South Korea,KR,Chuncheon,transparent,false,15.44,AS31898,Oracle Corporation,11279.43,1798130428.1006715
+socks4,168.110.106.228,20285,South Korea,KR,Chuncheon,elite,true,25.5,AS31898,Oracle Corporation,15528.02,1798130425.6769948
+socks5,168.110.106.228,20310,South Korea,KR,Chuncheon,elite,true,60.5,AS31898,Oracle Corporation,22980.57,1798130421.071881
+socks4,168.110.106.228,20349,South Korea,KR,Chuncheon,elite,true,16.98,AS31898,Oracle Corporation,16576.92,1798130420.02486
+socks4,168.110.106.228,20233,South Korea,KR,Chuncheon,elite,true,34.66,AS31898,Oracle Corporation,18330.62,1798130417.3278482
+socks4,144.24.72.155,20308,South Korea,KR,Chuncheon,elite,true,38.72,AS31898,Oracle Corporation,19711.55,1798130416.883472
+socks4,144.24.72.155,20230,South Korea,KR,Chuncheon,elite,true,40.03,AS31898,Oracle Corporation,18804.22,1798130416.8607793
+socks5,144.24.72.155,20230,South Korea,KR,Chuncheon,elite,true,59.82,AS31898,Oracle Corporation,19693.26,1798130415.9995558
+socks4,144.24.72.155,20209,South Korea,KR,Chuncheon,elite,true,32.88,AS31898,Oracle Corporation,18831.21,1798130414.5891192
+socks5,152.70.237.238,3128,South Korea,KR,Seoul,elite,true,45.16,AS31898,Oracle Corporation,5187.88,1798130411.3964303
+socks5,144.24.72.155,20308,South Korea,KR,Chuncheon,elite,true,57.82,AS31898,Oracle Corporation,22137.74,1798130411.274342
+socks5,144.24.72.155,20233,South Korea,KR,Chuncheon,elite,true,51.86,AS31898,Oracle Corporation,26007.45,1798130394.261963
+http,47.80.26.236,8080,South Korea,KR,Seoul,elite,false,18.15,AS45102,"Alibaba (US) Technology Co., Ltd.",11440.93,1798130393.9054036
+socks5,168.110.106.228,20233,South Korea,KR,Chuncheon,elite,true,54.57,AS31898,Oracle Corporation,20136.46,1798130392.2532394
+socks5,168.110.106.228,20211,South Korea,KR,Chuncheon,elite,true,60.9,AS31898,Oracle Corporation,22480.69,1798130389.9235165
+http,8.220.205.172,9000,South Korea,KR,Seoul,elite,false,1.23,AS45102,"Alibaba (US) Technology Co., Ltd.",9691.47,1798130387.776787
+socks4,168.110.106.228,20209,South Korea,KR,Chuncheon,elite,true,33.0,AS31898,Oracle Corporation,24597.57,1798130387.683579
+http,8.220.205.172,80,South Korea,KR,Seoul,elite,false,1.16,AS45102,"Alibaba (US) Technology Co., Ltd.",11081.23,1798130386.340918
+socks5,121.169.46.116,1090,South Korea,KR,Suwon,elite,true,86.68,AS4766,Korea Telecom,1554.71,1798130385.3484967
+socks5,168.110.106.228,20349,South Korea,KR,Chuncheon,elite,true,29.16,AS31898,Oracle Corporation,16299.95,1798130378.1462784
+socks5,168.110.106.228,20326,South Korea,KR,Chuncheon,elite,true,59.95,AS31898,Oracle Corporation,16815.77,1798130377.6464953
+socks5,168.110.106.228,20200,South Korea,KR,Chuncheon,elite,true,6.97,AS31898,Oracle Corporation,10017.8,1798130365.5425067
+http,144.24.72.155,20254,South Korea,KR,Chuncheon,elite,false,7.43,AS31898,Oracle Corporation,13789.36,1798130362.75959
+socks5,8.220.204.215,3129,South Korea,KR,Seoul,elite,true,1.58,AS45102,"Alibaba (US) Technology Co., Ltd.",6435.48,1798130357.6705787
+socks5,144.24.72.155,20200,South Korea,KR,Chuncheon,elite,true,6.13,AS31898,Oracle Corporation,17873.64,1798130355.2430463
+socks5,8.220.204.215,30001,South Korea,KR,Seoul,elite,true,1.59,AS45102,"Alibaba (US) Technology Co., Ltd.",11901.64,1798130349.906415
+socks5,8.220.204.215,9200,South Korea,KR,Seoul,elite,true,1.58,AS45102,"Alibaba (US) Technology Co., Ltd.",14943.54,1798130346.8758214
