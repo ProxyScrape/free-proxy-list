@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "92.240.243.117",
-    "port": 81,
+    "protocol": "socks4",
+    "ip": "109.248.131.121",
+    "port": 1080,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Astana",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 39.53,
+    "asn": "AS201179",
+    "isp": "Teraline Telecom LLP",
+    "latency_ms": 443.86,
+    "last_checked": 1798092052.739276
+  },
+  {
+    "protocol": "socks5",
+    "ip": "95.56.242.36",
+    "port": 1080,
     "country": "Kazakhstan",
     "country_code": "KZ",
     "city": "Almaty",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 18.1,
-    "asn": "AS58289",
-    "isp": "Kazakhstan Network Communication LLP",
-    "latency_ms": 4349.83,
-    "last_checked": 1798091690.0358922
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 29.21,
+    "asn": "AS9198",
+    "isp": "JSC Kazakhtelecom",
+    "latency_ms": 4019.76,
+    "last_checked": 1798092051.4480474
   },
   {
     "protocol": "socks5",
@@ -26,7 +41,37 @@
     "uptime_percent": 31.02,
     "asn": "AS35104",
     "isp": "Jusan Mobile JSC",
-    "latency_ms": 8276.55,
-    "last_checked": 1798091666.4129262
+    "latency_ms": 840.8,
+    "last_checked": 1798092045.5161586
+  },
+  {
+    "protocol": "socks5",
+    "ip": "31.169.30.214",
+    "port": 1080,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Kyzylorda",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 24.03,
+    "asn": "AS9198",
+    "isp": "JSC Kazakhtelecom",
+    "latency_ms": 682.4,
+    "last_checked": 1798092042.5162747
+  },
+  {
+    "protocol": "http",
+    "ip": "91.185.20.162",
+    "port": 8080,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Astana",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 24.46,
+    "asn": "AS41798",
+    "isp": "TTC Network",
+    "latency_ms": 4101.82,
+    "last_checked": 1798092018.818941
   }
 ]
