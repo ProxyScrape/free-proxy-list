@@ -1,5 +1,35 @@
 [
   {
+    "protocol": "socks5",
+    "ip": "147.91.83.83",
+    "port": 1080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 62.39,
+    "asn": "AS13092",
+    "isp": "Akademska mreza Republike Srbije - AMRES",
+    "latency_ms": 204.12,
+    "last_checked": 1798122938.9480171
+  },
+  {
+    "protocol": "socks4",
+    "ip": "217.169.223.18",
+    "port": 1080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 11.66,
+    "asn": "AS9125",
+    "isp": "Orion Telekom Client Network",
+    "latency_ms": 8122.59,
+    "last_checked": 1798122891.0371382
+  },
+  {
     "protocol": "http",
     "ip": "95.140.113.74",
     "port": 6666,
@@ -7,26 +37,11 @@
     "country_code": "RS",
     "city": "Belgrade",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 25.97,
     "asn": "AS9125",
     "isp": "Orion Telekom Network",
-    "latency_ms": 9173.3,
-    "last_checked": 1798122599.9928477
-  },
-  {
-    "protocol": "http",
-    "ip": "212.200.223.89",
-    "port": 8080,
-    "country": "Serbia",
-    "country_code": "RS",
-    "city": "Novi Sad",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 40.62,
-    "asn": "AS8400",
-    "isp": "TELEKOM SRBIJA a.d.",
-    "latency_ms": 7303.85,
-    "last_checked": 1798122578.9011066
+    "latency_ms": 8218.14,
+    "last_checked": 1798122810.6011627
   }
 ]
