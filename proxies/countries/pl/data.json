@@ -1,18 +1,48 @@
 [
   {
     "protocol": "socks4",
-    "ip": "178.183.64.178",
+    "ip": "37.131.164.94",
+    "port": 59341,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Krzęcin",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 14.46,
+    "asn": "AS35745",
+    "isp": "Provector Sp. z o.o",
+    "latency_ms": 1230.02,
+    "last_checked": 1798233961.3744144
+  },
+  {
+    "protocol": "socks5",
+    "ip": "89.230.243.11",
     "port": 1080,
     "country": "Poland",
     "country_code": "PL",
-    "city": "Katowice",
+    "city": "Myślachowice",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 56.2,
-    "asn": "AS12912",
-    "isp": "T-Mobile Polska S.A.",
-    "latency_ms": 1299.27,
-    "last_checked": 1798233701.5343177
+    "uptime_percent": 54.73,
+    "asn": "AS21021",
+    "isp": "Multimedia Polska S.A.",
+    "latency_ms": 7452.0,
+    "last_checked": 1798233950.2841709
+  },
+  {
+    "protocol": "http",
+    "ip": "80.51.61.1",
+    "port": 8080,
+    "country": "Poland",
+    "country_code": "PL",
+    "city": "Bukowina Tatrzańska",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 15.49,
+    "asn": "AS5617",
+    "isp": "Orange Polska Spolka Akcyjna",
+    "latency_ms": 5961.3,
+    "last_checked": 1798233948.6399531
   },
   {
     "protocol": "socks5",
@@ -23,11 +53,11 @@
     "city": "Leszno",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 30.97,
+    "uptime_percent": 30.98,
     "asn": "AS12912",
     "isp": "T-Mobile Polska S.A.",
-    "latency_ms": 8146.06,
-    "last_checked": 1798233680.868094
+    "latency_ms": 2425.11,
+    "last_checked": 1798233945.931767
   },
   {
     "protocol": "http",
@@ -37,42 +67,12 @@
     "country_code": "PL",
     "city": "Szczecin",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 28.16,
+    "ssl": true,
+    "uptime_percent": 28.17,
     "asn": "AS60645",
     "isp": "AS Consulting Sp. z o. o.",
-    "latency_ms": 5730.35,
-    "last_checked": 1798233668.69178
-  },
-  {
-    "protocol": "socks4",
-    "ip": "185.149.202.10",
-    "port": 1080,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Zakopane",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 30.0,
-    "asn": "AS62201",
-    "isp": "Krzysztof Trzop trading as KTM Telekom",
-    "latency_ms": 137.48,
-    "last_checked": 1798233659.6534066
-  },
-  {
-    "protocol": "http",
-    "ip": "195.205.134.1",
-    "port": 8080,
-    "country": "Poland",
-    "country_code": "PL",
-    "city": "Białka Tatrzańska",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 15.49,
-    "asn": "AS5617",
-    "isp": "Orange Polska Spolka Akcyjna",
-    "latency_ms": 13231.92,
-    "last_checked": 1798233636.9567387
+    "latency_ms": 8675.75,
+    "last_checked": 1798233925.4510376
   },
   {
     "protocol": "http",
@@ -82,11 +82,11 @@
     "country_code": "PL",
     "city": "Wroclaw",
     "anonymity": "elite",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 64.11,
     "asn": "AS16276",
     "isp": "OVH SAS",
-    "latency_ms": 7448.01,
-    "last_checked": 1798233548.2130358
+    "latency_ms": 7312.65,
+    "last_checked": 1798233830.0407948
   }
 ]
