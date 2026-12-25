@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "195.178.56.35",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "95.140.118.34",
+    "port": 1080,
     "country": "Serbia",
     "country_code": "RS",
     "city": "Belgrade",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 2.42,
-    "asn": "AS8400",
-    "isp": "TELEKOM SRBIJA a.d.",
-    "latency_ms": 4839.12,
-    "last_checked": 1798160169.7487652
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.55,
+    "asn": "AS9125",
+    "isp": "Orion Telekom Network",
+    "latency_ms": 131.87,
+    "last_checked": 1798160496.1697571
+  },
+  {
+    "protocol": "socks4",
+    "ip": "109.245.110.145",
+    "port": 4145,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 43.12,
+    "asn": "AS15958",
+    "isp": "CETIN Ltd. Belgrade",
+    "latency_ms": 146.0,
+    "last_checked": 1798160495.4172273
   },
   {
     "protocol": "socks5",
@@ -23,25 +38,10 @@
     "city": "Belgrade",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 60.3,
+    "uptime_percent": 60.31,
     "asn": "AS13092",
     "isp": "Akademska mreza Republike Srbije - AMRES",
-    "latency_ms": 1215.17,
-    "last_checked": 1798160155.5560873
-  },
-  {
-    "protocol": "http",
-    "ip": "95.140.113.74",
-    "port": 6666,
-    "country": "Serbia",
-    "country_code": "RS",
-    "city": "Belgrade",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 25.98,
-    "asn": "AS9125",
-    "isp": "Orion Telekom Network",
-    "latency_ms": 6485.95,
-    "last_checked": 1798160109.1691203
+    "latency_ms": 1751.62,
+    "last_checked": 1798160476.871985
   }
 ]
