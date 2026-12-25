@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "185.135.69.34",
-    "port": 80,
+    "protocol": "socks4",
+    "ip": "37.237.205.235",
+    "port": 1080,
     "country": "Iraq",
     "country_code": "IQ",
-    "city": "Al Mansour",
+    "city": "Baghdad",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 96.71,
-    "asn": "AS205889",
-    "isp": "Giganet Telecom",
-    "latency_ms": 137.06,
-    "last_checked": 1798156270.1238782
+    "ssl": true,
+    "uptime_percent": 33.28,
+    "asn": "AS203214",
+    "isp": "Hulum",
+    "latency_ms": 466.17,
+    "last_checked": 1798156613.6167006
+  },
+  {
+    "protocol": "socks5",
+    "ip": "185.181.111.160",
+    "port": 1080,
+    "country": "Iraq",
+    "country_code": "IQ",
+    "city": "Sulaymaniyah",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 45.2,
+    "asn": "AS48492",
+    "isp": "I.Q Online for Internet Services and Communications LLC",
+    "latency_ms": 3844.49,
+    "last_checked": 1798156600.5079942
   },
   {
     "protocol": "socks5",
@@ -26,22 +41,37 @@
     "uptime_percent": 38.75,
     "asn": "AS197882",
     "isp": "Tarin General Trading and Setting Up Internet Device LTD",
-    "latency_ms": 421.73,
-    "last_checked": 1798156260.3004196
+    "latency_ms": 7660.05,
+    "last_checked": 1798156592.8596525
   },
   {
-    "protocol": "socks5",
-    "ip": "130.255.94.32",
-    "port": 5080,
+    "protocol": "http",
+    "ip": "185.135.69.34",
+    "port": 80,
     "country": "Iraq",
     "country_code": "IQ",
-    "city": "Erbil",
+    "city": "Al Mansour",
     "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 96.71,
+    "asn": "AS205889",
+    "isp": "Giganet Telecom",
+    "latency_ms": 144.32,
+    "last_checked": 1798156558.9882996
+  },
+  {
+    "protocol": "http",
+    "ip": "62.201.217.194",
+    "port": 8080,
+    "country": "Iraq",
+    "country_code": "IQ",
+    "city": "Kelar",
+    "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 45.68,
-    "asn": "AS197882",
-    "isp": "Tarin General Trading and Setting Up Internet Device LTD",
-    "latency_ms": 1435.76,
-    "last_checked": 1798156203.4452565
+    "uptime_percent": 8.47,
+    "asn": "AS44217",
+    "isp": "BAG",
+    "latency_ms": 3755.13,
+    "last_checked": 1798156460.2327557
   }
 ]
