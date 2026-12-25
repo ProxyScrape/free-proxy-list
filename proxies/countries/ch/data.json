@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "http",
-    "ip": "193.148.250.155",
-    "port": 8090,
+    "protocol": "socks5",
+    "ip": "82.163.7.168",
+    "port": 1080,
     "country": "Switzerland",
     "country_code": "CH",
-    "city": "Zurich",
-    "anonymity": "transparent",
+    "city": "Gland",
+    "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 77.36,
-    "asn": "AS34927",
-    "isp": "iFog GmbH",
-    "latency_ms": 9416.28,
-    "last_checked": 1798209843.6350896
+    "uptime_percent": 74.01,
+    "asn": "AS213929",
+    "isp": "UP-NETWORK Sarl",
+    "latency_ms": 5232.12,
+    "last_checked": 1798210127.8157907
   },
   {
     "protocol": "http",
@@ -23,25 +23,40 @@
     "city": "Zurich",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 26.59,
+    "uptime_percent": 26.6,
     "asn": "AS396982",
     "isp": "Google LLC",
-    "latency_ms": 369.55,
-    "last_checked": 1798209840.0484235
+    "latency_ms": 518.07,
+    "last_checked": 1798210119.6502678
   },
   {
-    "protocol": "socks5",
-    "ip": "82.163.7.168",
-    "port": 1080,
+    "protocol": "http",
+    "ip": "62.220.129.81",
+    "port": 8080,
     "country": "Switzerland",
     "country_code": "CH",
-    "city": "Gland",
-    "anonymity": "elite",
+    "city": "Lausanne",
+    "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 74.13,
-    "asn": "AS213929",
-    "isp": "UP-NETWORK Sarl",
-    "latency_ms": 9286.95,
-    "last_checked": 1798209823.3935246
+    "uptime_percent": 29.66,
+    "asn": "AS6893",
+    "isp": "Saitis Network, N.Desir",
+    "latency_ms": 2258.5,
+    "last_checked": 1798210069.0077734
+  },
+  {
+    "protocol": "http",
+    "ip": "193.148.250.155",
+    "port": 8090,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Zurich",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 77.3,
+    "asn": "AS34927",
+    "isp": "iFog GmbH",
+    "latency_ms": 17443.62,
+    "last_checked": 1798210057.8574238
   }
 ]
