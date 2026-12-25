@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "60.251.191.5",
-    "port": 80,
+    "protocol": "socks5",
+    "ip": "114.34.205.21",
+    "port": 1080,
     "country": "Taiwan",
     "country_code": "TW",
     "city": "New Taipei City",
-    "anonymity": "anonymous",
+    "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 26.2,
+    "uptime_percent": 99.2,
     "asn": "AS3462",
     "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 741.0,
-    "last_checked": 1798237558.451303
+    "latency_ms": 1262.6,
+    "last_checked": 1798237840.1878333
+  },
+  {
+    "protocol": "http",
+    "ip": "61.216.156.222",
+    "port": 60808,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Taipei",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 5.3,
+    "asn": "AS3462",
+    "isp": "Chunghwa Telecom Co., Ltd.",
+    "latency_ms": 12088.62,
+    "last_checked": 1798237824.6928797
   },
   {
     "protocol": "http",
@@ -26,22 +41,37 @@
     "uptime_percent": 47.73,
     "asn": "AS396982",
     "isp": "Google LLC",
-    "latency_ms": 672.04,
-    "last_checked": 1798237549.001934
+    "latency_ms": 640.8,
+    "last_checked": 1798237804.601435
   },
   {
-    "protocol": "socks5",
-    "ip": "114.34.205.21",
-    "port": 1080,
+    "protocol": "http",
+    "ip": "106.104.177.158",
+    "port": 60808,
     "country": "Taiwan",
     "country_code": "TW",
-    "city": "New Taipei City",
+    "city": "Houli",
     "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 99.2,
-    "asn": "AS3462",
-    "isp": "Chunghwa Telecom Co., Ltd.",
-    "latency_ms": 1267.12,
-    "last_checked": 1798237545.988209
+    "ssl": false,
+    "uptime_percent": 5.75,
+    "asn": "AS4780",
+    "isp": "Digital United Inc.",
+    "latency_ms": 10219.62,
+    "last_checked": 1798237776.8167562
+  },
+  {
+    "protocol": "http",
+    "ip": "27.147.28.73",
+    "port": 8080,
+    "country": "Taiwan",
+    "country_code": "TW",
+    "city": "Xindian District",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 9.35,
+    "asn": "AS18429",
+    "isp": "Extra-Lan Technologies Co., LTD",
+    "latency_ms": 5070.75,
+    "last_checked": 1798237735.63913
   }
 ]
