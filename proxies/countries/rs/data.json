@@ -1,6 +1,21 @@
 [
   {
     "protocol": "socks4",
+    "ip": "109.245.67.55",
+    "port": 1080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 24.88,
+    "asn": "AS15958",
+    "isp": "CETIN Ltd. Belgrade",
+    "latency_ms": 3390.36,
+    "last_checked": 1798190515.8865314
+  },
+  {
+    "protocol": "socks4",
     "ip": "109.245.110.145",
     "port": 4145,
     "country": "Serbia",
@@ -11,23 +26,8 @@
     "uptime_percent": 43.15,
     "asn": "AS15958",
     "isp": "CETIN Ltd. Belgrade",
-    "latency_ms": 7757.09,
-    "last_checked": 1798190176.5129457
-  },
-  {
-    "protocol": "http",
-    "ip": "82.117.211.42",
-    "port": 8085,
-    "country": "Serbia",
-    "country_code": "RS",
-    "city": "Ečka",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 27.0,
-    "asn": "AS31042",
-    "isp": "Serbia BroadBand",
-    "latency_ms": 9802.01,
-    "last_checked": 1798190140.4175572
+    "latency_ms": 1147.24,
+    "last_checked": 1798190471.242752
   },
   {
     "protocol": "http",
@@ -37,11 +37,41 @@
     "country_code": "RS",
     "city": "Novi Sad",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 40.7,
     "asn": "AS8400",
     "isp": "TELEKOM SRBIJA a.d.",
-    "latency_ms": 839.37,
-    "last_checked": 1798190127.178517
+    "latency_ms": 650.83,
+    "last_checked": 1798190441.2047946
+  },
+  {
+    "protocol": "http",
+    "ip": "195.178.56.32",
+    "port": 8080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 2.43,
+    "asn": "AS8400",
+    "isp": "TELEKOM SRBIJA a.d.",
+    "latency_ms": 3536.09,
+    "last_checked": 1798190427.0250633
+  },
+  {
+    "protocol": "http",
+    "ip": "82.117.211.42",
+    "port": 8085,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Ečka",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 27.0,
+    "asn": "AS31042",
+    "isp": "Serbia BroadBand",
+    "latency_ms": 10075.02,
+    "last_checked": 1798190404.5008113
   }
 ]
