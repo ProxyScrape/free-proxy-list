@@ -8,11 +8,11 @@
     "city": "Stockholm",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 99.52,
+    "uptime_percent": 99.53,
     "asn": "AS210644",
     "isp": "Aeza Group LLC",
-    "latency_ms": 189.36,
-    "last_checked": 1798186634.9156024
+    "latency_ms": 424.44,
+    "last_checked": 1798186930.8127232
   },
   {
     "protocol": "socks5",
@@ -23,11 +23,11 @@
     "city": "Gothenburg",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 49.7,
+    "uptime_percent": 49.74,
     "asn": "AS8473",
     "isp": "Bahnhof Internet",
-    "latency_ms": 1194.29,
-    "last_checked": 1798186634.6556194
+    "latency_ms": 3594.12,
+    "last_checked": 1798186919.3825216
   },
   {
     "protocol": "http",
@@ -37,11 +37,41 @@
     "country_code": "SE",
     "city": "Halmstad",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 26.8,
     "asn": "AS8473",
     "isp": "Bahnhof Internet",
-    "latency_ms": 3515.74,
-    "last_checked": 1798186622.4051917
+    "latency_ms": 761.92,
+    "last_checked": 1798186886.673533
+  },
+  {
+    "protocol": "http",
+    "ip": "194.14.207.87",
+    "port": 8001,
+    "country": "Sweden",
+    "country_code": "SE",
+    "city": "Stockholm",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 63.51,
+    "asn": "AS206170",
+    "isp": "Yelles AB",
+    "latency_ms": 2535.9,
+    "last_checked": 1798186822.209744
+  },
+  {
+    "protocol": "http",
+    "ip": "194.14.207.87",
+    "port": 80,
+    "country": "Sweden",
+    "country_code": "SE",
+    "city": "Stockholm",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 63.42,
+    "asn": "AS206170",
+    "isp": "Yelles AB",
+    "latency_ms": 2832.44,
+    "last_checked": 1798186786.4368606
   }
 ]
