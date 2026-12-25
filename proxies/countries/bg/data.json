@@ -1,33 +1,63 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "46.10.198.10",
-    "port": 4153,
+    "protocol": "socks5",
+    "ip": "31.211.142.115",
+    "port": 8192,
     "country": "Bulgaria",
     "country_code": "BG",
-    "city": "Sofia",
+    "city": "Levski",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 42.24,
-    "asn": "AS8866",
-    "isp": "Vivacom Bulgaria EAD",
-    "latency_ms": 1174.24,
-    "last_checked": 1798202362.4512737
+    "uptime_percent": 41.75,
+    "asn": "AS197897",
+    "isp": "5KOM",
+    "latency_ms": 1517.62,
+    "last_checked": 1798202652.4742503
+  },
+  {
+    "protocol": "socks4",
+    "ip": "109.160.97.49",
+    "port": 4145,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Opaka",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 24.44,
+    "asn": "AS205352",
+    "isp": "Kabelnet LTD",
+    "latency_ms": 960.43,
+    "last_checked": 1798202651.4882119
   },
   {
     "protocol": "http",
-    "ip": "213.169.33.12",
+    "ip": "213.169.33.10",
     "port": 8001,
     "country": "Bulgaria",
     "country_code": "BG",
     "city": "Sofia",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 26.59,
+    "uptime_percent": 19.0,
     "asn": "AS8717",
     "isp": "A1 Bulgaria EAD",
-    "latency_ms": 1019.7,
-    "last_checked": 1798202341.7258475
+    "latency_ms": 2488.06,
+    "last_checked": 1798202631.464726
+  },
+  {
+    "protocol": "http",
+    "ip": "213.169.33.3",
+    "port": 8001,
+    "country": "Bulgaria",
+    "country_code": "BG",
+    "city": "Sofia",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 18.96,
+    "asn": "AS8717",
+    "isp": "A1 Bulgaria EAD",
+    "latency_ms": 9148.05,
+    "last_checked": 1798202621.5209708
   },
   {
     "protocol": "http",
@@ -37,11 +67,11 @@
     "country_code": "BG",
     "city": "Sofia",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 19.12,
     "asn": "AS8717",
     "isp": "A1 Bulgaria EAD",
-    "latency_ms": 11744.48,
-    "last_checked": 1798202332.772185
+    "latency_ms": 9719.23,
+    "last_checked": 1798202587.8088164
   }
 ]
