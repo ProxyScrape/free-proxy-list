@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "http",
-    "ip": "96.1.101.113",
-    "port": 80,
-    "country": "Canada",
-    "country_code": "CA",
-    "city": "Calgary",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 34.74,
-    "asn": "AS852",
-    "isp": "TELUS Communications Inc.",
-    "latency_ms": 15340.33,
-    "last_checked": 1798247916.013986
-  },
-  {
-    "protocol": "http",
-    "ip": "209.97.204.27",
-    "port": 8080,
-    "country": "Canada",
-    "country_code": "CA",
-    "city": "Kelowna",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 20.93,
-    "asn": "AS912",
-    "isp": "Hut 8 Mining Corp.",
-    "latency_ms": 3786.05,
-    "last_checked": 1798247870.281115
-  },
-  {
     "protocol": "socks5",
     "ip": "68.233.127.229",
     "port": 1080,
@@ -41,7 +11,52 @@
     "uptime_percent": 41.74,
     "asn": "AS31898",
     "isp": "Oracle Corporation",
-    "latency_ms": 18162.57,
-    "last_checked": 1798247868.4265184
+    "latency_ms": 4734.59,
+    "last_checked": 1798248544.537678
+  },
+  {
+    "protocol": "http",
+    "ip": "209.97.204.2",
+    "port": 8080,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Kelowna",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 21.41,
+    "asn": "AS912",
+    "isp": "Hut 8 Mining Corp.",
+    "latency_ms": 6312.01,
+    "last_checked": 1798248533.8696504
+  },
+  {
+    "protocol": "http",
+    "ip": "96.1.101.113",
+    "port": 80,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Calgary",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 34.75,
+    "asn": "AS852",
+    "isp": "TELUS Communications Inc.",
+    "latency_ms": 9739.09,
+    "last_checked": 1798248525.6972282
+  },
+  {
+    "protocol": "socks5",
+    "ip": "104.223.85.203",
+    "port": 1080,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Toronto",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 28.66,
+    "asn": "AS36352",
+    "isp": "HostPapa",
+    "latency_ms": 6107.19,
+    "last_checked": 1798248502.6160562
   }
 ]
