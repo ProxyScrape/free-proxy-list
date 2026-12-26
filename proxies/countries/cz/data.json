@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "95.129.101.73",
-    "port": 80,
+    "protocol": "socks4",
+    "ip": "185.40.80.143",
+    "port": 4153,
     "country": "Czechia",
     "country_code": "CZ",
-    "city": "Brno",
+    "city": "Klatovy",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 70.89,
-    "asn": "AS24641",
-    "isp": "FASTER CZ spol. s r.o.",
-    "latency_ms": 6689.09,
-    "last_checked": 1798279150.757407
+    "ssl": true,
+    "uptime_percent": 7.3,
+    "asn": "AS210712",
+    "isp": "Airweb",
+    "latency_ms": 3101.21,
+    "last_checked": 1798279545.206147
+  },
+  {
+    "protocol": "socks5",
+    "ip": "89.239.8.172",
+    "port": 1080,
+    "country": "Czechia",
+    "country_code": "CZ",
+    "city": "Jablonec nad Nisou",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 48.92,
+    "asn": "AS44489",
+    "isp": "smerovani Grepnet",
+    "latency_ms": 1115.06,
+    "last_checked": 1798279480.0639803
   }
 ]
