@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "http",
-    "ip": "96.1.101.113",
-    "port": 80,
+    "protocol": "socks5",
+    "ip": "151.145.63.243",
+    "port": 1080,
     "country": "Canada",
     "country_code": "CA",
-    "city": "Calgary",
+    "city": "Montreal",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 34.82,
-    "asn": "AS852",
-    "isp": "TELUS Communications Inc.",
-    "latency_ms": 13466.26,
-    "last_checked": 1798320985.8619092
+    "ssl": true,
+    "uptime_percent": 38.22,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 5900.69,
+    "last_checked": 1798321313.4720843
   },
   {
     "protocol": "http",
@@ -22,11 +22,26 @@
     "country_code": "CA",
     "city": "Kelowna",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 21.45,
+    "ssl": true,
+    "uptime_percent": 21.46,
     "asn": "AS912",
     "isp": "Hut 8 Mining Corp.",
-    "latency_ms": 6361.13,
-    "last_checked": 1798320881.2797327
+    "latency_ms": 2033.24,
+    "last_checked": 1798321306.7112002
+  },
+  {
+    "protocol": "socks5",
+    "ip": "70.38.101.182",
+    "port": 40000,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Montreal",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 59.29,
+    "asn": "AS32613",
+    "isp": "Leaseweb Canada Inc.",
+    "latency_ms": 1655.48,
+    "last_checked": 1798321283.5094845
   }
 ]
