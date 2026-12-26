@@ -1,50 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "109.248.131.121",
-    "port": 1080,
-    "country": "Kazakhstan",
-    "country_code": "KZ",
-    "city": "Astana",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 38.75,
-    "asn": "AS201179",
-    "isp": "Teraline Telecom LLP",
-    "latency_ms": 1446.03,
-    "last_checked": 1798264163.2982259
-  },
-  {
-    "protocol": "socks5",
-    "ip": "95.56.242.36",
-    "port": 1080,
-    "country": "Kazakhstan",
-    "country_code": "KZ",
-    "city": "Almaty",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 29.8,
-    "asn": "AS9198",
-    "isp": "JSC Kazakhtelecom",
-    "latency_ms": 7930.3,
-    "last_checked": 1798264146.9199955
-  },
-  {
-    "protocol": "socks5",
-    "ip": "188.0.153.235",
-    "port": 1080,
-    "country": "Kazakhstan",
-    "country_code": "KZ",
-    "city": "Aktau",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 31.12,
-    "asn": "AS35104",
-    "isp": "Jusan Mobile JSC",
-    "latency_ms": 1887.91,
-    "last_checked": 1798264130.646635
-  },
-  {
     "protocol": "http",
     "ip": "91.185.20.162",
     "port": 8080,
@@ -52,11 +7,26 @@
     "country_code": "KZ",
     "city": "Astana",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 24.53,
     "asn": "AS41798",
     "isp": "TTC Network",
-    "latency_ms": 10079.7,
-    "last_checked": 1798264080.9646447
+    "latency_ms": 3997.8,
+    "last_checked": 1798264777.3796237
+  },
+  {
+    "protocol": "http",
+    "ip": "92.240.243.117",
+    "port": 81,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Almaty",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 18.63,
+    "asn": "AS58289",
+    "isp": "Kazakhstan Network Communication LLP",
+    "latency_ms": 5272.53,
+    "last_checked": 1798264724.5050855
   }
 ]
