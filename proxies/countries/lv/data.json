@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "159.148.146.65",
-    "port": 5678,
-    "country": "Latvia",
-    "country_code": "LV",
-    "city": "Riga",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 47.0,
-    "asn": "AS2588",
-    "isp": "SIA \"BITE Latvija\"",
-    "latency_ms": 1493.75,
-    "last_checked": 1798365984.681014
-  },
-  {
     "protocol": "http",
     "ip": "195.13.182.211",
     "port": 20612,
@@ -22,12 +7,42 @@
     "country_code": "LV",
     "city": "Riga",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 33.73,
+    "ssl": true,
+    "uptime_percent": 33.77,
     "asn": "AS12578",
     "isp": "SIA Tet",
-    "latency_ms": 4087.66,
-    "last_checked": 1798365924.0999146
+    "latency_ms": 1178.77,
+    "last_checked": 1798366289.3727727
+  },
+  {
+    "protocol": "socks4",
+    "ip": "195.13.182.211",
+    "port": 443,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 6.31,
+    "asn": "AS12578",
+    "isp": "SIA Tet",
+    "latency_ms": 1466.4,
+    "last_checked": 1798366278.9064248
+  },
+  {
+    "protocol": "socks5",
+    "ip": "195.13.182.212",
+    "port": 443,
+    "country": "Latvia",
+    "country_code": "LV",
+    "city": "Riga",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 22.89,
+    "asn": "AS12578",
+    "isp": "SIA Tet",
+    "latency_ms": 5122.04,
+    "last_checked": 1798366277.2601097
   },
   {
     "protocol": "socks5",
@@ -41,7 +56,7 @@
     "uptime_percent": 55.45,
     "asn": "AS12578",
     "isp": "SIA Tet",
-    "latency_ms": 4449.86,
-    "last_checked": 1798365921.64806
+    "latency_ms": 1159.1,
+    "last_checked": 1798366264.8280213
   }
 ]
