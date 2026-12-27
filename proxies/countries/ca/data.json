@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "96.1.101.113",
-    "port": 80,
+    "protocol": "socks5",
+    "ip": "151.145.63.243",
+    "port": 1080,
     "country": "Canada",
     "country_code": "CA",
-    "city": "Calgary",
+    "city": "Montreal",
     "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 38.27,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 7589.97,
+    "last_checked": 1798341941.5906985
+  },
+  {
+    "protocol": "http",
+    "ip": "209.97.204.2",
+    "port": 8080,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Kelowna",
+    "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 34.84,
-    "asn": "AS852",
-    "isp": "TELUS Communications Inc.",
-    "latency_ms": 6515.67,
-    "last_checked": 1798341690.3155582
+    "uptime_percent": 21.7,
+    "asn": "AS912",
+    "isp": "Hut 8 Mining Corp.",
+    "latency_ms": 3367.91,
+    "last_checked": 1798341928.8404214
   },
   {
     "protocol": "http",
@@ -26,7 +41,37 @@
     "uptime_percent": 34.35,
     "asn": "AS6327",
     "isp": "Shaw Communications",
-    "latency_ms": 6578.18,
-    "last_checked": 1798341678.8771727
+    "latency_ms": 459.06,
+    "last_checked": 1798341927.0080132
+  },
+  {
+    "protocol": "socks4",
+    "ip": "24.37.245.42",
+    "port": 51056,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Montreal",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 25.25,
+    "asn": "AS5769",
+    "isp": "Le Groupe Videotron Ltee",
+    "latency_ms": 3563.98,
+    "last_checked": 1798341905.3182197
+  },
+  {
+    "protocol": "socks5",
+    "ip": "68.233.127.229",
+    "port": 1080,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Montreal",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 41.91,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 11913.4,
+    "last_checked": 1798341882.2500618
   }
 ]
