@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "77.42.95.221",
-    "port": 8889,
+    "protocol": "socks4",
+    "ip": "95.216.117.50",
+    "port": 9050,
     "country": "Finland",
     "country_code": "FI",
     "city": "Helsinki",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 25.95,
+    "ssl": true,
+    "uptime_percent": 22.68,
     "asn": "AS24940",
     "isp": "Hetzner Online GmbH",
-    "latency_ms": 481.78,
-    "last_checked": 1798412604.8683343
+    "latency_ms": 759.96,
+    "last_checked": 1798412940.2534356
+  },
+  {
+    "protocol": "socks5",
+    "ip": "95.216.117.50",
+    "port": 9050,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Helsinki",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 20.74,
+    "asn": "AS24940",
+    "isp": "Hetzner Online GmbH",
+    "latency_ms": 445.55,
+    "last_checked": 1798412939.896527
   },
   {
     "protocol": "http",
@@ -22,11 +37,26 @@
     "country_code": "FI",
     "city": "Helsinki",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 36.71,
+    "ssl": true,
+    "uptime_percent": 36.72,
     "asn": "AS215428",
     "isp": "Mykyta Skorobohatko",
-    "latency_ms": 15084.02,
-    "last_checked": 1798412585.531757
+    "latency_ms": 17748.51,
+    "last_checked": 1798412917.3371868
+  },
+  {
+    "protocol": "socks5",
+    "ip": "46.62.246.93",
+    "port": 9050,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Helsinki",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 18.5,
+    "asn": "AS24940",
+    "isp": "Hetzner Online GmbH",
+    "latency_ms": 11762.99,
+    "last_checked": 1798412902.3982394
   }
 ]
