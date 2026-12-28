@@ -1,36 +1,45 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-socks5,103.187.22.219,1080,Bangladesh,BD,Rajnagar,elite,true,99.55,AS139016,MD Abu Bakkar,1157.94,1798493830.5362704
-socks5,202.5.39.14,1080,Bangladesh,BD,Mathapanichara,elite,true,62.43,AS45326,BBTS-NEW,8113.6,1798493827.7022603
-http,103.61.241.129,8080,Bangladesh,BD,Paharpur,transparent,true,30.52,AS138640,HelloTech Limited,6101.25,1798493825.7937846
-socks4,114.130.89.94,1080,Bangladesh,BD,Dhaka,elite,true,56.53,AS17806,Mango Teleservices Limited,2022.38,1798493825.2580516
-socks5,175.29.184.187,1080,Bangladesh,BD,Dhaka,elite,true,50.41,AS17469,Access Telecom (BD) Ltd,4861.23,1798493824.2808006
-socks5,138.249.214.81,1080,Bangladesh,BD,Dhaka,elite,true,16.46,AS202656,Ivanov Vitaliy Sergeevich,11962.21,1798493822.790147
-socks5,103.118.85.75,1080,Bangladesh,BD,Joypur Hāt,elite,true,19.0,AS137961,Abuzz IT Limited,8281.7,1798493820.4587035
-socks5,103.245.109.226,1080,Bangladesh,BD,Dhaka,elite,true,48.64,AS58800,ACE IT Networks Limited,8432.65,1798493819.3692932
-socks4,202.5.38.121,1080,Bangladesh,BD,Chittagong,elite,true,59.27,AS45326,Broad Band Telecom Services Ltd,2060.78,1798493815.435064
-socks5,103.166.153.38,1080,Bangladesh,BD,Narayanganj,elite,true,38.44,AS142122,Netzone Computers,4140.78,1798493814.558492
-http,103.170.172.141,8080,Bangladesh,BD,Dhaka,elite,true,17.1,AS142595,AG Communication,8900.21,1798493811.680357
-socks4,103.81.175.210,1080,Bangladesh,BD,Barishal,elite,true,41.71,AS38203,ADN Telecom Ltd.,2248.86,1798493811.5262089
-http,160.202.146.48,8080,Bangladesh,BD,Paltan,transparent,false,28.87,AS132298,Antaranga Dot Com Ltd,5293.31,1798493811.3328288
-http,103.174.214.65,8080,Bangladesh,BD,Kafrul,elite,false,24.74,AS147314,IP Communications Limited,1651.65,1798493810.820774
-http,103.134.27.129,8080,Bangladesh,BD,Dhaka,transparent,false,13.23,AS137967,Md Abdur Rouf,1742.87,1798493808.8160436
-socks5,119.148.7.10,22122,Bangladesh,BD,Dhaka,elite,true,53.37,AS23923,Agni Systems Limited,9293.11,1798493808.664083
-socks5,163.47.37.190,1080,Bangladesh,BD,Gulshan,elite,true,51.52,AS63961,Bangladesh Research and Education Network (BdREN),4169.37,1798493803.2584472
-socks4,103.159.73.217,1080,Bangladesh,BD,Dhaka,elite,true,52.81,AS141433,Netcom Internet Service,834.84,1798493802.0686874
-http,182.252.89.134,8080,Bangladesh,BD,Dhaka,transparent,false,20.61,AS23923,Agni Systems Limited,4377.91,1798493801.2551124
-http,103.140.167.232,8080,Bangladesh,BD,Sonargaon,elite,true,30.11,AS139270,Access Communication,4867.41,1798493795.7887614
-http,103.251.232.5,8090,Bangladesh,BD,Dhaka,transparent,false,12.15,AS133034,Virtual American Companies (BD) Limited,5811.52,1798493790.1292377
-socks4,202.5.39.76,1080,Bangladesh,BD,Mathapanichara,elite,true,40.77,AS45326,BBTS-NEW,3887.67,1798493781.3551924
-http,103.204.211.103,8080,Bangladesh,BD,Dhaka,transparent,false,17.87,AS58682,Level3 Carrier Limited,14054.36,1798493769.5631661
-http,157.10.80.77,8080,Bangladesh,BD,Rāmganj,elite,false,23.33,AS152304,Md Mostafizur Rahman,5528.66,1798493767.9007883
-http,103.79.183.109,8080,Bangladesh,BD,Khulna,elite,false,37.05,AS136009,SPEEDNET,584.49,1798493766.4409864
-http,103.132.187.30,8080,Bangladesh,BD,Naogaon,elite,false,29.84,AS138551,Skyinfo Online,4764.75,1798493760.9253151
-http,180.211.161.26,8080,Bangladesh,BD,Dhaka,transparent,false,30.15,AS45588,Bangladesh Telegraph & Telephone Board,11528.57,1798493758.6436336
-http,103.174.23.125,8091,Bangladesh,BD,Mātuail,transparent,false,10.16,AS147175,DIGITALBD.NET,5708.5,1798493751.6467829
-http,103.167.15.231,8080,Bangladesh,BD,Narayanganj,elite,true,25.72,AS138346,NETX,7794.37,1798493743.2112846
-http,103.174.23.126,8091,Bangladesh,BD,Mātuail,transparent,false,10.36,AS147175,DIGITALBD.NET,11869.95,1798493742.8038464
-http,103.251.232.15,8090,Bangladesh,BD,Dhaka,transparent,true,13.65,AS133034,Virtual American Companies (BD) Limited,10621.32,1798493737.4024937
-http,180.149.232.117,311,Bangladesh,BD,Gaurnadi,elite,true,21.82,AS131464,Digi Jadoo Broadband Ltd,5587.1,1798493732.528888
-http,103.93.141.249,8080,Bangladesh,BD,Sherpur,transparent,false,23.29,AS135341,Orange Communication,10919.14,1798493726.801889
-http,115.127.90.227,8080,Bangladesh,BD,Dhaka,anonymous,false,28.29,AS24342,BRACNet Limited,3546.92,1798493721.540821
-http,103.60.173.173,8080,Bangladesh,BD,Dhaka,transparent,false,24.19,AS63996,Mazeda Networks Limited,7038.13,1798493668.8748553
+socks4,103.81.175.210,1080,Bangladesh,BD,Barishal,elite,true,41.7,AS38203,ADN Telecom Ltd.,1649.95,1798494137.5776107
+socks5,118.179.155.202,9090,Bangladesh,BD,Sylhet,elite,true,34.73,AS23956,AmberIT Limited,1789.16,1798494130.4360414
+socks5,103.155.185.26,1088,Bangladesh,BD,Dhaka,elite,true,36.24,AS141181,BCL Online Service,1537.04,1798494130.050792
+socks5,103.187.22.219,1080,Bangladesh,BD,Rajnagar,elite,true,99.55,AS139016,MD Abu Bakkar,1379.17,1798494127.995943
+socks4,138.252.181.109,1080,Bangladesh,BD,Hāthazāri,elite,true,28.26,AS142577,Md.Aiyub,1134.89,1798494127.1191032
+socks5,119.148.7.10,22122,Bangladesh,BD,Dhaka,elite,true,53.37,AS23923,Agni Systems Limited,3039.45,1798494125.8568263
+socks5,202.40.190.74,1080,Bangladesh,BD,Bhāndāria,elite,true,38.22,AS23991,Ranks ITT,8315.4,1798494125.3039014
+socks4,103.159.73.217,1080,Bangladesh,BD,Dhaka,elite,true,52.83,AS141433,Netcom Internet Service,2269.54,1798494125.0865324
+socks5,103.136.107.70,1080,Bangladesh,BD,Cox's Bazar,elite,true,43.28,AS134599,Harunur Rashid,4428.75,1798494124.6656973
+socks5,27.131.14.9,1088,Bangladesh,BD,Dhaka,elite,true,41.41,AS55492,Dhaka Fiber Net Limited,4325.32,1798494123.9462776
+socks4,202.5.39.76,1080,Bangladesh,BD,Mathapanichara,elite,true,40.77,AS45326,BBTS-NEW,4374.91,1798494122.5074875
+socks5,103.189.218.76,6969,Bangladesh,BD,Paltan,elite,true,43.8,AS149868,Comfort Solutions,2422.27,1798494121.8566053
+socks5,103.245.109.226,1080,Bangladesh,BD,Dhaka,elite,true,48.69,AS58800,ACE IT Networks Limited,4775.04,1798494121.7675724
+http,103.13.192.180,8080,Bangladesh,BD,Green Model Town,transparent,true,26.36,AS136141,Md Al Amin,7502.45,1798494120.9167075
+socks4,123.200.6.58,5678,Bangladesh,BD,Gazipur,elite,true,33.78,AS23688,Link3 Technologies Limited,9875.72,1798494118.407119
+http,45.120.115.247,3128,Bangladesh,BD,Azimpur,transparent,false,30.46,AS63996,Mazeda Networks Limited,4444.73,1798494118.3430614
+socks4,103.180.55.21,1080,Bangladesh,BD,Purba Narsinghapur,elite,true,29.29,AS141220,MD.KAJOL HOSSAIN,938.62,1798494116.5522785
+socks5,115.127.210.253,1080,Bangladesh,BD,Dhaka,elite,true,7.87,AS24342,BRACNet Limited,4347.45,1798494114.735245
+http,103.81.104.201,3128,Bangladesh,BD,Purba Narsinghapur,transparent,true,31.93,AS136141,Dilara Tower(lavel 7),487.74,1798494113.0870464
+socks5,115.127.69.169,12332,Bangladesh,BD,Dhaka,elite,true,50.43,AS24342,BRACNet Limited,1001.84,1798494111.6360085
+http,103.96.107.73,8080,Bangladesh,BD,Dhaka,elite,false,24.88,AS134153,Xplore Net BD,6816.1,1798494110.164786
+socks5,138.249.214.79,1080,Bangladesh,BD,Dhaka,elite,true,21.26,AS202656,Ivanov Vitaliy Sergeevich,5335.31,1798494110.036465
+socks5,103.138.145.150,1999,Bangladesh,BD,Bājitpur,elite,true,17.3,AS139008,Neef IT Limited,1199.99,1798494109.2320547
+http,103.79.183.109,8080,Bangladesh,BD,Khulna,elite,false,37.06,AS136009,SPEEDNET,1246.0,1798494102.9332855
+http,45.117.60.149,8090,Bangladesh,BD,Dhaka,elite,false,27.24,AS134186,Paradise Technologies Limited,5388.57,1798494102.7527566
+socks4,43.231.22.146,1080,Bangladesh,BD,Dhaka,elite,true,38.75,AS38067,Radiant Communications Ltd,7976.86,1798494097.275633
+socks5,118.179.93.24,9090,Bangladesh,BD,Dhaka,elite,true,47.74,AS23956,Amber IT Limited,8399.24,1798494096.4088213
+http,103.170.172.18,8080,Bangladesh,BD,Dhaka,elite,false,16.31,AS142595,AG Communication,8550.04,1798494096.2207701
+socks4,123.200.28.149,1080,Bangladesh,BD,Gazipur,elite,true,40.9,AS23688,Link3 Technologies Limited,1845.8,1798494095.4096985
+socks4,103.115.255.225,36331,Bangladesh,BD,Bank Town,elite,true,27.85,AS137868,Star Internet Service,977.1,1798494086.4288235
+http,103.61.241.129,8080,Bangladesh,BD,Paharpur,transparent,true,30.57,AS138640,HelloTech Limited,7740.04,1798494085.7131066
+socks5,103.138.145.204,1999,Bangladesh,BD,Bājitpur,elite,true,18.84,AS139008,Neef IT Limited,1537.2,1798494085.6386278
+http,165.101.222.42,8080,Bangladesh,BD,Rajshahi,anonymous,false,25.89,AS135045,S.S.R.B Internet Service,1503.25,1798494083.4928253
+http,202.84.39.103,8674,Bangladesh,BD,Dhaka,transparent,false,17.67,AS9230,Bangladesh Online Ltd.,17904.84,1798494082.8727841
+http,103.9.105.177,8080,Bangladesh,BD,Dhaka,elite,false,29.44,AS151472,Enigma Multimedia Limited,1497.43,1798494078.8530617
+http,103.129.214.52,8080,Bangladesh,BD,Jirāba,elite,false,23.6,AS138192,Speed,10314.62,1798494073.1967368
+http,103.60.173.173,8080,Bangladesh,BD,Dhaka,transparent,false,24.19,AS63996,Mazeda Networks Limited,3466.23,1798494069.713129
+http,115.127.69.169,11211,Bangladesh,BD,Dhaka,transparent,true,33.09,AS24342,BRACNet Limited,8044.46,1798494066.593173
+http,103.140.167.232,8080,Bangladesh,BD,Sonargaon,elite,false,30.12,AS139270,Access Communication,7955.94,1798494061.6417234
+http,103.251.232.40,8090,Bangladesh,BD,Dhaka,transparent,true,17.6,AS133034,Virtual American Companies (BD) Limited,1579.32,1798494052.5564835
+http,103.174.214.65,8080,Bangladesh,BD,Kafrul,elite,false,24.75,AS147314,IP Communications Limited,7563.11,1798494051.009093
+http,103.132.187.30,8080,Bangladesh,BD,Naogaon,elite,true,29.83,AS138551,Skyinfo Online,7659.43,1798494045.9124353
+http,27.131.14.9,8812,Bangladesh,BD,Dhaka,elite,false,28.68,AS55492,Dhaka Fiber Net Limited,4843.74,1798494027.575804
+http,103.124.226.80,3128,Bangladesh,BD,Netrakona,transparent,false,31.78,AS58682,Level3,5355.68,1798494027.1971917
