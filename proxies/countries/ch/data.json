@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "91.92.155.207",
-    "port": 1080,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Zurich",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 25.7,
-    "asn": "AS61098",
-    "isp": "Akenes SA",
-    "latency_ms": 67.14,
-    "last_checked": 1798474371.6140563
-  },
-  {
-    "protocol": "socks5",
-    "ip": "82.163.7.168",
-    "port": 1080,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Gland",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 61.31,
-    "asn": "AS213929",
-    "isp": "UP-NETWORK Sarl",
-    "latency_ms": 7651.5,
-    "last_checked": 1798474341.3764925
-  },
-  {
     "protocol": "http",
     "ip": "193.148.250.155",
     "port": 8090,
@@ -37,11 +7,41 @@
     "country_code": "CH",
     "city": "Zurich",
     "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 67.78,
+    "ssl": false,
+    "uptime_percent": 67.77,
     "asn": "AS34927",
     "isp": "iFog GmbH",
-    "latency_ms": 14973.87,
-    "last_checked": 1798474283.5572102
+    "latency_ms": 11828.63,
+    "last_checked": 1798474730.052791
+  },
+  {
+    "protocol": "http",
+    "ip": "74.242.169.16",
+    "port": 3128,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Zurich",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 20.78,
+    "asn": "AS8075",
+    "isp": "Microsoft Corporation",
+    "latency_ms": 14469.49,
+    "last_checked": 1798474693.296971
+  },
+  {
+    "protocol": "http",
+    "ip": "62.220.129.81",
+    "port": 8080,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Lausanne",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 29.78,
+    "asn": "AS6893",
+    "isp": "Saitis Network, N.Desir",
+    "latency_ms": 11172.66,
+    "last_checked": 1798474678.0162733
   }
 ]
