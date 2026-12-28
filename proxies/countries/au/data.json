@@ -1,33 +1,18 @@
 [
   {
     "protocol": "http",
-    "ip": "38.9.2.64",
-    "port": 8080,
-    "country": "Australia",
-    "country_code": "AU",
-    "city": "Melbourne",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 36.76,
-    "asn": "AS56087",
-    "isp": "URL Networks",
-    "latency_ms": 3957.64,
-    "last_checked": 1798422495.8712206
-  },
-  {
-    "protocol": "http",
     "ip": "180.181.215.232",
     "port": 3128,
     "country": "Australia",
     "country_code": "AU",
     "city": "Brisbane",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 29.17,
     "asn": "AS4764",
     "isp": "Aussie Fibre Pty Ltd",
-    "latency_ms": 11410.22,
-    "last_checked": 1798422464.7307668
+    "latency_ms": 1649.66,
+    "last_checked": 1798422827.9167838
   },
   {
     "protocol": "http",
@@ -38,11 +23,11 @@
     "city": "Sydney",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 74.36,
+    "uptime_percent": 74.37,
     "asn": "AS16509",
     "isp": "Amazon Technologies Inc.",
-    "latency_ms": 12358.48,
-    "last_checked": 1798422452.592733
+    "latency_ms": 10865.5,
+    "last_checked": 1798422799.6960094
   },
   {
     "protocol": "http",
@@ -56,7 +41,22 @@
     "uptime_percent": 99.26,
     "asn": "AS7600",
     "isp": "AAPT Limited",
-    "latency_ms": 2625.75,
-    "last_checked": 1798422410.5128567
+    "latency_ms": 1772.27,
+    "last_checked": 1798422756.4527414
+  },
+  {
+    "protocol": "http",
+    "ip": "38.9.2.64",
+    "port": 8080,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 36.8,
+    "asn": "AS56087",
+    "isp": "URL Networks",
+    "latency_ms": 2807.95,
+    "last_checked": 1798422719.7167494
   }
 ]
