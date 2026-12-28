@@ -1,50 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "185.174.17.62",
-    "port": 1080,
-    "country": "Hungary",
-    "country_code": "HU",
-    "city": "Cserszegtomaj",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 41.91,
-    "asn": "AS57389",
-    "isp": "ZNET Telekom",
-    "latency_ms": 3284.68,
-    "last_checked": 1798420088.768224
-  },
-  {
-    "protocol": "socks4",
-    "ip": "91.82.46.156",
-    "port": 56665,
-    "country": "Hungary",
-    "country_code": "HU",
-    "city": "Délegyháza",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 41.16,
-    "asn": "AS213455",
-    "isp": "Invitech",
-    "latency_ms": 3493.97,
-    "last_checked": 1798420080.8699172
-  },
-  {
-    "protocol": "socks5",
-    "ip": "86.101.56.237",
-    "port": 1080,
-    "country": "Hungary",
-    "country_code": "HU",
-    "city": "Jászberény",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 32.83,
-    "asn": "AS21334",
-    "isp": "2Connect Telecommunications Infrastructure & Network Services Ltd.",
-    "latency_ms": 3277.08,
-    "last_checked": 1798420077.0120583
-  },
-  {
     "protocol": "http",
     "ip": "95.214.123.107",
     "port": 8080,
@@ -52,12 +7,27 @@
     "country_code": "HU",
     "city": "Kecskemét",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 27.24,
+    "ssl": true,
+    "uptime_percent": 27.52,
     "asn": "AS209001",
     "isp": "Deltakon Kft.",
-    "latency_ms": 7259.06,
-    "last_checked": 1798420075.2648308
+    "latency_ms": 8565.28,
+    "last_checked": 1798420445.6860585
+  },
+  {
+    "protocol": "socks5",
+    "ip": "185.47.162.118",
+    "port": 1080,
+    "country": "Hungary",
+    "country_code": "HU",
+    "city": "Baja",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 49.0,
+    "asn": "AS47169",
+    "isp": "V-T KOM Ipari",
+    "latency_ms": 7410.97,
+    "last_checked": 1798420443.3153472
   },
   {
     "protocol": "http",
@@ -68,10 +38,25 @@
     "city": "Budapest",
     "anonymity": "transparent",
     "ssl": true,
-    "uptime_percent": 66.67,
+    "uptime_percent": 64.71,
     "asn": "AS20845",
     "isp": "DIGI",
-    "latency_ms": 1411.55,
-    "last_checked": 1798420030.1763346
+    "latency_ms": 9757.81,
+    "last_checked": 1798420437.4767644
+  },
+  {
+    "protocol": "socks4",
+    "ip": "91.82.46.156",
+    "port": 56665,
+    "country": "Hungary",
+    "country_code": "HU",
+    "city": "Délegyháza",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 41.15,
+    "asn": "AS213455",
+    "isp": "Invitech",
+    "latency_ms": 577.22,
+    "last_checked": 1798420437.1887224
   }
 ]
