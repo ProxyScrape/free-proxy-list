@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "83.56.15.57",
-    "port": 5678,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Madrid",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 40.69,
-    "asn": "AS3352",
-    "isp": "Telefonica de Espana SAU",
-    "latency_ms": 1215.3,
-    "last_checked": 1798434555.9204836
-  },
-  {
-    "protocol": "socks5",
-    "ip": "83.97.79.114",
-    "port": 8443,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Madrid",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 39.89,
-    "asn": "AS62005",
-    "isp": "BlueVPS OU",
-    "latency_ms": 6265.49,
-    "last_checked": 1798434545.7603068
-  },
-  {
     "protocol": "http",
     "ip": "195.114.209.50",
     "port": 80,
@@ -41,8 +11,8 @@
     "uptime_percent": 73.14,
     "asn": "AS57286",
     "isp": "Gigas Hosting SL",
-    "latency_ms": 1549.5,
-    "last_checked": 1798434533.7712088
+    "latency_ms": 116.68,
+    "last_checked": 1798434845.553918
   },
   {
     "protocol": "socks4",
@@ -53,11 +23,41 @@
     "city": "l'Alfàs del Pi",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 46.16,
+    "uptime_percent": 46.15,
     "asn": "AS200845",
     "isp": "Wikiker",
-    "latency_ms": 188.08,
-    "last_checked": 1798434523.347376
+    "latency_ms": 418.66,
+    "last_checked": 1798434836.4400606
+  },
+  {
+    "protocol": "socks5",
+    "ip": "83.97.79.114",
+    "port": 8443,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 39.9,
+    "asn": "AS62005",
+    "isp": "BlueVPS OU",
+    "latency_ms": 3495.22,
+    "last_checked": 1798434833.6709878
+  },
+  {
+    "protocol": "socks4",
+    "ip": "83.56.15.57",
+    "port": 5678,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.69,
+    "asn": "AS3352",
+    "isp": "Telefonica de Espana SAU",
+    "latency_ms": 167.18,
+    "last_checked": 1798434830.0014637
   },
   {
     "protocol": "socks5",
@@ -68,41 +68,56 @@
     "city": "Valencia",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 24.45,
+    "uptime_percent": 24.47,
     "asn": "AS50926",
     "isp": "AXARNET COMUNICACIONES, S.L.",
-    "latency_ms": 3588.31,
-    "last_checked": 1798434521.0015457
+    "latency_ms": 430.58,
+    "last_checked": 1798434826.5958006
   },
   {
     "protocol": "http",
-    "ip": "81.34.115.5",
-    "port": 3128,
+    "ip": "185.44.232.30",
+    "port": 53281,
     "country": "Spain",
     "country_code": "ES",
-    "city": "Tarancón",
+    "city": "Fuengirola",
     "anonymity": "elite",
     "ssl": false,
-    "uptime_percent": 21.39,
-    "asn": "AS3352",
-    "isp": "Telefonica de Espana SAU",
-    "latency_ms": 4213.3,
-    "last_checked": 1798434504.292765
+    "uptime_percent": 5.79,
+    "asn": "AS200845",
+    "isp": "AVATEL TELECOM, SA",
+    "latency_ms": 5529.3,
+    "last_checked": 1798434809.6528106
   },
   {
     "protocol": "socks5",
-    "ip": "85.117.248.36",
+    "ip": "85.86.236.141",
     "port": 1080,
     "country": "Spain",
     "country_code": "ES",
-    "city": "Olot",
+    "city": "Las Palmas de Gran Canaria",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 29.73,
-    "asn": "AS210086",
-    "isp": "Connecta 1876 SLU",
-    "latency_ms": 1406.53,
-    "last_checked": 1798434493.665889
+    "uptime_percent": 36.52,
+    "asn": "AS15704",
+    "isp": "EUSKALTEL",
+    "latency_ms": 7553.73,
+    "last_checked": 1798434792.0252619
+  },
+  {
+    "protocol": "http",
+    "ip": "37.59.138.176",
+    "port": 8080,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 26.15,
+    "asn": "AS16276",
+    "isp": "OVH SAS",
+    "latency_ms": 4766.34,
+    "last_checked": 1798434778.6508698
   },
   {
     "protocol": "http",
@@ -112,11 +127,11 @@
     "country_code": "ES",
     "city": "Terrassa",
     "anonymity": "anonymous",
-    "ssl": false,
-    "uptime_percent": 73.48,
+    "ssl": true,
+    "uptime_percent": 73.5,
     "asn": "AS3352",
     "isp": "TDENET (Red de servicios IP)",
-    "latency_ms": 247.85,
-    "last_checked": 1798434456.9319458
+    "latency_ms": 7810.43,
+    "last_checked": 1798434721.5799615
   }
 ]
