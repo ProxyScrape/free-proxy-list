@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "82.163.7.168",
-    "port": 1080,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Gland",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 60.63,
-    "asn": "AS213929",
-    "isp": "UP-NETWORK Sarl",
-    "latency_ms": 12121.35,
-    "last_checked": 1798511930.9085205
-  },
-  {
-    "protocol": "http",
-    "ip": "74.242.169.16",
-    "port": 3128,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Zurich",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 20.8,
-    "asn": "AS8075",
-    "isp": "Microsoft Corporation",
-    "latency_ms": 5275.91,
-    "last_checked": 1798511920.5448933
-  },
-  {
     "protocol": "http",
     "ip": "62.220.129.81",
     "port": 8080,
@@ -37,11 +7,26 @@
     "country_code": "CH",
     "city": "Lausanne",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 29.73,
     "asn": "AS6893",
     "isp": "Saitis Network, N.Desir",
-    "latency_ms": 7700.6,
-    "last_checked": 1798511859.4305346
+    "latency_ms": 7334.0,
+    "last_checked": 1798512279.4007423
+  },
+  {
+    "protocol": "socks5",
+    "ip": "82.163.7.151",
+    "port": 1080,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Gland",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 56.17,
+    "asn": "AS213929",
+    "isp": "UP-NETWORK Sarl",
+    "latency_ms": 7105.15,
+    "last_checked": 1798512273.7401764
   }
 ]
