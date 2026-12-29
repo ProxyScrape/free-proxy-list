@@ -1,18 +1,33 @@
 [
   {
     "protocol": "http",
-    "ip": "114.111.151.41",
-    "port": 80,
+    "ip": "38.9.2.64",
+    "port": 8080,
     "country": "Australia",
     "country_code": "AU",
     "city": "Melbourne",
-    "anonymity": "elite",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 30.87,
+    "asn": "AS56087",
+    "isp": "URL Networks",
+    "latency_ms": 3645.04,
+    "last_checked": 1798568457.6357346
+  },
+  {
+    "protocol": "http",
+    "ip": "61.29.96.146",
+    "port": 8000,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "anonymous",
     "ssl": false,
-    "uptime_percent": 75.69,
-    "asn": "AS45577",
-    "isp": "Intervolve Pty Ltd",
-    "latency_ms": 2810.67,
-    "last_checked": 1798568172.4904149
+    "uptime_percent": 11.95,
+    "asn": "AS2764",
+    "isp": "AAPT Limited",
+    "latency_ms": 9721.98,
+    "last_checked": 1798568435.3025506
   },
   {
     "protocol": "http",
@@ -26,7 +41,22 @@
     "uptime_percent": 95.84,
     "asn": "AS7600",
     "isp": "AAPT Limited",
-    "latency_ms": 664.27,
-    "last_checked": 1798568169.575717
+    "latency_ms": 555.55,
+    "last_checked": 1798568419.1910803
+  },
+  {
+    "protocol": "http",
+    "ip": "114.111.151.41",
+    "port": 80,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 75.69,
+    "asn": "AS45577",
+    "isp": "Intervolve Pty Ltd",
+    "latency_ms": 4476.72,
+    "last_checked": 1798568377.006492
   }
 ]
