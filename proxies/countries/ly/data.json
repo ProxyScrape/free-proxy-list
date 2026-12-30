@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "http",
+    "protocol": "socks5",
     "ip": "102.38.29.36",
-    "port": 8080,
+    "port": 1080,
     "country": "Libya",
     "country_code": "LY",
     "city": "Tripoli",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 12.0,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 34.95,
     "asn": "AS328539",
     "isp": "GZA",
-    "latency_ms": 1226.42,
-    "last_checked": 1798637147.3582392
+    "latency_ms": 1361.7,
+    "last_checked": 1798637438.9915948
   },
   {
     "protocol": "socks4",
@@ -26,23 +26,8 @@
     "uptime_percent": 32.65,
     "asn": "AS328539",
     "isp": "Giga for Telecommunication and Technology Limited",
-    "latency_ms": 3619.37,
-    "last_checked": 1798637124.2918124
-  },
-  {
-    "protocol": "http",
-    "ip": "165.16.58.124",
-    "port": 8080,
-    "country": "Libya",
-    "country_code": "LY",
-    "city": "Tripoli",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 11.9,
-    "asn": "AS37284",
-    "isp": "Aljeel Aljadeed For Technology",
-    "latency_ms": 9063.66,
-    "last_checked": 1798637113.7584689
+    "latency_ms": 3707.07,
+    "last_checked": 1798637430.2448559
   },
   {
     "protocol": "http",
@@ -52,11 +37,41 @@
     "country_code": "LY",
     "city": "Tripoli",
     "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 24.04,
+    "ssl": false,
+    "uptime_percent": 24.05,
     "asn": "AS37284",
     "isp": "Aljeel Aljadeed For Technology",
-    "latency_ms": 1901.06,
-    "last_checked": 1798637086.156851
+    "latency_ms": 3931.78,
+    "last_checked": 1798637419.1442087
+  },
+  {
+    "protocol": "http",
+    "ip": "102.68.128.216",
+    "port": 8080,
+    "country": "Libya",
+    "country_code": "LY",
+    "city": "Tripoli",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 21.76,
+    "asn": "AS21003",
+    "isp": "LTT Autonomous System, Tripoli Libya",
+    "latency_ms": 2236.44,
+    "last_checked": 1798637414.3366275
+  },
+  {
+    "protocol": "http",
+    "ip": "165.16.27.43",
+    "port": 1981,
+    "country": "Libya",
+    "country_code": "LY",
+    "city": "Darnah",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 11.3,
+    "asn": "AS37284",
+    "isp": "Aljeel Aljadeed For Technology",
+    "latency_ms": 6552.18,
+    "last_checked": 1798637300.1758664
   }
 ]
