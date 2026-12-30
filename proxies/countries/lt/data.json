@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "185.193.25.181",
-    "port": 9050,
-    "country": "Lithuania",
-    "country_code": "LT",
-    "city": "Vilnius",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 28.95,
-    "asn": "AS62282",
-    "isp": "UAB Delska Lithuania",
-    "latency_ms": 20754.35,
-    "last_checked": 1798608355.420148
-  },
-  {
-    "protocol": "socks4",
-    "ip": "93.93.61.153",
-    "port": 1080,
-    "country": "Lithuania",
-    "country_code": "LT",
-    "city": "Vilnius",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 53.69,
-    "asn": "AS44613",
-    "isp": "AB \"Ogmios Centras\"",
-    "latency_ms": 1170.92,
-    "last_checked": 1798608340.4334524
-  },
-  {
     "protocol": "http",
     "ip": "88.119.139.237",
     "port": 53281,
@@ -37,11 +7,26 @@
     "country_code": "LT",
     "city": "Klaipėda",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 10.0,
     "asn": "AS8764",
     "isp": "Telia Lietuva",
-    "latency_ms": 6463.82,
-    "last_checked": 1798608301.0904398
+    "latency_ms": 3063.85,
+    "last_checked": 1798608695.2301905
+  },
+  {
+    "protocol": "socks5",
+    "ip": "185.193.25.206",
+    "port": 9050,
+    "country": "Lithuania",
+    "country_code": "LT",
+    "city": "Vilnius",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 21.85,
+    "asn": "AS62282",
+    "isp": "UAB Delska Lithuania",
+    "latency_ms": 14533.48,
+    "last_checked": 1798608689.49156
   }
 ]
