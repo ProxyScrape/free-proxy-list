@@ -1,6 +1,21 @@
 [
   {
-    "protocol": "socks4",
+    "protocol": "socks5",
+    "ip": "170.168.4.66",
+    "port": 10808,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Porvoo",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 12.05,
+    "asn": "AS214238",
+    "isp": "Host Telecom LTD",
+    "latency_ms": 964.59,
+    "last_checked": 1798620728.3123353
+  },
+  {
+    "protocol": "socks5",
     "ip": "170.168.4.17",
     "port": 10808,
     "country": "Finland",
@@ -8,25 +23,40 @@
     "city": "Porvoo",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 12.86,
+    "uptime_percent": 11.48,
     "asn": "AS214238",
     "isp": "Host Telecom LTD",
-    "latency_ms": 549.82,
-    "last_checked": 1798620440.9476407
+    "latency_ms": 576.94,
+    "last_checked": 1798620710.8412309
   },
   {
     "protocol": "http",
-    "ip": "45.38.139.237",
-    "port": 3128,
+    "ip": "170.168.4.17",
+    "port": 10808,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Porvoo",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 14.21,
+    "asn": "AS214238",
+    "isp": "Host Telecom LTD",
+    "latency_ms": 7705.07,
+    "last_checked": 1798620704.3228383
+  },
+  {
+    "protocol": "http",
+    "ip": "46.8.179.204",
+    "port": 8080,
     "country": "Finland",
     "country_code": "FI",
     "city": "Helsinki",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 37.92,
-    "asn": "AS56971",
-    "isp": "CGI GLOBAL LIMITED",
-    "latency_ms": 14969.56,
-    "last_checked": 1798620279.2460415
+    "ssl": true,
+    "uptime_percent": 27.12,
+    "asn": "AS214602",
+    "isp": "FIRST SERVER, SOCIEDAD LIMITADA",
+    "latency_ms": 13266.42,
+    "last_checked": 1798620695.840699
   }
 ]
