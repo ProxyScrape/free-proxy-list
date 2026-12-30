@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "85.117.56.29",
-    "port": 8080,
+    "protocol": "socks4",
+    "ip": "85.117.32.166",
+    "port": 4153,
     "country": "Georgia",
     "country_code": "GE",
     "city": "Tbilisi",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 25.56,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 42.35,
     "asn": "AS20771",
     "isp": "Caucasus Online Ltd.",
-    "latency_ms": 10397.14,
-    "last_checked": 1798650652.135259
+    "latency_ms": 3316.05,
+    "last_checked": 1798650943.0454051
+  },
+  {
+    "protocol": "socks5",
+    "ip": "185.143.176.162",
+    "port": 1080,
+    "country": "Georgia",
+    "country_code": "GE",
+    "city": "Zugdidi",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 44.76,
+    "asn": "AS203136",
+    "isp": "LLC Ordunet",
+    "latency_ms": 1415.49,
+    "last_checked": 1798650938.6319048
   }
 ]
