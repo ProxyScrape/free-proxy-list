@@ -1,48 +1,18 @@
 [
   {
-    "protocol": "http",
-    "ip": "96.1.101.113",
-    "port": 80,
+    "protocol": "socks4",
+    "ip": "24.37.245.42",
+    "port": 51056,
     "country": "Canada",
     "country_code": "CA",
-    "city": "Calgary",
-    "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 34.77,
-    "asn": "AS852",
-    "isp": "TELUS Communications Inc.",
-    "latency_ms": 4645.6,
-    "last_checked": 1798610220.0500224
-  },
-  {
-    "protocol": "socks5",
-    "ip": "162.254.178.133",
-    "port": 1080,
-    "country": "Canada",
-    "country_code": "CA",
-    "city": "Ignace",
+    "city": "Montreal",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 27.48,
-    "asn": "AS397128",
-    "isp": "Celerity Telecom",
-    "latency_ms": 11554.02,
-    "last_checked": 1798610206.3655539
-  },
-  {
-    "protocol": "http",
-    "ip": "150.230.25.232",
-    "port": 3128,
-    "country": "Canada",
-    "country_code": "CA",
-    "city": "Toronto",
-    "anonymity": "anonymous",
-    "ssl": false,
-    "uptime_percent": 23.77,
-    "asn": "AS31898",
-    "isp": "Oracle Corporation",
-    "latency_ms": 17009.99,
-    "last_checked": 1798610193.1480892
+    "uptime_percent": 25.35,
+    "asn": "AS5769",
+    "isp": "Le Groupe Videotron Ltee",
+    "latency_ms": 1205.36,
+    "last_checked": 1798610497.5550656
   },
   {
     "protocol": "http",
@@ -53,11 +23,26 @@
     "city": "Kelowna",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 21.73,
+    "uptime_percent": 21.74,
     "asn": "AS912",
     "isp": "Hut 8 Mining Corp.",
-    "latency_ms": 2342.83,
-    "last_checked": 1798610184.6808007
+    "latency_ms": 4899.11,
+    "last_checked": 1798610485.800799
+  },
+  {
+    "protocol": "socks5",
+    "ip": "68.233.127.229",
+    "port": 1080,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Montreal",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 42.32,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 11868.42,
+    "last_checked": 1798610484.2034082
   },
   {
     "protocol": "socks5",
@@ -71,7 +56,37 @@
     "uptime_percent": 38.74,
     "asn": "AS31898",
     "isp": "Oracle Corporation",
-    "latency_ms": 8667.9,
-    "last_checked": 1798610175.4939094
+    "latency_ms": 11602.27,
+    "last_checked": 1798610475.5767593
+  },
+  {
+    "protocol": "http",
+    "ip": "96.1.101.113",
+    "port": 80,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Calgary",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 34.77,
+    "asn": "AS852",
+    "isp": "TELUS Communications Inc.",
+    "latency_ms": 6582.84,
+    "last_checked": 1798610439.0581067
+  },
+  {
+    "protocol": "http",
+    "ip": "150.230.25.232",
+    "port": 3128,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Toronto",
+    "anonymity": "anonymous",
+    "ssl": true,
+    "uptime_percent": 23.78,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 5415.1,
+    "last_checked": 1798610401.1642714
   }
 ]
