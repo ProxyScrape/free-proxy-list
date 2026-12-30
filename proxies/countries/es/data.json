@@ -1,5 +1,20 @@
 [
   {
+    "protocol": "socks4",
+    "ip": "83.56.15.57",
+    "port": 5678,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.75,
+    "asn": "AS3352",
+    "isp": "Telefonica de Espana SAU",
+    "latency_ms": 3300.93,
+    "last_checked": 1798637167.1408389
+  },
+  {
     "protocol": "socks5",
     "ip": "85.117.248.36",
     "port": 1080,
@@ -11,8 +26,8 @@
     "uptime_percent": 29.68,
     "asn": "AS210086",
     "isp": "Connecta 1876 SLU",
-    "latency_ms": 4021.73,
-    "last_checked": 1798636815.9683297
+    "latency_ms": 2363.18,
+    "last_checked": 1798637166.320103
   },
   {
     "protocol": "http",
@@ -26,38 +41,23 @@
     "uptime_percent": 73.24,
     "asn": "AS57286",
     "isp": "Gigas Hosting SL",
-    "latency_ms": 118.78,
-    "last_checked": 1798636794.1272733
+    "latency_ms": 368.69,
+    "last_checked": 1798637162.8535662
   },
   {
-    "protocol": "http",
-    "ip": "37.59.138.176",
-    "port": 8080,
+    "protocol": "socks5",
+    "ip": "85.86.236.141",
+    "port": 1080,
     "country": "Spain",
     "country_code": "ES",
-    "city": "Madrid",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 26.07,
-    "asn": "AS16276",
-    "isp": "OVH SAS",
-    "latency_ms": 5873.49,
-    "last_checked": 1798636789.6075826
-  },
-  {
-    "protocol": "socks4",
-    "ip": "83.56.15.57",
-    "port": 5678,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Madrid",
+    "city": "Las Palmas de Gran Canaria",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 40.75,
-    "asn": "AS3352",
-    "isp": "Telefonica de Espana SAU",
-    "latency_ms": 371.36,
-    "last_checked": 1798636778.6137972
+    "uptime_percent": 33.37,
+    "asn": "AS15704",
+    "isp": "EUSKALTEL",
+    "latency_ms": 7585.55,
+    "last_checked": 1798637135.6561089
   },
   {
     "protocol": "http",
@@ -68,10 +68,25 @@
     "city": "Terrassa",
     "anonymity": "anonymous",
     "ssl": false,
-    "uptime_percent": 69.43,
+    "uptime_percent": 69.3,
     "asn": "AS3352",
     "isp": "TDENET (Red de servicios IP)",
-    "latency_ms": 779.89,
-    "last_checked": 1798636736.1299374
+    "latency_ms": 254.03,
+    "last_checked": 1798637129.6192095
+  },
+  {
+    "protocol": "http",
+    "ip": "193.38.224.169",
+    "port": 8081,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 9.51,
+    "asn": "AS206276",
+    "isp": "Citelia s.a.",
+    "latency_ms": 301.9,
+    "last_checked": 1798637076.1778877
   }
 ]
