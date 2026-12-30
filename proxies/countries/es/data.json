@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "83.56.15.57",
-    "port": 5678,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Madrid",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 40.75,
-    "asn": "AS3352",
-    "isp": "Telefonica de Espana SAU",
-    "latency_ms": 1394.1,
-    "last_checked": 1798663545.7996526
-  },
-  {
     "protocol": "http",
     "ip": "195.114.209.50",
     "port": 80,
@@ -26,8 +11,8 @@
     "uptime_percent": 73.26,
     "asn": "AS57286",
     "isp": "Gigas Hosting SL",
-    "latency_ms": 1332.36,
-    "last_checked": 1798663505.4078472
+    "latency_ms": 115.17,
+    "last_checked": 1798663880.1160462
   },
   {
     "protocol": "http",
@@ -37,26 +22,41 @@
     "country_code": "ES",
     "city": "Pineda de Mar",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 10.69,
     "asn": "AS12479",
     "isp": "UNI2-ABI",
-    "latency_ms": 7803.04,
-    "last_checked": 1798663488.38276
+    "latency_ms": 10560.67,
+    "last_checked": 1798663845.0487547
+  },
+  {
+    "protocol": "socks4",
+    "ip": "83.56.15.57",
+    "port": 5678,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.75,
+    "asn": "AS3352",
+    "isp": "Telefonica de Espana SAU",
+    "latency_ms": 3687.74,
+    "last_checked": 1798663841.0992627
   },
   {
     "protocol": "http",
-    "ip": "91.126.244.112",
-    "port": 8080,
+    "ip": "194.224.186.253",
+    "port": 8000,
     "country": "Spain",
     "country_code": "ES",
-    "city": "Barcelona",
-    "anonymity": "transparent",
+    "city": "Terrassa",
+    "anonymity": "anonymous",
     "ssl": false,
-    "uptime_percent": 26.85,
-    "asn": "AS35699",
-    "isp": "Adamo Telecom Iberia S.A Catalonia",
-    "latency_ms": 2384.2,
-    "last_checked": 1798663482.5825982
+    "uptime_percent": 62.77,
+    "asn": "AS3352",
+    "isp": "TDENET (Red de servicios IP)",
+    "latency_ms": 252.89,
+    "last_checked": 1798663786.8024685
   }
 ]
