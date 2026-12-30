@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "102.223.120.77",
-    "port": 3128,
+    "protocol": "socks5",
+    "ip": "102.223.120.93",
+    "port": 1080,
     "country": "Comoros",
     "country_code": "KM",
     "city": "Pajé",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 36.7,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 41.35,
     "asn": "AS328061",
     "isp": "TELECOM COMORES S.A (TELCO S.A)",
-    "latency_ms": 12585.42,
-    "last_checked": 1798595447.886094
+    "latency_ms": 1513.39,
+    "last_checked": 1798595821.338424
+  },
+  {
+    "protocol": "http",
+    "ip": "164.160.137.40",
+    "port": 3128,
+    "country": "Comoros",
+    "country_code": "KM",
+    "city": "Moroni",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 41.37,
+    "asn": "AS328061",
+    "isp": "TELECOM COMORES S.A (TELCO S.A)",
+    "latency_ms": 6064.41,
+    "last_checked": 1798595800.7136185
   }
 ]
