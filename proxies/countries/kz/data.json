@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "93.185.68.82",
-    "port": 8080,
+    "protocol": "socks5",
+    "ip": "95.56.242.36",
+    "port": 1080,
     "country": "Kazakhstan",
     "country_code": "KZ",
-    "city": "Atyrau",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 28.29,
-    "asn": "AS35104",
-    "isp": "JSC \"KazTransCom\"",
-    "latency_ms": 811.92,
-    "last_checked": 1798592200.6807542
+    "city": "Almaty",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 29.16,
+    "asn": "AS9198",
+    "isp": "JSC Kazakhtelecom",
+    "latency_ms": 2371.3,
+    "last_checked": 1798592512.1161332
+  },
+  {
+    "protocol": "socks5",
+    "ip": "31.169.30.214",
+    "port": 1080,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Kyzylorda",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 23.49,
+    "asn": "AS9198",
+    "isp": "JSC Kazakhtelecom",
+    "latency_ms": 8302.22,
+    "last_checked": 1798592506.428346
   },
   {
     "protocol": "socks4",
@@ -23,10 +38,25 @@
     "city": "Astana",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 35.24,
+    "uptime_percent": 35.25,
     "asn": "AS201179",
     "isp": "Teraline Telecom LLP",
-    "latency_ms": 407.23,
-    "last_checked": 1798592199.0308588
+    "latency_ms": 1409.49,
+    "last_checked": 1798592480.9354594
+  },
+  {
+    "protocol": "http",
+    "ip": "92.240.243.117",
+    "port": 81,
+    "country": "Kazakhstan",
+    "country_code": "KZ",
+    "city": "Almaty",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 18.48,
+    "asn": "AS58289",
+    "isp": "Kazakhstan Network Communication LLP",
+    "latency_ms": 556.75,
+    "last_checked": 1798592441.968676
   }
 ]
