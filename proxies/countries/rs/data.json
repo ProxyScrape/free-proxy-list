@@ -1,5 +1,35 @@
 [
   {
+    "protocol": "socks4",
+    "ip": "109.245.110.145",
+    "port": 4145,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 43.58,
+    "asn": "AS15958",
+    "isp": "CETIN Ltd. Belgrade",
+    "latency_ms": 1472.44,
+    "last_checked": 1798678897.78172
+  },
+  {
+    "protocol": "socks4",
+    "ip": "178.254.173.24",
+    "port": 1080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Belgrade",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 18.31,
+    "asn": "AS28964",
+    "isp": "Orion Telekom - Pozarevac",
+    "latency_ms": 3918.94,
+    "last_checked": 1798678893.3372626
+  },
+  {
     "protocol": "socks5",
     "ip": "82.214.91.50",
     "port": 1080,
@@ -8,25 +38,40 @@
     "city": "Belgrade",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 59.43,
+    "uptime_percent": 59.9,
     "asn": "AS25467",
     "isp": "Akton d.o.o.",
-    "latency_ms": 3459.01,
-    "last_checked": 1798678557.3333662
+    "latency_ms": 5386.2,
+    "last_checked": 1798678888.8537395
   },
   {
-    "protocol": "http",
-    "ip": "95.140.113.74",
-    "port": 6666,
+    "protocol": "socks4",
+    "ip": "95.140.118.34",
+    "port": 1080,
     "country": "Serbia",
     "country_code": "RS",
     "city": "Belgrade",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 26.01,
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.86,
     "asn": "AS9125",
     "isp": "Orion Telekom Network",
-    "latency_ms": 126.21,
-    "last_checked": 1798678543.216955
+    "latency_ms": 3857.13,
+    "last_checked": 1798678868.3614979
+  },
+  {
+    "protocol": "http",
+    "ip": "212.200.223.89",
+    "port": 8080,
+    "country": "Serbia",
+    "country_code": "RS",
+    "city": "Novi Sad",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 40.88,
+    "asn": "AS8400",
+    "isp": "TELEKOM SRBIJA a.d.",
+    "latency_ms": 2174.66,
+    "last_checked": 1798678814.6568353
   }
 ]
