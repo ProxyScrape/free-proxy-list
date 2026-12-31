@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "http",
-    "ip": "78.131.59.191",
-    "port": 8080,
-    "country": "Hungary",
-    "country_code": "HU",
-    "city": "Budapest",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 28.72,
-    "asn": "AS20845",
-    "isp": "DIGI",
-    "latency_ms": 8204.33,
-    "last_checked": 1798741873.5383542
-  },
-  {
     "protocol": "socks4",
     "ip": "91.82.46.156",
     "port": 56665,
@@ -26,8 +11,23 @@
     "uptime_percent": 41.85,
     "asn": "AS213455",
     "isp": "Invitech",
-    "latency_ms": 7485.58,
-    "last_checked": 1798741864.7841334
+    "latency_ms": 8339.81,
+    "last_checked": 1798742160.7850437
+  },
+  {
+    "protocol": "socks5",
+    "ip": "185.47.162.118",
+    "port": 1080,
+    "country": "Hungary",
+    "country_code": "HU",
+    "city": "Baja",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 45.23,
+    "asn": "AS47169",
+    "isp": "V-T KOM Ipari",
+    "latency_ms": 1171.01,
+    "last_checked": 1798742152.1964798
   },
   {
     "protocol": "socks5",
@@ -38,10 +38,25 @@
     "city": "Jászberény",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 32.08,
+    "uptime_percent": 32.09,
     "asn": "AS21334",
     "isp": "2Connect Telecommunications Infrastructure & Network Services Ltd.",
-    "latency_ms": 1352.87,
-    "last_checked": 1798741854.062258
+    "latency_ms": 1296.23,
+    "last_checked": 1798742146.4879649
+  },
+  {
+    "protocol": "socks5",
+    "ip": "194.149.40.178",
+    "port": 1080,
+    "country": "Hungary",
+    "country_code": "HU",
+    "city": "Budapest",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 33.55,
+    "asn": "AS5483",
+    "isp": "Magyar Telekom",
+    "latency_ms": 8260.4,
+    "last_checked": 1798742137.098566
   }
 ]
