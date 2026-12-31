@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "96.1.101.113",
-    "port": 80,
+    "protocol": "socks5",
+    "ip": "68.233.127.229",
+    "port": 1080,
     "country": "Canada",
     "country_code": "CA",
-    "city": "Calgary",
+    "city": "Montreal",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 34.87,
-    "asn": "AS852",
-    "isp": "TELUS Communications Inc.",
-    "latency_ms": 12083.95,
-    "last_checked": 1798746078.5098953
+    "ssl": true,
+    "uptime_percent": 42.52,
+    "asn": "AS31898",
+    "isp": "Oracle Corporation",
+    "latency_ms": 10718.05,
+    "last_checked": 1798746372.160987
+  },
+  {
+    "protocol": "socks4",
+    "ip": "24.37.245.42",
+    "port": 51056,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Montreal",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 25.4,
+    "asn": "AS5769",
+    "isp": "Le Groupe Videotron Ltee",
+    "latency_ms": 1227.73,
+    "last_checked": 1798746358.3729556
   }
 ]
