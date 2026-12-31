@@ -1,5 +1,35 @@
 [
   {
+    "protocol": "socks5",
+    "ip": "170.168.4.66",
+    "port": 10808,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Porvoo",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 12.54,
+    "asn": "AS214238",
+    "isp": "Host Telecom LTD",
+    "latency_ms": 1252.45,
+    "last_checked": 1798683674.1816812
+  },
+  {
+    "protocol": "socks4",
+    "ip": "170.168.4.17",
+    "port": 10808,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Porvoo",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 13.02,
+    "asn": "AS214238",
+    "isp": "Host Telecom LTD",
+    "latency_ms": 764.85,
+    "last_checked": 1798683673.7859929
+  },
+  {
     "protocol": "http",
     "ip": "31.76.42.91",
     "port": 3128,
@@ -7,12 +37,27 @@
     "country_code": "FI",
     "city": "Helsinki",
     "anonymity": "elite",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 29.91,
     "asn": "AS210546",
     "isp": "Chsl ONE LTD",
-    "latency_ms": 7925.06,
-    "last_checked": 1798683361.3887737
+    "latency_ms": 6814.37,
+    "last_checked": 1798683665.3391826
+  },
+  {
+    "protocol": "socks5",
+    "ip": "95.217.167.252",
+    "port": 11116,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Helsinki",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 7.84,
+    "asn": "AS24940",
+    "isp": "Hetzner Online GmbH",
+    "latency_ms": 15702.77,
+    "last_checked": 1798683623.626818
   },
   {
     "protocol": "socks5",
@@ -26,22 +71,52 @@
     "uptime_percent": 6.1,
     "asn": "AS24940",
     "isp": "Hetzner Online GmbH",
-    "latency_ms": 23108.46,
-    "last_checked": 1798683320.431083
+    "latency_ms": 14275.89,
+    "last_checked": 1798683602.5142577
   },
   {
     "protocol": "socks5",
-    "ip": "95.217.167.252",
-    "port": 11115,
+    "ip": "46.62.246.93",
+    "port": 9050,
     "country": "Finland",
     "country_code": "FI",
     "city": "Helsinki",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 7.13,
+    "uptime_percent": 19.23,
     "asn": "AS24940",
     "isp": "Hetzner Online GmbH",
-    "latency_ms": 12751.09,
-    "last_checked": 1798683287.0272102
+    "latency_ms": 14691.67,
+    "last_checked": 1798683595.8001354
+  },
+  {
+    "protocol": "http",
+    "ip": "170.168.4.17",
+    "port": 10808,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Porvoo",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 14.57,
+    "asn": "AS214238",
+    "isp": "Host Telecom LTD",
+    "latency_ms": 1341.61,
+    "last_checked": 1798683588.7076485
+  },
+  {
+    "protocol": "http",
+    "ip": "77.42.95.221",
+    "port": 8888,
+    "country": "Finland",
+    "country_code": "FI",
+    "city": "Helsinki",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 26.34,
+    "asn": "AS24940",
+    "isp": "Hetzner Online GmbH",
+    "latency_ms": 992.07,
+    "last_checked": 1798683536.4844258
   }
 ]
