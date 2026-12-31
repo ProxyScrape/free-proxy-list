@@ -1,21 +1,6 @@
 [
   {
     "protocol": "http",
-    "ip": "61.29.96.146",
-    "port": 8000,
-    "country": "Australia",
-    "country_code": "AU",
-    "city": "Melbourne",
-    "anonymity": "anonymous",
-    "ssl": true,
-    "uptime_percent": 11.99,
-    "asn": "AS2764",
-    "isp": "AAPT Limited",
-    "latency_ms": 2762.88,
-    "last_checked": 1798724893.390303
-  },
-  {
-    "protocol": "http",
     "ip": "114.111.151.41",
     "port": 80,
     "country": "Australia",
@@ -26,8 +11,23 @@
     "uptime_percent": 75.95,
     "asn": "AS45577",
     "isp": "Intervolve Pty Ltd",
-    "latency_ms": 2360.89,
-    "last_checked": 1798724889.128834
+    "latency_ms": 5105.27,
+    "last_checked": 1798725193.8896043
+  },
+  {
+    "protocol": "http",
+    "ip": "61.29.96.146",
+    "port": 8000,
+    "country": "Australia",
+    "country_code": "AU",
+    "city": "Melbourne",
+    "anonymity": "anonymous",
+    "ssl": false,
+    "uptime_percent": 11.99,
+    "asn": "AS2764",
+    "isp": "AAPT Limited",
+    "latency_ms": 3595.38,
+    "last_checked": 1798725186.8884525
   },
   {
     "protocol": "http",
@@ -37,12 +37,12 @@
     "country_code": "AU",
     "city": "Melbourne",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 31.17,
     "asn": "AS56087",
     "isp": "URL Networks",
-    "latency_ms": 6778.79,
-    "last_checked": 1798724880.3552792
+    "latency_ms": 3720.05,
+    "last_checked": 1798725177.9928048
   },
   {
     "protocol": "http",
@@ -56,23 +56,8 @@
     "uptime_percent": 29.09,
     "asn": "AS4764",
     "isp": "Aussie Fibre Pty Ltd",
-    "latency_ms": 1672.79,
-    "last_checked": 1798724868.0248861
-  },
-  {
-    "protocol": "http",
-    "ip": "210.8.69.106",
-    "port": 808,
-    "country": "Australia",
-    "country_code": "AU",
-    "city": "Forest Lodge",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 94.87,
-    "asn": "AS7600",
-    "isp": "AAPT Limited",
-    "latency_ms": 1960.32,
-    "last_checked": 1798724865.1736033
+    "latency_ms": 1865.17,
+    "last_checked": 1798725165.40339
   },
   {
     "protocol": "http",
@@ -86,22 +71,22 @@
     "uptime_percent": 11.89,
     "asn": "AS2764",
     "isp": "AAPT Limited",
-    "latency_ms": 4342.81,
-    "last_checked": 1798724846.376926
+    "latency_ms": 9166.43,
+    "last_checked": 1798725154.78609
   },
   {
-    "protocol": "socks5",
-    "ip": "103.248.47.230",
-    "port": 1080,
+    "protocol": "http",
+    "ip": "210.8.69.106",
+    "port": 808,
     "country": "Australia",
     "country_code": "AU",
-    "city": "Sydney",
+    "city": "Forest Lodge",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 29.88,
-    "asn": "AS133417",
-    "isp": "Dicker Data Ltd",
-    "latency_ms": 3031.44,
-    "last_checked": 1798724826.475264
+    "uptime_percent": 94.87,
+    "asn": "AS7600",
+    "isp": "AAPT Limited",
+    "latency_ms": 2606.49,
+    "last_checked": 1798725125.296438
   }
 ]
