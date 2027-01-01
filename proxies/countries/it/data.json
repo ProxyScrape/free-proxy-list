@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "185.21.249.160",
-    "port": 1080,
-    "country": "Italy",
-    "country_code": "IT",
-    "city": "Salerno",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 44.45,
-    "asn": "AS60989",
-    "isp": "Sinergia Telecomunication 2",
-    "latency_ms": 937.52,
-    "last_checked": 1798771941.169614
-  },
-  {
     "protocol": "http",
     "ip": "77.242.177.57",
     "port": 3128,
@@ -26,23 +11,38 @@
     "uptime_percent": 59.61,
     "asn": "AS42669",
     "isp": "MegaWeb",
-    "latency_ms": 1090.15,
-    "last_checked": 1798771937.9563274
+    "latency_ms": 1433.85,
+    "last_checked": 1798772196.2862735
   },
   {
     "protocol": "http",
-    "ip": "84.8.248.36",
+    "ip": "85.235.150.219",
     "port": 3128,
     "country": "Italy",
     "country_code": "IT",
-    "city": "Rivoli",
+    "city": "Arezzo",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 12.79,
+    "asn": "AS31034",
+    "isp": "Aruba S.p.A.",
+    "latency_ms": 10257.52,
+    "last_checked": 1798772190.2001038
+  },
+  {
+    "protocol": "socks5",
+    "ip": "84.234.102.13",
+    "port": 1080,
+    "country": "Italy",
+    "country_code": "IT",
+    "city": "Breganze",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 32.19,
-    "asn": "AS31898",
-    "isp": "Oracle Corporation",
-    "latency_ms": 10660.73,
-    "last_checked": 1798771910.5861292
+    "uptime_percent": 14.79,
+    "asn": "AS34758",
+    "isp": "Axera SpA",
+    "latency_ms": 7787.77,
+    "last_checked": 1798772168.4353843
   },
   {
     "protocol": "socks5",
@@ -53,40 +53,10 @@
     "city": "Portoferraio",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 45.68,
+    "uptime_percent": 45.67,
     "asn": "AS35617",
     "isp": "air2bite s.r.l.",
-    "latency_ms": 1096.58,
-    "last_checked": 1798771909.3772376
-  },
-  {
-    "protocol": "socks5",
-    "ip": "77.81.230.90",
-    "port": 9050,
-    "country": "Italy",
-    "country_code": "IT",
-    "city": "Arezzo",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 25.92,
-    "asn": "AS31034",
-    "isp": "Aruba S.p.A.",
-    "latency_ms": 20823.55,
-    "last_checked": 1798771889.3000305
-  },
-  {
-    "protocol": "http",
-    "ip": "85.235.150.219",
-    "port": 3128,
-    "country": "Italy",
-    "country_code": "IT",
-    "city": "Arezzo",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 12.79,
-    "asn": "AS31034",
-    "isp": "Aruba S.p.A.",
-    "latency_ms": 17162.72,
-    "last_checked": 1798771838.8967462
+    "latency_ms": 7785.97,
+    "last_checked": 1798772119.2747264
   }
 ]
