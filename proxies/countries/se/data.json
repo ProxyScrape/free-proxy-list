@@ -1,17 +1,32 @@
 [
   {
-    "protocol": "http",
-    "ip": "194.14.207.87",
-    "port": 8001,
+    "protocol": "socks4",
+    "ip": "217.215.74.95",
+    "port": 1080,
     "country": "Sweden",
     "country_code": "SE",
-    "city": "Stockholm",
+    "city": "Sundsvall",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 63.39,
-    "asn": "AS206170",
-    "isp": "Yelles AB",
-    "latency_ms": 7046.41,
-    "last_checked": 1798845340.33687
+    "ssl": true,
+    "uptime_percent": 49.31,
+    "asn": "AS3301",
+    "isp": "Telia Company AB",
+    "latency_ms": 423.06,
+    "last_checked": 1798845626.8385434
+  },
+  {
+    "protocol": "socks5",
+    "ip": "79.136.112.244",
+    "port": 1080,
+    "country": "Sweden",
+    "country_code": "SE",
+    "city": "Gothenburg",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 45.71,
+    "asn": "AS8473",
+    "isp": "Bahnhof Internet",
+    "latency_ms": 3191.21,
+    "last_checked": 1798845622.577559
   }
 ]
