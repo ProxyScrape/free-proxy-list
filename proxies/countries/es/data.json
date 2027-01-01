@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "83.56.15.57",
-    "port": 5678,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Madrid",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 40.78,
-    "asn": "AS3352",
-    "isp": "Telefonica de Espana SAU",
-    "latency_ms": 3605.36,
-    "last_checked": 1798766805.0664594
-  },
-  {
     "protocol": "http",
     "ip": "194.224.186.252",
     "port": 8000,
@@ -22,12 +7,27 @@
     "country_code": "ES",
     "city": "Terrassa",
     "anonymity": "anonymous",
-    "ssl": false,
-    "uptime_percent": 58.02,
+    "ssl": true,
+    "uptime_percent": 58.05,
     "asn": "AS3352",
     "isp": "TDENET (Red de servicios IP)",
-    "latency_ms": 1205.6,
-    "last_checked": 1798766800.632732
+    "latency_ms": 410.35,
+    "last_checked": 1798767102.9283314
+  },
+  {
+    "protocol": "http",
+    "ip": "194.224.186.253",
+    "port": 8000,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Terrassa",
+    "anonymity": "anonymous",
+    "ssl": true,
+    "uptime_percent": 59.77,
+    "asn": "AS3352",
+    "isp": "TDENET (Red de servicios IP)",
+    "latency_ms": 842.45,
+    "last_checked": 1798767092.7382212
   },
   {
     "protocol": "http",
@@ -41,8 +41,23 @@
     "uptime_percent": 73.3,
     "asn": "AS57286",
     "isp": "Gigas Hosting SL",
-    "latency_ms": 8957.27,
-    "last_checked": 1798766778.622914
+    "latency_ms": 6710.78,
+    "last_checked": 1798767087.8673968
+  },
+  {
+    "protocol": "socks4",
+    "ip": "83.56.15.57",
+    "port": 5678,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.78,
+    "asn": "AS3352",
+    "isp": "Telefonica de Espana SAU",
+    "latency_ms": 183.13,
+    "last_checked": 1798767065.1363428
   },
   {
     "protocol": "http",
@@ -52,26 +67,11 @@
     "country_code": "ES",
     "city": "San Pedro del Pinatar",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 33.84,
+    "ssl": true,
+    "uptime_percent": 33.85,
     "asn": "AS200845",
     "isp": "AVATEL TELECOM, SA",
-    "latency_ms": 12715.55,
-    "last_checked": 1798766748.8763335
-  },
-  {
-    "protocol": "http",
-    "ip": "194.224.186.253",
-    "port": 8000,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Terrassa",
-    "anonymity": "anonymous",
-    "ssl": false,
-    "uptime_percent": 59.77,
-    "asn": "AS3352",
-    "isp": "TDENET (Red de servicios IP)",
-    "latency_ms": 622.89,
-    "last_checked": 1798766744.8210866
+    "latency_ms": 7037.64,
+    "last_checked": 1798767065.1202407
   }
 ]
