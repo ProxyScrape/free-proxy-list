@@ -1,6 +1,6 @@
 [
   {
-    "protocol": "socks5",
+    "protocol": "socks4",
     "ip": "179.43.187.120",
     "port": 8080,
     "country": "Switzerland",
@@ -8,11 +8,26 @@
     "city": "Rümlang",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 85.37,
+    "uptime_percent": 92.24,
     "asn": "AS51852",
     "isp": "Private Layer INC",
-    "latency_ms": 11381.47,
-    "last_checked": 1798800742.027006
+    "latency_ms": 423.01,
+    "last_checked": 1798801049.652356
+  },
+  {
+    "protocol": "socks5",
+    "ip": "91.92.155.207",
+    "port": 1080,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Zurich",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 25.78,
+    "asn": "AS61098",
+    "isp": "Akenes SA",
+    "latency_ms": 803.51,
+    "last_checked": 1798801033.9598968
   },
   {
     "protocol": "http",
@@ -22,26 +37,11 @@
     "country_code": "CH",
     "city": "Zurich",
     "anonymity": "transparent",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 20.76,
     "asn": "AS8075",
     "isp": "Microsoft Corporation",
-    "latency_ms": 12756.84,
-    "last_checked": 1798800727.1236897
-  },
-  {
-    "protocol": "socks4",
-    "ip": "179.43.187.120",
-    "port": 8080,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Rümlang",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 92.59,
-    "asn": "AS51852",
-    "isp": "Private Layer INC",
-    "latency_ms": 1889.4,
-    "last_checked": 1798800725.9816833
+    "latency_ms": 14398.91,
+    "last_checked": 1798800978.6125774
   }
 ]
