@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks5",
-    "ip": "212.112.113.99",
-    "port": 1080,
-    "country": "Kyrgyzstan",
-    "country_code": "KG",
-    "city": "Bishkek",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 68.5,
-    "asn": "AS12764",
-    "isp": "AKNET Ltd.",
-    "latency_ms": 4541.83,
-    "last_checked": 1798775836.937222
-  },
-  {
-    "protocol": "socks5",
-    "ip": "85.113.21.118",
-    "port": 1080,
-    "country": "Kyrgyzstan",
-    "country_code": "KG",
-    "city": "Cholpon-Ata",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 20.88,
-    "asn": "AS12997",
-    "isp": "OJSC Kyrgyztelecom",
-    "latency_ms": 760.36,
-    "last_checked": 1798775833.5143075
-  },
-  {
     "protocol": "http",
     "ip": "212.112.115.211",
     "port": 3128,
@@ -37,12 +7,42 @@
     "country_code": "KG",
     "city": "Bishkek",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 34.96,
+    "ssl": true,
+    "uptime_percent": 34.91,
     "asn": "AS12764",
     "isp": "AKNET Ltd.",
-    "latency_ms": 2323.33,
-    "last_checked": 1798775810.2727375
+    "latency_ms": 2879.83,
+    "last_checked": 1798776136.7049706
+  },
+  {
+    "protocol": "socks4",
+    "ip": "80.72.185.48",
+    "port": 1080,
+    "country": "Kyrgyzstan",
+    "country_code": "KG",
+    "city": "Bishkek",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 18.29,
+    "asn": "AS12997",
+    "isp": "OJSC Kyrgyztelecom",
+    "latency_ms": 1429.46,
+    "last_checked": 1798776127.3539987
+  },
+  {
+    "protocol": "socks5",
+    "ip": "92.62.73.8",
+    "port": 1080,
+    "country": "Kyrgyzstan",
+    "country_code": "KG",
+    "city": "Bishkek",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 50.47,
+    "asn": "AS29061",
+    "isp": "Saimanet Telecomunications CJSC",
+    "latency_ms": 1783.53,
+    "last_checked": 1798776124.209968
   },
   {
     "protocol": "socks5",
@@ -53,10 +53,25 @@
     "city": "Bishkek",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 71.47,
+    "uptime_percent": 71.46,
     "asn": "AS12997",
     "isp": "OJSC Kyrgyztelecom",
-    "latency_ms": 8496.31,
-    "last_checked": 1798775802.6561637
+    "latency_ms": 3702.73,
+    "last_checked": 1798776123.1881452
+  },
+  {
+    "protocol": "socks5",
+    "ip": "212.112.113.99",
+    "port": 1080,
+    "country": "Kyrgyzstan",
+    "country_code": "KG",
+    "city": "Bishkek",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 68.49,
+    "asn": "AS12764",
+    "isp": "AKNET Ltd.",
+    "latency_ms": 2169.28,
+    "last_checked": 1798776066.9162345
   }
 ]
