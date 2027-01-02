@@ -1,18 +1,48 @@
 [
   {
-    "protocol": "http",
-    "ip": "212.112.98.248",
-    "port": 3128,
+    "protocol": "socks4",
+    "ip": "80.72.185.48",
+    "port": 1080,
     "country": "Kyrgyzstan",
     "country_code": "KG",
     "city": "Bishkek",
-    "anonymity": "transparent",
+    "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 32.88,
+    "uptime_percent": 18.43,
+    "asn": "AS12997",
+    "isp": "OJSC Kyrgyztelecom",
+    "latency_ms": 472.81,
+    "last_checked": 1798912216.976938
+  },
+  {
+    "protocol": "socks5",
+    "ip": "212.112.115.211",
+    "port": 1080,
+    "country": "Kyrgyzstan",
+    "country_code": "KG",
+    "city": "Bishkek",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 46.77,
     "asn": "AS12764",
     "isp": "AKNET Ltd.",
-    "latency_ms": 828.9,
-    "last_checked": 1798911860.4510448
+    "latency_ms": 1503.3,
+    "last_checked": 1798912215.0144448
+  },
+  {
+    "protocol": "socks5",
+    "ip": "212.112.113.99",
+    "port": 1080,
+    "country": "Kyrgyzstan",
+    "country_code": "KG",
+    "city": "Bishkek",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 68.36,
+    "asn": "AS12764",
+    "isp": "AKNET Ltd.",
+    "latency_ms": 1567.33,
+    "last_checked": 1798912208.4544322
   },
   {
     "protocol": "socks5",
@@ -23,11 +53,26 @@
     "city": "Bishkek",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 72.68,
+    "uptime_percent": 72.67,
     "asn": "AS12997",
     "isp": "OJSC Kyrgyztelecom",
-    "latency_ms": 1190.39,
-    "last_checked": 1798911856.559452
+    "latency_ms": 3859.16,
+    "last_checked": 1798912192.9441063
+  },
+  {
+    "protocol": "http",
+    "ip": "212.112.98.248",
+    "port": 3128,
+    "country": "Kyrgyzstan",
+    "country_code": "KG",
+    "city": "Bishkek",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 32.9,
+    "asn": "AS12764",
+    "isp": "AKNET Ltd.",
+    "latency_ms": 8203.96,
+    "last_checked": 1798912104.3873522
   },
   {
     "protocol": "http",
@@ -38,10 +83,10 @@
     "city": "Bishkek",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 35.95,
+    "uptime_percent": 35.96,
     "asn": "AS12764",
     "isp": "AKNET Ltd.",
-    "latency_ms": 2232.87,
-    "last_checked": 1798911811.4454088
+    "latency_ms": 5620.29,
+    "last_checked": 1798912071.174788
   }
 ]
