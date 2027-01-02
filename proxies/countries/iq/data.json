@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "http",
-    "ip": "95.170.205.202",
-    "port": 8080,
-    "country": "Iraq",
-    "country_code": "IQ",
-    "city": "Erbil",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 24.98,
-    "asn": "AS21277",
-    "isp": "Allay Nawroz Telecom Company for Communication/Ltd.",
-    "latency_ms": 4893.61,
-    "last_checked": 1798878678.6375718
-  },
-  {
     "protocol": "socks4",
     "ip": "37.237.205.235",
     "port": 1080,
@@ -26,8 +11,23 @@
     "uptime_percent": 32.51,
     "asn": "AS203214",
     "isp": "Hulum",
-    "latency_ms": 1149.04,
-    "last_checked": 1798878678.2165673
+    "latency_ms": 2009.68,
+    "last_checked": 1798878981.4092655
+  },
+  {
+    "protocol": "socks5",
+    "ip": "130.255.95.177",
+    "port": 4080,
+    "country": "Iraq",
+    "country_code": "IQ",
+    "city": "Erbil",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.01,
+    "asn": "AS197882",
+    "isp": "Tarin General Trading and Setting Up Internet Device LTD",
+    "latency_ms": 9180.28,
+    "last_checked": 1798878974.4561434
   },
   {
     "protocol": "socks4",
@@ -38,11 +38,26 @@
     "city": "Erbil",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 44.95,
+    "uptime_percent": 44.96,
     "asn": "AS206206",
     "isp": "Kurdistan Net 1",
-    "latency_ms": 1999.2,
-    "last_checked": 1798878674.2443883
+    "latency_ms": 1351.23,
+    "last_checked": 1798878973.5496843
+  },
+  {
+    "protocol": "http",
+    "ip": "109.224.2.58",
+    "port": 8080,
+    "country": "Iraq",
+    "country_code": "IQ",
+    "city": "Baghdad",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 28.88,
+    "asn": "AS203214",
+    "isp": "Hulum",
+    "latency_ms": 568.18,
+    "last_checked": 1798878945.2705
   },
   {
     "protocol": "http",
@@ -52,11 +67,26 @@
     "country_code": "IQ",
     "city": "Kelar",
     "anonymity": "elite",
-    "ssl": true,
+    "ssl": false,
     "uptime_percent": 22.29,
     "asn": "AS44217",
     "isp": "BAG",
-    "latency_ms": 10279.52,
-    "last_checked": 1798878640.544772
+    "latency_ms": 7865.12,
+    "last_checked": 1798878930.1967776
+  },
+  {
+    "protocol": "http",
+    "ip": "62.201.217.194",
+    "port": 8080,
+    "country": "Iraq",
+    "country_code": "IQ",
+    "city": "Kelar",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 8.71,
+    "asn": "AS44217",
+    "isp": "BAG",
+    "latency_ms": 7763.95,
+    "last_checked": 1798878929.3807294
   }
 ]
