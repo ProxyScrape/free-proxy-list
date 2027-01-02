@@ -1,20 +1,5 @@
 [
   {
-    "protocol": "http",
-    "ip": "194.224.186.252",
-    "port": 8000,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Terrassa",
-    "anonymity": "anonymous",
-    "ssl": true,
-    "uptime_percent": 56.92,
-    "asn": "AS3352",
-    "isp": "TDENET (Red de servicios IP)",
-    "latency_ms": 7493.09,
-    "last_checked": 1798880156.7399127
-  },
-  {
     "protocol": "socks4",
     "ip": "31.14.207.2",
     "port": 1080,
@@ -23,11 +8,26 @@
     "city": "l'Alfàs del Pi",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 41.73,
+    "uptime_percent": 41.72,
     "asn": "AS200845",
     "isp": "Wikiker",
-    "latency_ms": 591.52,
-    "last_checked": 1798880147.565834
+    "latency_ms": 1223.99,
+    "last_checked": 1798880455.8081412
+  },
+  {
+    "protocol": "socks5",
+    "ip": "31.24.44.115",
+    "port": 9050,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Valencia",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 24.51,
+    "asn": "AS50926",
+    "isp": "AXARNET COMUNICACIONES, S.L.",
+    "latency_ms": 17552.2,
+    "last_checked": 1798880436.2964864
   },
   {
     "protocol": "http",
@@ -41,22 +41,37 @@
     "uptime_percent": 73.35,
     "asn": "AS57286",
     "isp": "Gigas Hosting SL",
-    "latency_ms": 642.08,
-    "last_checked": 1798880141.3529475
+    "latency_ms": 209.37,
+    "last_checked": 1798880435.6215978
+  },
+  {
+    "protocol": "socks4",
+    "ip": "85.62.11.170",
+    "port": 1080,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 56.46,
+    "asn": "AS12479",
+    "isp": "Arbol Producciones",
+    "latency_ms": 384.68,
+    "last_checked": 1798880409.2561839
   },
   {
     "protocol": "http",
-    "ip": "90.161.186.147",
-    "port": 3128,
+    "ip": "194.224.186.253",
+    "port": 8000,
     "country": "Spain",
     "country_code": "ES",
-    "city": "Pineda de Mar",
-    "anonymity": "transparent",
-    "ssl": true,
-    "uptime_percent": 10.72,
-    "asn": "AS12479",
-    "isp": "UNI2-ABI",
-    "latency_ms": 3118.71,
-    "last_checked": 1798880136.7132585
+    "city": "Terrassa",
+    "anonymity": "anonymous",
+    "ssl": false,
+    "uptime_percent": 57.6,
+    "asn": "AS3352",
+    "isp": "TDENET (Red de servicios IP)",
+    "latency_ms": 7479.86,
+    "last_checked": 1798880407.1119056
   }
 ]
