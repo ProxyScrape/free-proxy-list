@@ -1,18 +1,18 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "185.210.155.81",
-    "port": 1080,
+    "protocol": "socks5",
+    "ip": "70.38.101.182",
+    "port": 40000,
     "country": "Canada",
     "country_code": "CA",
-    "city": "Burnaby",
+    "city": "Montreal",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 44.59,
-    "asn": "AS400992",
-    "isp": "ZhouyiSat Communications",
-    "latency_ms": 3113.05,
-    "last_checked": 1798913087.6650062
+    "uptime_percent": 58.81,
+    "asn": "AS32613",
+    "isp": "Leaseweb Canada Inc.",
+    "latency_ms": 613.39,
+    "last_checked": 1798913419.1701014
   },
   {
     "protocol": "socks5",
@@ -26,8 +26,8 @@
     "uptime_percent": 48.02,
     "asn": "AS14061",
     "isp": "DigitalOcean, LLC",
-    "latency_ms": 453.11,
-    "last_checked": 1798913070.0918252
+    "latency_ms": 553.05,
+    "last_checked": 1798913392.1643226
   },
   {
     "protocol": "http",
@@ -41,7 +41,37 @@
     "uptime_percent": 34.93,
     "asn": "AS852",
     "isp": "TELUS Communications Inc.",
-    "latency_ms": 21320.69,
-    "last_checked": 1798913029.8647778
+    "latency_ms": 12990.83,
+    "last_checked": 1798913354.2077324
+  },
+  {
+    "protocol": "http",
+    "ip": "209.97.204.27",
+    "port": 8080,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Kelowna",
+    "anonymity": "transparent",
+    "ssl": true,
+    "uptime_percent": 21.01,
+    "asn": "AS912",
+    "isp": "Hut 8 Mining Corp.",
+    "latency_ms": 589.6,
+    "last_checked": 1798913340.8467655
+  },
+  {
+    "protocol": "http",
+    "ip": "209.97.204.2",
+    "port": 8080,
+    "country": "Canada",
+    "country_code": "CA",
+    "city": "Kelowna",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 21.42,
+    "asn": "AS912",
+    "isp": "Hut 8 Mining Corp.",
+    "latency_ms": 2558.04,
+    "last_checked": 1798913327.3023238
   }
 ]
