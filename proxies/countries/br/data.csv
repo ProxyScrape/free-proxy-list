@@ -1,33 +1,45 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,177.74.252.18,8080,Brazil,BR,Balneário Camboriú,transparent,true,33.53,AS28343,UNIFIQUE TELECOMUNICACOES S/A,1725.54,1798931086.6938665
-socks5,186.192.72.103,1080,Brazil,BR,Porto Alegre,elite,true,85.09,AS262727,AtualNet Provedor de Internet Ltda,4781.75,1798931085.4220872
-socks4,187.86.153.254,30660,Brazil,BR,Criciúma,elite,true,26.17,AS53066,VETORIALNET INF. E SERVIÇOS DE INTERNET LTDA,1249.39,1798931080.3458173
-http,191.5.126.28,8080,Brazil,BR,Olímpia,transparent,true,31.26,AS263537,Via Fibra Internet Banda Larga EIRELI,5236.2,1798931080.150494
-socks5,177.20.176.77,1080,Brazil,BR,Piracicaba,elite,true,27.11,AS263035,PORTAL QUEOPS TELECOMUNICAÇÕES E SERVIÇOS,4292.13,1798931079.9553328
-socks5,170.79.249.125,1080,Brazil,BR,Prudentópolis,elite,true,27.52,AS272497,SD SERVIÇOS DE COMUNICACAO E MULTIMIDIA LTDA,2502.49,1798931079.8601904
-socks4,177.131.122.221,5432,Brazil,BR,Chapecó,elite,true,26.05,AS262391,Acessoline Telecomunicacoes Ltda,4036.14,1798931078.940897
-socks4,170.80.221.192,4153,Brazil,BR,Vitória de Santo Antão,elite,true,42.39,AS265274,LOCALLINK TELECOMUNICAÇÕES LTDA - ME,3977.98,1798931077.694622
-socks5,177.20.183.4,1080,Brazil,BR,Piracicaba,elite,true,41.42,AS263035,PORTAL QUEOPS TELECOMUNICAÇÕES E SERVIÇOS,8793.87,1798931072.464362
-http,177.11.151.185,12323,Brazil,BR,Goiânia,transparent,true,28.67,AS262878,Apn - Processamento de Dados e Soluçoes em Interne,1630.27,1798931070.6131792
-http,143.95.220.183,8888,Brazil,BR,Vinhedo,elite,true,93.21,AS31898,Oracle Corporation,1894.75,1798931069.1307673
-socks5,177.68.149.141,1080,Brazil,BR,São Paulo,elite,true,40.51,AS27699,Vivo,8516.94,1798931068.1240976
-socks5,187.87.196.70,1080,Brazil,BR,Salvador,elite,true,26.52,AS262687,Screen Saver Informática LTDA,8972.41,1798931065.532053
-socks5,177.102.66.65,1080,Brazil,BR,Guarulhos,elite,true,30.5,AS27699,Vivo,1293.83,1798931065.1924937
-socks5,170.81.70.121,1080,Brazil,BR,São Paulo,elite,true,48.14,AS266409,Secw Telecom,2297.02,1798931064.9137096
-socks4,200.196.63.134,4145,Brazil,BR,Rio de Janeiro,elite,true,44.97,AS17222,Mundivox Do Brasil Ltda,2096.55,1798931064.40129
-socks5,138.255.231.124,1080,Brazil,BR,Curimatá,elite,true,41.6,AS263995,Link Brasil Ltda,2488.26,1798931058.1416576
-http,170.0.201.254,8080,Brazil,BR,Fortaleza,transparent,true,25.06,AS263427,Carlos Henrique Santos de Oliveira ME,9463.33,1798931053.691669
-http,179.184.163.133,44443,Brazil,BR,Belo Horizonte,transparent,false,27.13,AS18881,TELEFÔNICA BRASIL S.A,3508.56,1798931049.4889715
-socks5,45.234.16.129,1080,Brazil,BR,Santarém Novo,elite,true,40.42,AS267336,RED SHOPPING INFORMATICA PARAGOMINAS LTDA,4490.3,1798931046.3167284
-http,179.124.219.113,8080,Brazil,BR,Espinosa,transparent,false,31.45,AS263624,Computec Telecom Ltda,3833.01,1798931042.8168721
-socks5,181.216.42.106,1080,Brazil,BR,Sorriso,elite,true,22.5,AS28573,Claro NXT Telecomunicacoes Ltda,2562.01,1798931037.9843724
-http,128.201.30.222,8666,Brazil,BR,Salvador,transparent,false,28.23,AS266611,Poliserv Servicos E Comercio Ltda - ME,9218.48,1798931035.736903
-http,177.66.42.70,999,Brazil,BR,Santo Cristo,transparent,false,25.85,AS52843,Magnos A. Both e Cia Ltda,10216.27,1798931024.2922142
-socks5,200.4.107.137,1080,Brazil,BR,Feira de Santana,elite,true,28.95,AS269719,Alciole Telecom,6031.22,1798931022.9562435
-socks4,187.60.37.14,1080,Brazil,BR,Fortaleza,elite,true,45.72,AS61832,DB3 SERVICOS DE TELECOMUNICACOES S.A,4327.97,1798931012.4234533
-http,179.48.10.1,8088,Brazil,BR,Campo Maior,transparent,false,11.24,AS271113,Carnaubanet Ltda,5313.95,1798931010.9423244
-http,177.136.32.202,54443,Brazil,BR,Salvador,transparent,false,6.02,AS52871,TASCOM TELECOMUNICAÇÕES LTDA,3110.73,1798931004.9684343
-http,177.184.195.168,8080,Brazil,BR,Brasília,transparent,false,18.07,AS273490,Fibrion Internet Ltda,4690.98,1798930990.7992156
-http,177.71.92.25,8080,Brazil,BR,Petrolina,transparent,false,27.3,AS263292,L E M TELECOMUNICAÇÕES LTDA -ME,5757.43,1798930937.398685
-http,45.5.39.89,3128,Brazil,BR,Santo Antônio do Descoberto,transparent,false,33.77,AS266080,Nova Fibra,3810.06,1798930934.7727373
-http,206.42.12.58,3132,Brazil,BR,Fortaleza,transparent,false,22.58,AS28126,Brisanet Prestacao De Servicos De Internet Ltda,2728.4,1798930929.2360606
+http,177.70.8.202,3128,Brazil,BR,São José do Rio Preto,elite,true,18.45,AS28209,Under Servicos de Internet Ltda,686.76,1798931437.1263661
+socks4,168.227.158.101,4145,Brazil,BR,Valença,elite,true,8.29,AS52898,Multipla Serviços Inteligentes,3959.51,1798931434.9129415
+socks4,190.109.72.17,33633,Brazil,BR,São Geraldo do Araguaia,elite,true,12.56,AS264231,RG.COM - INFORMATICA & COMUNICACAO LTDA - ME,1516.08,1798931433.216989
+socks4,187.60.37.14,1080,Brazil,BR,Fortaleza,elite,true,45.71,AS61832,DB3 SERVICOS DE TELECOMUNICACOES S.A,1358.5,1798931428.7326808
+socks5,177.155.215.61,1080,Brazil,BR,Sinop,elite,true,27.88,AS52771,Giga Byte Telecomunicacoes Ltda,10064.09,1798931428.5625014
+socks5,170.81.70.121,1080,Brazil,BR,São Paulo,elite,true,48.16,AS266409,Secw Telecom,4685.05,1798931427.9629087
+socks4,190.89.104.76,5432,Brazil,BR,Chapecó,elite,true,42.66,AS262391,Acessoline Telecomunicacoes Ltda,3379.6,1798931425.2553964
+socks5,168.138.155.212,9050,Brazil,BR,São Paulo,elite,true,21.66,AS31898,Oracle Corporation,9300.69,1798931423.2381742
+socks5,177.20.183.4,1080,Brazil,BR,Piracicaba,elite,true,41.42,AS263035,PORTAL QUEOPS TELECOMUNICAÇÕES E SERVIÇOS,5999.17,1798931423.0242302
+socks4,177.125.144.97,1080,Brazil,BR,Afonso Cláudio,elite,true,39.84,AS53132,Mega Grupo de Telecomunicações Ltda,8851.93,1798931419.3534892
+socks5,186.192.72.103,1080,Brazil,BR,Porto Alegre,elite,true,83.97,AS262727,AtualNet Provedor de Internet Ltda,1323.73,1798931419.3101337
+http,149.40.26.243,8080,Brazil,BR,Serra,transparent,false,36.27,AS28323,Cogent Communications,4468.35,1798931417.2395778
+http,201.87.244.226,5050,Brazil,BR,Brasília,transparent,true,29.16,AS273683,Allrede Telecom Ltda,1048.86,1798931416.921031
+socks5,177.68.149.141,1080,Brazil,BR,São Paulo,elite,true,40.51,AS27699,Vivo,4309.44,1798931414.2866333
+socks5,128.201.229.215,1080,Brazil,BR,Blumenau,elite,true,40.41,AS265898,Netvis Telecom,2757.16,1798931411.9742208
+http,189.90.248.95,8080,Brazil,BR,João Monlevade,transparent,false,27.73,AS28201,Companhia Itabirana Telecomunicações Ltda,10269.2,1798931411.4762108
+http,143.95.220.183,8888,Brazil,BR,Vinhedo,elite,true,93.22,AS31898,Oracle Corporation,1537.2,1798931410.7014563
+http,187.49.178.237,8080,Brazil,BR,Fortaleza,transparent,false,16.87,AS264562,PBR SERVICOS DE TELECOMUNICACOES LTDA,603.12,1798931408.6167562
+http,186.249.185.41,3128,Brazil,BR,Fortaleza,transparent,true,31.57,AS262532,VAS Freitas Servicos de Internet Ltda,920.23,1798931408.589336
+socks5,45.234.16.129,1080,Brazil,BR,Santarém Novo,elite,true,40.42,AS267336,RED SHOPPING INFORMATICA PARAGOMINAS LTDA,2427.69,1798931408.4554706
+http,177.71.92.25,8080,Brazil,BR,Petrolina,transparent,false,27.31,AS263292,L E M TELECOMUNICAÇÕES LTDA -ME,9406.12,1798931407.447462
+socks5,177.10.229.87,1080,Brazil,BR,Vinhedo,elite,true,55.03,AS262861,VIAFIBRA TELECOMUNICAÇÕES LTDA,2706.05,1798931406.2095358
+socks5,186.219.210.17,7080,Brazil,BR,Guapé,elite,true,18.71,AS262996,Minas Telecomunicacoes E Informatica Ltda ME,8528.5,1798931404.8281562
+http,45.229.157.97,3128,Brazil,BR,Ipatinga,transparent,true,36.51,AS267120,Brnet Telecomunicacoes LTDA - ME,1051.19,1798931403.4129515
+socks4,170.80.32.223,1080,Brazil,BR,Campo Grande,elite,true,40.04,AS266366,Giga NET Telecomunicacoes Eireli - ME,1133.03,1798931402.1826873
+http,45.229.157.102,3128,Brazil,BR,Ipatinga,transparent,false,34.91,AS267120,Brnet Telecomunicacoes LTDA - ME,8128.36,1798931398.4212646
+http,138.0.143.120,8080,Brazil,BR,Valparaíso,elite,false,11.13,AS264551,F.B. BABETO ME,9441.83,1798931397.3165376
+http,187.19.200.121,8080,Brazil,BR,Carapicuíba,transparent,false,27.82,AS28126,Brisanet Servicos De Telecomunicacoes S.A,5825.19,1798931394.9289129
+http,190.83.40.166,3128,Brazil,BR,Vitorino Freire,transparent,false,28.93,AS264567,Jose DAS Gracas Soares De Lima Eireli,1180.7,1798931392.56124
+http,179.124.219.113,8080,Brazil,BR,Espinosa,transparent,false,31.47,AS263624,Computec Telecom Ltda,6742.78,1798931390.8687549
+socks5,177.20.176.77,1080,Brazil,BR,Piracicaba,elite,true,27.11,AS263035,PORTAL QUEOPS TELECOMUNICAÇÕES E SERVIÇOS,2061.23,1798931385.2992847
+socks5,177.20.181.224,1080,Brazil,BR,Piracicaba,elite,true,28.5,AS263035,PORTAL QUEOPS TELECOMUNICAÇÕES E SERVIÇOS,9118.34,1798931384.2782547
+socks4,187.86.153.254,30660,Brazil,BR,Criciúma,elite,true,26.17,AS53066,VETORIALNET INF. E SERVIÇOS DE INTERNET LTDA,4950.9,1798931384.1122835
+socks4,45.229.157.102,1080,Brazil,BR,Ipatinga,elite,true,45.54,AS267120,Brnet Telecomunicacoes LTDA - ME,1128.39,1798931381.228935
+socks5,134.65.245.71,9050,Brazil,BR,Vinhedo,elite,true,17.0,AS31898,Oracle Corporation,11331.68,1798931378.1001763
+http,206.42.16.94,8080,Brazil,BR,Fortaleza,transparent,false,27.08,AS28126,Brisanet Prestacao De Servicos De Internet Ltda,8962.28,1798931368.8208034
+http,177.23.152.17,18800,Brazil,BR,Anápolis,transparent,false,7.8,AS52911,netstore tecnologia ltda,10270.12,1798931360.6437166
+http,186.216.164.20,8080,Brazil,BR,Macapá,transparent,true,33.51,AS262753,Voce Telecomunicacoes Ltda,2084.39,1798931357.094671
+http,170.81.131.70,3128,Brazil,BR,São José do Rio Preto,elite,false,16.27,AS28330,IFTNET Telecomunicacoes Ltda,4423.24,1798931353.9594262
+http,131.100.19.5,4321,Brazil,BR,Colinas do Tocantins,elite,false,13.52,AS61753,Cleyton De Sales Costa - ME,4556.8,1798931344.372443
+http,177.11.151.185,12323,Brazil,BR,Goiânia,transparent,false,28.67,AS262878,Apn - Processamento de Dados e Soluçoes em Interne,3756.27,1798931333.704723
+http,186.208.81.214,3129,Brazil,BR,Passo Fundo,elite,false,10.71,AS263077,RazaoInfo Internet Ltda,1861.36,1798931326.4471316
+http,177.23.152.193,18800,Brazil,BR,Anápolis,transparent,false,9.91,AS52911,netstore tecnologia ltda,2183.19,1798931316.7089057
+http,45.229.9.146,8402,Brazil,BR,Rondonópolis,transparent,false,6.46,AS267123,Meganet Telecon Ltda,14494.25,1798931312.038293
