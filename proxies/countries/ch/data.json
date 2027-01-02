@@ -1,6 +1,6 @@
 [
   {
-    "protocol": "socks5",
+    "protocol": "http",
     "ip": "179.43.187.120",
     "port": 1080,
     "country": "Switzerland",
@@ -8,16 +8,31 @@
     "city": "Rümlang",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 75.44,
+    "uptime_percent": 73.26,
     "asn": "AS51852",
     "isp": "Private Layer INC",
-    "latency_ms": 1493.77,
-    "last_checked": 1798876268.4263382
+    "latency_ms": 346.68,
+    "last_checked": 1798876595.5196326
+  },
+  {
+    "protocol": "socks5",
+    "ip": "179.43.187.120",
+    "port": 8080,
+    "country": "Switzerland",
+    "country_code": "CH",
+    "city": "Rümlang",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 74.26,
+    "asn": "AS51852",
+    "isp": "Private Layer INC",
+    "latency_ms": 2013.89,
+    "last_checked": 1798876577.4401631
   },
   {
     "protocol": "socks4",
     "ip": "179.43.187.120",
-    "port": 1080,
+    "port": 8080,
     "country": "Switzerland",
     "country_code": "CH",
     "city": "Rümlang",
@@ -26,8 +41,8 @@
     "uptime_percent": 73.79,
     "asn": "AS51852",
     "isp": "Private Layer INC",
-    "latency_ms": 2115.39,
-    "last_checked": 1798876259.1490207
+    "latency_ms": 1681.82,
+    "last_checked": 1798876568.4451344
   },
   {
     "protocol": "http",
@@ -38,41 +53,11 @@
     "city": "Rümlang",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 72.43,
+    "uptime_percent": 72.51,
     "asn": "AS51852",
     "isp": "Private Layer INC",
-    "latency_ms": 903.83,
-    "last_checked": 1798876259.030336
-  },
-  {
-    "protocol": "socks4",
-    "ip": "179.43.187.120",
-    "port": 8080,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Rümlang",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 73.78,
-    "asn": "AS51852",
-    "isp": "Private Layer INC",
-    "latency_ms": 1006.17,
-    "last_checked": 1798876252.7205956
-  },
-  {
-    "protocol": "http",
-    "ip": "179.43.187.120",
-    "port": 1080,
-    "country": "Switzerland",
-    "country_code": "CH",
-    "city": "Rümlang",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 73.28,
-    "asn": "AS51852",
-    "isp": "Private Layer INC",
-    "latency_ms": 2085.96,
-    "last_checked": 1798876231.1209626
+    "latency_ms": 2327.32,
+    "last_checked": 1798876568.3909895
   },
   {
     "protocol": "http",
@@ -82,11 +67,11 @@
     "country_code": "CH",
     "city": "Zurich",
     "anonymity": "transparent",
-    "ssl": false,
+    "ssl": true,
     "uptime_percent": 20.79,
     "asn": "AS8075",
     "isp": "Microsoft Corporation",
-    "latency_ms": 10275.88,
-    "last_checked": 1798876172.8686857
+    "latency_ms": 9853.2,
+    "last_checked": 1798876501.220785
   }
 ]
