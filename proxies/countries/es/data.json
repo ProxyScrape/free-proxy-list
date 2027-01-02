@@ -1,18 +1,33 @@
 [
   {
-    "protocol": "http",
-    "ip": "195.114.209.50",
-    "port": 80,
+    "protocol": "socks4",
+    "ip": "85.62.11.170",
+    "port": 1080,
     "country": "Spain",
     "country_code": "ES",
-    "city": "Alcobendas",
+    "city": "Madrid",
     "anonymity": "elite",
-    "ssl": false,
-    "uptime_percent": 73.35,
-    "asn": "AS57286",
-    "isp": "Gigas Hosting SL",
-    "latency_ms": 264.89,
-    "last_checked": 1798881951.3518827
+    "ssl": true,
+    "uptime_percent": 55.45,
+    "asn": "AS12479",
+    "isp": "Arbol Producciones",
+    "latency_ms": 168.3,
+    "last_checked": 1798882250.9880166
+  },
+  {
+    "protocol": "socks4",
+    "ip": "83.56.15.57",
+    "port": 5678,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Madrid",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 40.81,
+    "asn": "AS3352",
+    "isp": "Telefonica de Espana SAU",
+    "latency_ms": 1503.54,
+    "last_checked": 1798882243.7362816
   },
   {
     "protocol": "socks5",
@@ -23,41 +38,11 @@
     "city": "Formentera",
     "anonymity": "elite",
     "ssl": true,
-    "uptime_percent": 53.92,
+    "uptime_percent": 53.89,
     "asn": "AS200064",
     "isp": "Red digital de telecomunicaciones de las Islas Baleares S.L",
-    "latency_ms": 703.54,
-    "last_checked": 1798881950.8753097
-  },
-  {
-    "protocol": "socks4",
-    "ip": "85.62.11.170",
-    "port": 1080,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Madrid",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 55.6,
-    "asn": "AS12479",
-    "isp": "Arbol Producciones",
-    "latency_ms": 541.31,
-    "last_checked": 1798881933.364435
-  },
-  {
-    "protocol": "http",
-    "ip": "194.224.186.252",
-    "port": 8000,
-    "country": "Spain",
-    "country_code": "ES",
-    "city": "Terrassa",
-    "anonymity": "anonymous",
-    "ssl": false,
-    "uptime_percent": 56.88,
-    "asn": "AS3352",
-    "isp": "TDENET (Red de servicios IP)",
-    "latency_ms": 7751.63,
-    "last_checked": 1798881922.663425
+    "latency_ms": 3326.41,
+    "last_checked": 1798882229.4096928
   },
   {
     "protocol": "socks4",
@@ -71,7 +56,22 @@
     "uptime_percent": 41.73,
     "asn": "AS200845",
     "isp": "Wikiker",
-    "latency_ms": 1856.29,
-    "last_checked": 1798881914.4002259
+    "latency_ms": 7562.07,
+    "last_checked": 1798882197.9081533
+  },
+  {
+    "protocol": "http",
+    "ip": "195.114.209.50",
+    "port": 80,
+    "country": "Spain",
+    "country_code": "ES",
+    "city": "Alcobendas",
+    "anonymity": "elite",
+    "ssl": false,
+    "uptime_percent": 73.35,
+    "asn": "AS57286",
+    "isp": "Gigas Hosting SL",
+    "latency_ms": 601.1,
+    "last_checked": 1798882168.809021
   }
 ]
