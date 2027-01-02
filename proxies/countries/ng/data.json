@@ -1,35 +1,5 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "154.113.201.241",
-    "port": 5678,
-    "country": "Nigeria",
-    "country_code": "NG",
-    "city": "Alimosho",
-    "anonymity": "elite",
-    "ssl": true,
-    "uptime_percent": 4.31,
-    "asn": "AS37282",
-    "isp": "Main one Cable Company Nigeria Limited",
-    "latency_ms": 7979.02,
-    "last_checked": 1798899056.3099892
-  },
-  {
-    "protocol": "http",
-    "ip": "105.113.53.98",
-    "port": 3128,
-    "country": "Nigeria",
-    "country_code": "NG",
-    "city": "Lagos",
-    "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 36.0,
-    "asn": "AS36873",
-    "isp": "Airtel Networks Limited",
-    "latency_ms": 3021.09,
-    "last_checked": 1798899044.0384908
-  },
-  {
     "protocol": "http",
     "ip": "105.113.53.10",
     "port": 3128,
@@ -37,12 +7,12 @@
     "country_code": "NG",
     "city": "Lagos",
     "anonymity": "transparent",
-    "ssl": false,
-    "uptime_percent": 80.92,
+    "ssl": true,
+    "uptime_percent": 81.65,
     "asn": "AS36873",
     "isp": "Airtel Networks Limited",
-    "latency_ms": 6721.98,
-    "last_checked": 1798899041.9805112
+    "latency_ms": 7057.76,
+    "last_checked": 1798899405.1741192
   },
   {
     "protocol": "http",
@@ -53,10 +23,40 @@
     "city": "Uyo",
     "anonymity": "transparent",
     "ssl": false,
-    "uptime_percent": 23.94,
+    "uptime_percent": 24.11,
     "asn": "AS329244",
     "isp": "Connect, Surf and Smile Limited",
-    "latency_ms": 5413.24,
-    "last_checked": 1798899030.0568454
+    "latency_ms": 4301.35,
+    "last_checked": 1798899394.4706142
+  },
+  {
+    "protocol": "socks4",
+    "ip": "105.113.53.98",
+    "port": 1080,
+    "country": "Nigeria",
+    "country_code": "NG",
+    "city": "Lagos",
+    "anonymity": "elite",
+    "ssl": true,
+    "uptime_percent": 52.7,
+    "asn": "AS36873",
+    "isp": "Airtel Networks Limited",
+    "latency_ms": 727.21,
+    "last_checked": 1798899372.0248365
+  },
+  {
+    "protocol": "http",
+    "ip": "129.222.204.27",
+    "port": 10000,
+    "country": "Nigeria",
+    "country_code": "NG",
+    "city": "Lagos",
+    "anonymity": "transparent",
+    "ssl": false,
+    "uptime_percent": 24.42,
+    "asn": "AS14593",
+    "isp": "Space Exploration Technologies Corporation",
+    "latency_ms": 7036.89,
+    "last_checked": 1798899329.873466
   }
 ]
