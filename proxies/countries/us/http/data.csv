@@ -1,37 +1,48 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,47.89.184.18,3128,United States,US,Charlottesville,elite,true,86.0,AS45102,Alibaba.com LLC,217.64,1798926006.3219602
-http,159.65.230.46,8888,United States,US,North Bergen,elite,false,63.27,AS14061,"DigitalOcean, LLC",169.12,1798926004.0628126
-http,167.99.3.26,5421,United States,US,North Bergen,elite,false,2.29,AS14061,"DigitalOcean, LLC",4873.74,1798925997.21598
-http,165.154.162.73,8888,United States,US,Los Angeles,elite,true,87.45,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,407.67,1798925988.0732625
-http,129.213.162.27,17777,United States,US,Ashburn,elite,false,7.88,AS31898,Oracle Corporation,685.78,1798925987.6897137
-http,34.122.187.196,80,United States,US,Council Bluffs,elite,false,44.5,AS396982,Google LLC,311.94,1798925984.1692708
-http,104.36.237.230,8080,United States,US,Kennewick,transparent,false,25.5,AS54755,Desert Winds Wireless,5210.19,1798925979.5612106
-http,34.153.18.123,443,United States,US,Columbus,anonymous,true,5.47,AS396982,Google LLC,5272.47,1798925977.6460817
-http,52.27.174.25,3128,United States,US,Boardman,elite,true,99.7,AS16509,"Amazon.com, Inc.",633.02,1798925976.5722861
-http,89.19.59.146,3128,United States,US,Philadelphia,anonymous,true,36.07,AS209372,WS Telecom Inc,5673.74,1798925970.6008096
-http,64.130.54.246,3128,United States,US,Pittsburgh,transparent,true,27.27,AS20326,TeraSwitch Networks Inc.,11374.46,1798925969.5893307
-http,91.193.233.197,8888,United States,US,Los Angeles,anonymous,true,37.2,AS7488,CNServer LLC,3220.11,1798925968.1232033
-http,100.6.81.109,8888,United States,US,Bethel Park,elite,true,89.12,AS701,Verizon Business,1509.29,1798925966.2412279
-http,162.35.163.246,3128,United States,US,Secaucus,transparent,false,70.08,AS19318,"Interserver, Inc",6872.14,1798925964.4933558
-http,108.170.12.11,80,United States,US,Phoenix,elite,false,10.79,AS20454,Secured Servers LLC,7565.66,1798925963.614526
-http,137.66.1.45,80,United States,US,Gunnison,transparent,false,98.07,AS40509,"Fly.io, Inc.",703.96,1798925962.8743758
-http,146.190.60.147,8104,United States,US,Santa Clara,elite,true,2.44,AS14061,"DigitalOcean, LLC",321.93,1798925960.433834
-http,199.21.78.36,3128,United States,US,Dallas,elite,false,47.53,AS32475,Internap Holding LLC,14124.93,1798925954.0450954
-http,138.68.235.51,80,United States,US,Santa Clara,elite,false,35.12,AS14061,"DigitalOcean, LLC",7443.81,1798925952.4664996
-http,109.122.203.91,3128,United States,US,Miami,anonymous,false,31.83,AS270014,Grupo CG Limitada,7073.54,1798925951.5449257
-http,104.168.154.121,3128,United States,US,Seattle,elite,false,35.09,AS54290,HostPapa,15530.77,1798925946.0968652
-http,162.255.110.24,8080,United States,US,Richland,transparent,true,14.11,AS54755,Desert Winds Wireless,1534.59,1798925941.2663379
-http,74.208.5.246,3128,United States,US,Kansas City,transparent,false,34.68,AS8560,IONOS SE,12790.1,1798925937.1991675
-http,154.26.238.45,80,United States,US,Rancho Cucamonga,elite,true,42.99,AS8796,Starcloud Global Pte. LTD,869.54,1798925936.4850225
-http,107.6.73.191,3128,United States,US,Santa Clara,elite,true,48.0,AS32475,Internap Holding LLC,14000.6,1798925934.7488267
-http,208.67.28.28,58090,United States,US,Eagle River,transparent,false,6.32,AS22436,SonicNet Inc.,10691.77,1798925930.97353
-http,64.188.29.191,8080,United States,US,Los Angeles,elite,false,99.85,AS36352,HostPapa,317.04,1798925928.8868058
-http,12.50.107.216,80,United States,US,Tequesta,anonymous,false,99.26,AS7018,"AT&T Enterprises, LLC",525.87,1798925906.295779
-http,69.75.89.110,8080,United States,US,Los Angeles,transparent,true,26.42,AS20001,Spectrum,1881.91,1798925900.2414446
-http,47.85.161.37,3128,United States,US,Charlottesville,elite,false,99.71,AS45102,Alibaba.com LLC,206.93,1798925900.1076748
-http,216.176.200.37,3128,United States,US,Los Angeles,transparent,true,23.19,AS4213,Krypt Technologies,22045.37,1798925899.365602
-http,107.6.73.192,3128,United States,US,Santa Clara,elite,true,50.44,AS32475,Internap Holding LLC,7749.86,1798925889.3593714
-http,132.145.207.194,8080,United States,US,Ashburn,transparent,false,18.49,AS31898,Oracle Corporation,21810.71,1798925884.7367857
-http,98.153.152.141,7070,United States,US,Palm Desert,transparent,false,26.67,AS20001,Charter Communications Inc,3035.83,1798925882.3522408
-http,199.21.78.38,3128,United States,US,Dallas,elite,true,48.56,AS32475,Internap Holding LLC,16683.05,1798925866.4847374
-http,75.102.134.109,8080,United States,US,Boca Raton,transparent,false,7.8,AS63383,"Single Digits, Inc.",9436.83,1798925841.6345613
+http,12.50.107.216,80,United States,US,Tequesta,anonymous,false,99.26,AS7018,"AT&T Enterprises, LLC",528.0,1798926298.7731066
+http,159.65.230.46,8888,United States,US,North Bergen,elite,false,63.27,AS14061,"DigitalOcean, LLC",185.42,1798926284.5255187
+http,45.26.30.144,8888,United States,US,Friendswood,elite,false,29.2,AS7018,"AT&T Enterprises, LLC",1422.03,1798926280.554182
+http,154.26.238.45,80,United States,US,Rancho Cucamonga,elite,false,42.99,AS8796,Starcloud Global Pte. LTD,897.67,1798926278.006454
+http,91.193.233.197,8888,United States,US,Los Angeles,anonymous,true,37.47,AS7488,CNServer LLC,5467.49,1798926277.8616724
+http,100.6.81.109,8888,United States,US,Bethel Park,elite,false,89.12,AS701,Verizon Business,1101.78,1798926275.0486722
+http,167.99.3.26,6501,United States,US,North Bergen,elite,false,2.06,AS14061,"DigitalOcean, LLC",1119.59,1798926272.1116686
+http,199.21.78.34,3128,United States,US,Dallas,elite,false,49.09,AS32475,Internap Holding LLC,12889.62,1798926268.444832
+http,207.177.122.144,8080,United States,US,Burlington,transparent,false,18.18,AS5056,Aureon Network Services,4329.21,1798926266.1408644
+http,167.99.3.26,5352,United States,US,North Bergen,elite,false,1.99,AS14061,"DigitalOcean, LLC",1045.85,1798926265.3454697
+http,136.119.218.51,8888,United States,US,Council Bluffs,elite,false,26.88,AS396982,Google LLC,8238.9,1798926262.1868517
+http,47.85.161.37,3128,United States,US,Charlottesville,elite,false,99.71,AS45102,Alibaba.com LLC,194.33,1798926261.1610646
+http,52.27.174.25,3128,United States,US,Boardman,elite,true,99.7,AS16509,"Amazon.com, Inc.",745.22,1798926261.079614
+http,69.75.140.157,8080,United States,US,Bellflower,transparent,false,9.75,AS20001,Spectrum,10212.76,1798926258.5332875
+http,107.6.73.191,3128,United States,US,Santa Clara,elite,false,48.01,AS32475,Internap Holding LLC,10449.7,1798926256.169016
+http,199.21.78.36,3128,United States,US,Dallas,elite,false,47.53,AS32475,Internap Holding LLC,14063.47,1798926256.1042063
+http,24.153.226.234,8056,United States,US,Dallas,elite,false,24.27,AS11427,Charter Communications Inc,5431.64,1798926254.5616598
+http,157.230.134.174,3128,United States,US,Santa Clara,transparent,false,20.04,AS14061,"DigitalOcean, LLC",17131.66,1798926253.9588952
+http,137.66.1.45,80,United States,US,Gunnison,transparent,false,98.07,AS40509,"Fly.io, Inc.",888.51,1798926253.0896797
+http,165.154.162.73,8888,United States,US,Los Angeles,elite,true,87.45,AS135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,1412.26,1798926252.0544014
+http,107.6.73.193,3128,United States,US,Santa Clara,elite,true,47.91,AS32475,Internap Holding LLC,13066.88,1798926250.0252507
+http,162.255.110.24,8080,United States,US,Richland,transparent,false,14.11,AS54755,Desert Winds Wireless,1166.14,1798926248.888802
+http,138.68.235.51,80,United States,US,Santa Clara,elite,false,35.12,AS14061,"DigitalOcean, LLC",4756.02,1798926245.7136703
+http,64.188.29.191,8080,United States,US,Los Angeles,elite,false,99.85,AS36352,HostPapa,348.59,1798926244.747745
+http,162.35.163.246,3128,United States,US,Secaucus,transparent,true,70.07,AS19318,"Interserver, Inc",5246.88,1798926239.8811445
+http,70.63.90.245,8080,United States,US,Wilmington,transparent,false,11.09,AS11426,Spectrum,3605.92,1798926239.7247403
+http,75.102.134.110,8080,United States,US,Boca Raton,transparent,false,13.21,AS63383,"Single Digits, Inc.",5735.48,1798926238.4198081
+http,107.6.73.190,3128,United States,US,Santa Clara,elite,false,48.03,AS32475,Internap Holding LLC,9081.52,1798926237.5648034
+http,192.92.182.221,8080,United States,US,Kennewick,transparent,true,11.43,AS54755,Desert Winds Wireless Inc,1367.06,1798926236.6646883
+http,167.99.3.26,5266,United States,US,North Bergen,elite,false,2.13,AS14061,"DigitalOcean, LLC",2566.46,1798926236.6598089
+http,143.198.135.176,80,United States,US,Santa Clara,elite,false,55.67,AS14061,"DigitalOcean, LLC",16112.27,1798926236.337663
+http,199.21.78.35,3128,United States,US,Dallas,elite,false,48.42,AS32475,Internap Holding LLC,18106.84,1798926230.1383746
+http,104.36.237.230,8080,United States,US,Kennewick,transparent,false,25.5,AS54755,Desert Winds Wireless,8310.42,1798926228.9567206
+http,74.208.5.246,3128,United States,US,Kansas City,transparent,false,34.69,AS8560,IONOS SE,12867.62,1798926227.5688896
+http,89.19.59.146,3128,United States,US,Philadelphia,anonymous,true,36.1,AS209372,WS Telecom Inc,5071.0,1798926227.1215072
+http,154.26.238.196,80,United States,US,Rancho Cucamonga,elite,false,42.17,AS8796,Starcloud Global Pte. LTD,380.11,1798926221.822277
+http,108.170.12.13,80,United States,US,Phoenix,elite,false,10.78,AS20454,Secured Servers LLC,339.97,1798926219.5862179
+http,47.89.184.18,3128,United States,US,Charlottesville,elite,true,86.0,AS45102,Alibaba.com LLC,205.26,1798926217.7174447
+http,104.168.136.196,3128,United States,US,Seattle,elite,false,35.14,AS54290,HostPapa,13557.99,1798926210.6660721
+http,107.6.73.192,3128,United States,US,Santa Clara,elite,false,50.45,AS32475,Internap Holding LLC,19475.56,1798926208.9007456
+http,216.176.200.37,3128,United States,US,Los Angeles,transparent,true,23.2,AS4213,Krypt Technologies,5086.65,1798926200.1769688
+http,104.168.154.98,3128,United States,US,Seattle,elite,true,35.1,AS54290,HostPapa,15466.28,1798926199.525494
+http,104.36.236.101,8080,United States,US,Kennewick,transparent,false,17.32,AS54755,Desert Winds Wireless,7892.76,1798926193.8445528
+http,107.6.73.194,3128,United States,US,Santa Clara,elite,false,48.16,AS32475,Internap Holding LLC,10144.81,1798926190.9915774
+http,98.153.152.141,7070,United States,US,Palm Desert,transparent,false,26.67,AS20001,Charter Communications Inc,6360.22,1798926189.4771347
+http,89.41.26.96,3128,United States,US,Los Angeles,anonymous,true,42.14,AS9009,M247 Europe SRL,8722.44,1798926184.4332442
+http,167.99.236.14,80,United States,US,North Bergen,elite,false,36.4,AS14061,"DigitalOcean, LLC",11960.46,1798926173.8877983
