@@ -1,5 +1,8 @@
 protocol,ip,port,country,country_code,city,anonymity,ssl,uptime_percent,asn,isp,latency_ms,last_checked
-http,195.114.209.50,80,Spain,ES,Alcobendas,elite,false,73.38,AS57286,Gigas Hosting SL,525.39,1798930479.2780197
-http,194.224.186.253,8000,Spain,ES,Terrassa,anonymous,false,57.07,AS3352,TDENET (Red de servicios IP),286.88,1798930461.7644832
-http,194.224.186.252,8000,Spain,ES,Terrassa,anonymous,false,56.12,AS3352,TDENET (Red de servicios IP),378.44,1798930449.7650487
-http,37.59.138.176,8080,Spain,ES,Madrid,transparent,false,25.85,AS16276,OVH SAS,3232.91,1798930388.667496
+socks4,83.56.15.57,5678,Spain,ES,Madrid,elite,true,40.81,AS3352,Telefonica de Espana SAU,1491.5,1798930817.4673638
+http,194.224.186.252,8000,Spain,ES,Terrassa,anonymous,true,56.11,AS3352,TDENET (Red de servicios IP),951.01,1798930814.344659
+socks5,85.117.248.36,1080,Spain,ES,Olot,elite,true,29.65,AS210086,Connecta 1876 SLU,2011.98,1798930814.2315762
+socks5,79.98.222.76,1080,Spain,ES,Formentera,elite,true,49.88,AS200064,Red digital de telecomunicaciones de las Islas Baleares S.L,920.5,1798930787.7922409
+http,195.114.209.50,80,Spain,ES,Alcobendas,elite,false,73.38,AS57286,Gigas Hosting SL,160.8,1798930778.2236693
+http,90.161.220.67,3128,Spain,ES,Conil de la Frontera,transparent,false,27.22,AS12479,UNI2-ABI,6626.81,1798930776.4671667
+http,45.136.34.161,12350,Spain,ES,San Pedro del Pinatar,transparent,false,34.17,AS200845,"AVATEL TELECOM, SA",17044.41,1798930772.8846955
